@@ -51,10 +51,10 @@
   ],
   "regressions": {
     "DAC, Amp & DAP": {
-      "slope_per_10x": 1.62,
-      "intercept": -2.511,
-      "r_squared": 0.682,
-      "spearman_rho": 0.817
+      "slope_per_10x": 1.523,
+      "intercept": -1.877,
+      "r_squared": 0.619,
+      "spearman_rho": 0.768
     },
     "Headphone & Headset": {
       "slope_per_10x": 1.518,

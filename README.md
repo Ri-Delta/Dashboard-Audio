@@ -1,10 +1,10 @@
 # Katalog Audio ID
 
-Dashboard perbandingan harga, skor ulasan, dan data pengukuran Frequency Response (FR) untuk perangkat audio di pasar Indonesia. Seluruh data mencakup 1.161 produk (497 IEM), 310 entri terverifikasi lintas sumber, dan 777 kurva FR laboratorium.
+Dashboard perbandingan harga, skor ulasan, dan data pengukuran Frequency Response (FR) untuk perangkat audio di pasar Indonesia. Seluruh data mencakup 1.158 produk (497 IEM), 310 entri terverifikasi lintas sumber, dan 777 kurva FR laboratorium.
 
 ## Sumber Data
 
-- **Kitab Audio (Fernanda Gunsan):** daftar produk, harga catatan spreadsheet, spesifikasi, serta skor ulasan.
+- **Kitab Audio (Fernanda Gunsan):** daftar produk, harga catatan spreadsheet, spesifikasi, serta skor ulasan (IEM, TWS/OWS, Headphone, Speaker/Soundbar, DAC/Amp/DAP, Mic & Aksesoris).
 - **CSI-Zone Squiglink:** pengukuran kurva FR laboratorium (20 Hz sampai 18 kHz) dan pemantauan harga ritel Indonesia.
 - **ATechReviews Squiglink:** kurva FR tambahan untuk memperluas pencocokan IEM.
 - **Soundmeow Global Consensus:** rerata penilaian pengulas internasional dan acuan harga ritel global.
@@ -12,13 +12,13 @@ Dashboard perbandingan harga, skor ulasan, dan data pengukuran Frequency Respons
 
 ## Fitur Utama
 
-- **Pencari Produk Sesuai Anggaran:** saring rekomendasi teratas berdasarkan batas dana, sumber data, skor kecocokan genre, serta filter kenyamanan telinga (sensitif treble dan ukuran nozzle).
-- **Pilihan per Genre:** pemetaan IEM untuk tujuh jenis musik dan kebutuhan (Pop, Rock/Metal, EDM/Hip-Hop, J-Pop/K-Pop, Acoustic/Vokal, Jazz/Classical, serta Gaming FPS).
-- **Simulasi Paket Setup:** pembagian dana otomatis untuk paket IEM, dongle DAC, dan eartips.
-- **Perbandingan Langsung:** adu 2 sampai 4 produk sekaligus pada 28 parameter, grafik radar, kurva FR, dan skor per sumber.
-- **Grafik FR Squiglink:** tumpuk hingga 4 kurva FR (1 kHz = 0 dB) terhadap acuan Harman/Balanced.
-- **Simulasi Parametric EQ:** hitung selisih kurva IEM sumber terhadap IEM acuan dan salin setelan 6 band PEQ untuk Wavelet, Poweramp EQ, atau Peace APO.
-- **Koreksi Harga Manual:** ubah harga pasar langsung di rincian produk (`localStorage`) dan dashboard otomatis menghitung ulang rasio harga serta peringkatnya.
+- **Pencari Produk (Top 10):** saring sepuluh pilihan teratas di setiap kategori berdasarkan batas dana, sumber data, skor kecocokan genre, kelas tier, serta filter kenyamanan telinga (sensitif treble dan ukuran nozzle).
+- **Cek Harga Worth It (Multi-Slot):** masukkan 2 sampai 6 produk dengan harga promo masing-masing secara bersamaan untuk mengecek status kelayakan harga (`Worth It`), nilai residual, grafik harga vs skor, serta kurva FR berdampingan.
+- **Cek Harga Gorengan & Pengganti:** deteksi produk yang harganya naik jauh di atas catatan acuan atau kemahalan di kelasnya, lengkap dengan simulasi cek harga toko dan 3 alternatif pengganti di kategori yang sama.
+- **Pilihan Utama per Kategori:** ringkasan produk terbaik dan perubahan harga yang dipisah per jenis perangkat agar Headphone, Speaker, DAC, TWS, IEM, dan Aksesoris tidak tercampur.
+- **Pilihan per Genre & Simulasi Paket:** pemetaan 7 genre musik serta pembagian dana otomatis untuk paket IEM, dongle DAC, dan eartips.
+- **Perbandingan Langsung & Lab FR/EQ:** adu 2 sampai 4 produk pada 28 parameter, tumpuk hingga 4 kurva FR (1 kHz = 0 dB), serta hitung simulasi 6 band Parametric EQ untuk Wavelet, Poweramp EQ, atau Peace APO.
+- **Koreksi Harga Manual & Persistensi State:** ubah harga pasar langsung di rincian produk (`localStorage`); pilihan tab, kategori, filter, dan kandidat pembanding tetap tersimpan saat refresh atau berpindah menu.
 - **Daftar Simpan & Ekspor:** tandai kandidat belanja untuk dibandingkan, diunduh sebagai CSV, atau dicetak ke PDF.
 
 ## Struktur Direktori
