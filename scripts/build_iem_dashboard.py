@@ -95,6 +95,7 @@ squig_slim = {
 total_count_num = len(records)
 total_count_fmt = f"{total_count_num:,}".replace(",", ".")
 iem_count = sum(1 for r in records if r['cat'] == 'IEM')
+speaker_count = sum(1 for r in records if r['cat'] == 'Speaker & Soundbar')
 multi_count = sum(1 for r in records if r['source_count'] >= 2)
 fr_count = len(squig_slim['catalog'])
 
@@ -352,6 +353,17 @@ html = f"""<!DOCTYPE html>
       background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px;
       display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.77rem;
     }}
+    .pill-choice {{
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border-strong);
+      padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.78rem; font-weight: 500;
+      transition: all 0.12s ease;
+    }}
+    .pill-choice:hover {{ color: var(--text); border-color: var(--text); }}
+    .pill-choice.active {{ background: var(--text); color: var(--accent-inv); border-color: var(--text); font-weight: 600; }}
+    .power-tag {{
+      display: inline-block; background: var(--surface-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 4px; padding: 2px 6px; font-size: 0.7rem; font-weight: 500;
+    }}
 
     .mobile-menu-btn {{ display: none; background: var(--surface); border: 1px solid var(--border-strong); color: var(--text); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 0.82rem; font-weight: 600; }}
     @media (max-width: 960px) {{
@@ -379,8 +391,10 @@ html = f"""<!DOCTYPE html>
 
   <div class="nav-group">
     <div class="nav-group-label">Pencarian &amp; Panduan</div>
+    <button class="nav-item" data-tab="wizard" onclick="switchTab('wizard', this)">Panduan Pemula <span class="nav-badge">4 Langkah</span></button>
     <button class="nav-item active" data-tab="advisor" onclick="switchTab('advisor', this)">Pencari Produk <span class="nav-badge">Top 10</span></button>
     <button class="nav-item" data-tab="dealcheck" onclick="switchTab('dealcheck', this)">Cek Harga Worth It <span class="nav-badge" id="nav-deal-cnt">0</span></button>
+    <button class="nav-item" data-tab="upgrade" onclick="switchTab('upgrade', this)">Jalur Upgrade</button>
     <button class="nav-item" data-tab="genres" onclick="switchTab('genres', this)">Pilihan per Genre <span class="nav-badge">7</span></button>
     <button class="nav-item" data-tab="bundle" onclick="switchTab('bundle', this)">Simulasi Paket</button>
     <button class="nav-item" data-tab="community" onclick="switchTab('community', this)">Komunitas TAI</button>
@@ -404,9 +418,14 @@ html = f"""<!DOCTYPE html>
 
   <div class="sidebar-footer">
     <strong>Ringkasan Data</strong><br>
-    {total_count_fmt} produk ({iem_count} IEM)<br>
+    <span id="sb-total-txt">{total_count_fmt}</span> produk ({iem_count} IEM, {speaker_count} Speaker)<br>
     {multi_count} terverifikasi lintas sumber<br>
     {fr_count} kurva FR laboratorium
+    <div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap;">
+      <button class="btn-sm" style="font-size:0.69rem;padding:3px 7px;" onclick="exportBackupJSON()">Ekspor JSON</button>
+      <button class="btn-sm" style="font-size:0.69rem;padding:3px 7px;" onclick="triggerImportBackup()">Impor JSON</button>
+      <input type="file" id="backup-file-input" accept=".json" style="display:none" onchange="importBackupJSON(event)" />
+    </div>
   </div>
 </aside>
 
@@ -418,10 +437,13 @@ html = f"""<!DOCTYPE html>
     </div>
     <div class="topbar-right">
       <select id="subcat-select" onchange="onSubcatChange()" style="padding:5px 10px;font-size:0.78rem;"></select>
+      <button class="btn-sm btn-primary" style="padding:5px 11px;font-size:0.76rem;" onclick="openAddProductModal()">+ Tambah Produk <span id="custom-prod-cnt" style="opacity:0.85;"></span></button>
+      <button class="btn-sm" style="padding:5px 10px;font-size:0.76rem;" onclick="openGlossary()">Kamus Istilah</button>
     </div>
   </header>
 
   <main class="content">
+    <div id="share-banner"></div>
     <div class="kpi-grid">
       <div class="kpi-card">
         <div class="kpi-label">Produk di Kategori Aktif</div>
@@ -444,6 +466,39 @@ html = f"""<!DOCTYPE html>
         <div class="kpi-sub" id="kpi-gk-sub">-</div>
       </div>
     </div>
+
+    <!-- TAB 0: PANDUAN PEMULA 4 LANGKAH -->
+    <section id="tab-wizard" class="tab-panel">
+      <div class="page-header">
+        <h1>Panduan Cepat Pemula (4 Langkah)</h1>
+        <p>Belum terbiasa dengan grafik kurva suara atau istilah teknis? Pilih keempat langkah di bawah untuk mendapatkan tiga rekomendasi yang paling aman beserta catatan apakah perlu dongle tambahan.</p>
+      </div>
+      <div class="card">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div>
+            <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">1. Jenis Perangkat yang Dicari</div>
+            <div id="wiz-cat-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          </div>
+          <div>
+            <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">2. Perkiraan Anggaran</div>
+            <div id="wiz-budget-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          </div>
+          <div>
+            <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">3. Kebiasaan Lagu / Pemakaian</div>
+            <div id="wiz-use-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          </div>
+          <div>
+            <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">4. Karakter Suara &amp; Kenyamanan Telinga</div>
+            <div id="wiz-taste-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>3 Pilihan Paling Aman Sesuai Jawaban Anda</h2>
+        <p class="card-desc">Diurutkan dari konsensus skor, kelayakan harga pasar, dan kenyamanan pemakaian.</p>
+        <div class="grid-3" id="wizard-results"></div>
+      </div>
+    </section>
 
     <!-- TAB 1: PENCARI PRODUK (TOP 10) -->
     <section id="tab-advisor" class="tab-panel active">
@@ -541,6 +596,7 @@ html = f"""<!DOCTYPE html>
           <div style="display:flex;flex-wrap:wrap;gap:8px;">
             <button class="btn-sm btn-primary" style="padding:7px 14px;font-size:0.8rem;" onclick="addDealSlot()">+ Tambah Slot Pembanding</button>
             <button class="btn-sm" style="padding:7px 14px;font-size:0.8rem;" onclick="sendDealsToHeadToHead()">Adu di Bandingkan Produk</button>
+            <button class="btn-sm" style="padding:7px 14px;font-size:0.8rem;" onclick="copyShareUrl('dealcheck')">Salin Link</button>
             <button class="btn-sm" style="padding:7px 14px;font-size:0.8rem;" onclick="resetDealSlots()">Kosongkan Semua</button>
           </div>
         </div>
@@ -562,6 +618,63 @@ html = f"""<!DOCTYPE html>
             <h3>Perbandingan Kurva FR Kandidat Promo</h3>
             <div id="chart-deal-fr" style="height:320px;"></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 1C: PENCARI JALUR UPGRADE -->
+    <section id="tab-upgrade" class="tab-panel">
+      <div class="page-header">
+        <h1>Pencari Jalur Upgrade (Naik Kelas Tanpa Salah Beli)</h1>
+        <p>Pilih IEM yang sedang Anda gunakan sekarang dan batas dana upgrade. Sistem akan memisahkan rekomendasi menjadi jalur searah (karakter mirip, teknis naik) dan alternatif kontras.</p>
+      </div>
+      <div class="card">
+        <div class="controls">
+          <div class="control-group" style="flex:2;min-width:230px;">
+            <label>IEM yang Dipakai Sekarang <span id="upg-cnt-label" style="color:var(--text);font-weight:500;"></span></label>
+            <input type="text" id="upg-search" placeholder="Cari IEM sekarang (misal: Chu 2, Waner, Wyvern)..." oninput="filterUpgBaseList()" style="margin-bottom:4px;" />
+            <select id="upg-select" onchange="saveUIState(); renderUpgradePath()"></select>
+          </div>
+          <div class="control-group">
+            <label>Batas Dana Upgrade (IDR)</label>
+            <input type="number" id="upg-budget" value="1500000" step="100000" oninput="saveUIState(); renderUpgradePath()" />
+            <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px;">
+              <button class="preset-btn" onclick="setUpgBudget(500000)">≤ 500rb</button>
+              <button class="preset-btn" onclick="setUpgBudget(1000000)">≤ 1jt</button>
+              <button class="preset-btn" onclick="setUpgBudget(2500000)">≤ 2.5jt</button>
+              <button class="preset-btn" onclick="setUpgBudget(5000000)">≤ 5jt</button>
+              <button class="preset-btn" onclick="setUpgBudget(500000000)">Semua</button>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>Arah Perubahan Suara</label>
+            <select id="upg-taste" onchange="saveUIState(); renderUpgradePath()">
+              <option value="all">Tampilkan Searah &amp; Kontras</option>
+              <option value="bassier">Ingin Bass Lebih Nendang</option>
+              <option value="warmer">Ingin Lebih Hangat &amp; Vokal Tebal</option>
+              <option value="cleaner">Ingin Lebih Jernih &amp; Detail</option>
+            </select>
+          </div>
+          <div class="control-group" style="flex:0 0 auto;">
+            <button class="btn-sm btn-primary" style="padding:8px 14px;font-size:0.8rem;" onclick="copyShareUrl('upgrade')">Salin Link Upgrade</button>
+          </div>
+        </div>
+        <div id="upg-base-info" style="margin-bottom:16px;"></div>
+        <div class="grid-2">
+          <div>
+            <h2 style="font-size:0.96rem;margin-bottom:4px;">Jalur Searah (Tuning Paling Mirip, Kelas Naik)</h2>
+            <p class="card-desc">Kemiripan kurva frekuensi dihitung dari selisih dB terhadap IEM Anda sekarang.</p>
+            <div id="upg-similar-cards" style="display:flex;flex-direction:column;gap:10px;"></div>
+          </div>
+          <div>
+            <h2 style="font-size:0.96rem;margin-bottom:4px;">Alternatif Kontras (Coba Warna Suara Baru)</h2>
+            <p class="card-desc">Kandidat skor tinggi di anggaran Anda dengan karakter tuning yang berbeda.</p>
+            <div id="upg-contrast-cards" style="display:flex;flex-direction:column;gap:10px;"></div>
+          </div>
+        </div>
+        <div style="margin-top:18px;">
+          <h2 style="font-size:0.95rem;margin-bottom:6px;">Kurva FR: IEM Sekarang vs Rekomendasi Upgrade Searah #1</h2>
+          <div id="chart-upg-fr" style="height:330px;"></div>
         </div>
       </div>
     </section>
@@ -687,6 +800,9 @@ html = f"""<!DOCTYPE html>
               <option value="genre_gaming">Kebutuhan: Gaming FPS</option>
             </select>
           </div>
+          <div class="control-group" style="flex:0 0 auto;">
+            <button class="btn-sm btn-primary" style="padding:8px 12px;font-size:0.78rem;" onclick="copyShareUrl('compare')">Salin Link Perbandingan</button>
+          </div>
         </div>
 
         <div id="h2h-verdict-box" style="margin-bottom:18px;"></div>
@@ -739,6 +855,9 @@ html = f"""<!DOCTYPE html>
             <input type="text" id="sq-search-4" placeholder="Cari model 4..." oninput="filterSquigSlot(4)" style="margin-bottom:4px;" />
             <select id="sq-4" onchange="updateSquigChart(); saveUIState()"></select>
           </div>
+          <div class="control-group" style="flex:0 0 auto;">
+            <button class="btn-sm btn-primary" style="padding:8px 12px;font-size:0.78rem;" onclick="copyShareUrl('squig')">Salin Link Grafik</button>
+          </div>
         </div>
         <div id="chart-fr-squig" style="height: 430px;"></div>
         <div class="compare-grid" id="squig-cards"></div>
@@ -766,11 +885,11 @@ html = f"""<!DOCTYPE html>
                 <th>Produk</th>
                 <th>Sumber</th>
                 <th>Harga Lama</th>
-                <th>Harga Pasar</th>
+                <th title="Harga riil toko Indonesia terbaru atau estimasi landed">Harga Pasar</th>
                 <th>Selisih</th>
-                <th>Gabungan</th>
-                <th>Skor FR (RMSE)</th>
-                <th>Sub / Pinna / Sib.</th>
+                <th title="Skor gabungan tertimbang 0-10 dari 5 sumber">Gabungan</th>
+                <th title="Kedekatan kurva FR ke target Harman/Balanced (semakin kecil dB semakin dekat)">Skor FR (RMSE)</th>
+                <th title="Level boost sub-bass (20-80Hz), pinna/vokal (3kHz), dan puncak sibilance (6kHz)">Sub / Pinna / Sib.</th>
                 <th>Karakter</th>
                 <th>Tautan</th>
               </tr>
@@ -799,6 +918,9 @@ html = f"""<!DOCTYPE html>
             <input type="text" id="eq-search-tgt" placeholder="Cari IEM target (misal: Hype 4, Monarch)..." oninput="filterEqSlot('tgt')" style="margin-bottom:4px;" />
             <select id="eq-tgt" onchange="updateAutoEQ(); saveUIState()"></select>
           </div>
+          <div class="control-group" style="flex:0 0 auto;">
+            <button class="btn-sm btn-primary" style="padding:8px 12px;font-size:0.78rem;" onclick="copyShareUrl('autoeq')">Salin Link EQ</button>
+          </div>
         </div>
         <div id="eq-summary-box" style="margin-bottom:16px;"></div>
         <div class="grid-2">
@@ -819,7 +941,7 @@ html = f"""<!DOCTYPE html>
     <section id="tab-leaders" class="tab-panel">
       <div class="page-header">
         <h1>Pilihan Utama per Kategori (<span class="active-cat-label">Semua</span>)</h1>
-        <p>Setiap jenis perangkat (IEM, Headphone, Speaker, DAC/Amp, TWS, Mic/Aksesoris) dipisahkan dalam kelompoknya sendiri agar tidak tercampur.</p>
+        <p>Setiap jenis perangkat (IEM, Headphone, Speaker, DAC/Amp, TWS, Mikrofon, Eartips, Kabel, Charger) dipisahkan dalam kelompoknya sendiri agar tidak tercampur.</p>
       </div>
       <div class="grid-3" id="best-iem-matrix"></div>
       <div class="grid-2">
@@ -971,11 +1093,11 @@ html = f"""<!DOCTYPE html>
               <tr>
                 <th onclick="sortTable('name')">Produk</th>
                 <th onclick="sortTable('source')">Sumber</th>
-                <th onclick="sortTable('tier')">Tier</th>
-                <th onclick="sortTable('price')">Harga Pasar</th>
-                <th onclick="sortTable('consensus')">Skor</th>
-                <th onclick="sortTable('lab_score')">Lab FR</th>
-                <th onclick="sortTable('residual')">Residual</th>
+                <th onclick="sortTable('tier')" title="Kelas peringkat produk dari S (teratas) sampai D/E">Tier</th>
+                <th onclick="sortTable('price')" title="Harga riil hasil pemantauan toko Indonesia atau estimasi global + pajak">Harga Pasar</th>
+                <th onclick="sortTable('consensus')" title="Skor rata-rata tertimbang dari hingga 5 sumber independen (0-10)">Skor</th>
+                <th onclick="sortTable('lab_score')" title="Kedekatan kurva pengukuran FR terhadap target Harman/Balanced (0-10)">Lab FR</th>
+                <th onclick="sortTable('residual')" title="Selisih skor aktual dibanding rata-rata produk seharga; angka positif (+) berarti jauh melebihi ekspektasi harga">Residual</th>
                 <th>Genre Cocok</th>
                 <th>Aksi</th>
               </tr>
@@ -990,7 +1112,7 @@ html = f"""<!DOCTYPE html>
     <section id="tab-wishlist" class="tab-panel">
       <div class="page-header">
         <h1>Daftar Simpan &amp; Ekspor</h1>
-        <p>Kumpulkan beberapa kandidat yang ingin Anda pertimbangkan, lalu bandingkan langsung, unduh ke format CSV, atau cetak sebagai dokumen PDF.</p>
+        <p>Kumpulkan beberapa kandidat yang ingin Anda pertimbangkan, lalu bandingkan langsung, unduh ke format CSV/PDF, atau cadangkan seluruh catatan pribadi Anda ke file JSON.</p>
       </div>
       <div class="card">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;">
@@ -1002,6 +1124,8 @@ html = f"""<!DOCTYPE html>
             <button class="btn-sm btn-primary" onclick="compareWishlist()" style="padding:7px 14px;font-size:0.8rem;">Bandingkan (Maks 4)</button>
             <button class="btn-sm" onclick="exportWishlistCSV()" style="padding:7px 14px;font-size:0.8rem;">Unduh CSV</button>
             <button class="btn-sm" onclick="window.print()" style="padding:7px 14px;font-size:0.8rem;">Cetak / PDF</button>
+            <button class="btn-sm" onclick="exportBackupJSON()" style="padding:7px 14px;font-size:0.8rem;">Ekspor Backup JSON</button>
+            <button class="btn-sm" onclick="triggerImportBackup()" style="padding:7px 14px;font-size:0.8rem;">Impor Backup JSON</button>
             <button class="btn-sm" onclick="clearWishlist()" style="padding:7px 14px;font-size:0.8rem;">Kosongkan</button>
           </div>
         </div>
@@ -1009,6 +1133,120 @@ html = f"""<!DOCTYPE html>
       </div>
     </section>
   </main>
+</div>
+
+<!-- MODAL KAMUS ISTILAH AUDIO -->
+<div class="modal-bg" id="glossary-modal" onclick="if(event.target===this) closeGlossary()">
+  <div class="modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px;border-bottom:1px solid var(--border);padding-bottom:12px;">
+      <div>
+        <h2 style="color:var(--text);font-size:1.15rem;font-weight:700;">Kamus Istilah &amp; Cara Baca Data</h2>
+        <p style="color:var(--muted);font-size:0.8rem;margin-top:2px;">Penjelasan singkat istilah yang muncul di grafik, tabel, dan rekomendasi.</p>
+      </div>
+      <button class="btn-sm" onclick="closeGlossary()">Tutup</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:0.82rem;">
+      <div class="note-box" style="margin-bottom:0;"><strong>Skor Gabungan (Consensus Score, 0–10):</strong> Rata-rata tertimbang dari ulasan Kitab Audio, pengukuran kurva FR (CSI-Zone &amp; ATechReviews), konsensus pengulas global (Soundmeow), dan sentimen komunitas lokal (TAI).</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Value Residual:</strong> Selisih antara skor aktual suatu produk dan rata-rata skor produk lain di rentang harga yang sama. Angka positif (misal +1,50) berarti kualitasnya melampaui ekspektasi harganya.</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Kurva FR (Frequency Response):</strong> Peta keras-pelannya suara dari frekuensi paling rendah (bass, 20 Hz) sampai paling tinggi (treble, 18 kHz), dinormalisasi pada 1 kHz = 0 dB.</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Deviasi Target RMSE (dB):</strong> Rata-rata jarak kurva FR terhadap acuan Harman/Balanced. Angka lebih kecil (misal 2,1 dB dibanding 4,5 dB) menandakan keseimbangan tonal yang lebih dekat ke standar referensi.</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Sub-Bass (20–80 Hz) vs Mid-Bass (80–250 Hz):</strong> Sub-bass menghasilkan getaran rendah yang dalam, sedangkan mid-bass memberi pukulan drum dan ketebalan suara.</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Upper-Mid / Pinna Gain (1,5–4 kHz):</strong> Area yang menentukan kejelasan vokal dan gitar. Terlalu rendah membuat vokal terasa mendem; terlalu tinggi membuat vokal terasa meneriaki telinga.</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Sibilance Peak (5–8,5 kHz):</strong> Puncak suara desis huruf "s" atau "c". Bagi telinga yang sensitif, angka di bawah +5,5 dB umumnya jauh lebih aman untuk sesi dengar lama.</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Parametric EQ (PEQ) &amp; Preamp:</strong> Filter penyesuaian tonal pada aplikasi seperti Wavelet, Poweramp EQ, atau Peace APO. Nilai Preamp minus dipasang agar suara tidak pecah saat ada frekuensi yang dinaikkan.</div>
+      <div class="note-box" style="margin-bottom:0;"><strong>Harga Gorengan &amp; Patokan Barang Bekas:</strong> Harga baru dianggap kemahalan bila naik 18% ke atas dari harga acuan wajarnya. Untuk barang bekas, kisaran aman umumnya 60%–75% dari harga baru; bila sudah di atas 85% harga baru, lebih aman membeli unit baru bergaransi.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL TAMBAH PRODUK SENDIRI -->
+<div class="modal-bg" id="add-product-modal" onclick="if(event.target===this) closeAddProductModal()">
+  <div class="modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px;border-bottom:1px solid var(--border);padding-bottom:12px;">
+      <div>
+        <h2 style="color:var(--text);font-size:1.15rem;font-weight:700;">Tambah Produk Sendiri ke Katalog</h2>
+        <p style="color:var(--muted);font-size:0.8rem;margin-top:2px;">Data tersimpan di browser ini dan langsung bisa dibandingkan, dicek Worth It, atau dicek Harga Gorengan. Gunakan Ekspor JSON di sidebar bila ingin memindahkan ke perangkat lain.</p>
+      </div>
+      <button class="btn-sm" onclick="closeAddProductModal()">Tutup</button>
+    </div>
+
+    <div class="controls" style="margin-bottom:10px;">
+      <div class="ctrl-group" style="flex:1 1 230px;">
+        <label>Nama Produk (wajib)</label>
+        <input type="text" id="cp-name" placeholder="Misal: Edifier R1280DB / Kefine Klean" style="width:100%;" />
+      </div>
+      <div class="ctrl-group">
+        <label>Kategori</label>
+        <select id="cp-cat">
+          <option value="IEM">IEM</option>
+          <option value="TWS & OWS">TWS &amp; OWS</option>
+          <option value="Headphone & Headset">Headphone &amp; Headset</option>
+          <option value="Speaker & Soundbar">Speaker &amp; Soundbar</option>
+          <option value="DAC, Amp & DAP">DAC, Amp &amp; DAP</option>
+          <option value="Mikrofon">Mikrofon</option>
+          <option value="Eartips">Eartips</option>
+          <option value="Kabel">Kabel</option>
+          <option value="Charger">Charger</option>
+        </select>
+      </div>
+      <div class="ctrl-group">
+        <label>Subkategori / Tipe</label>
+        <input type="text" id="cp-sheet" placeholder="Misal: Speaker Aktif / IEM" style="min-width:150px;" />
+      </div>
+      <div class="ctrl-group">
+        <label>Harga Pasar (Rp)</label>
+        <input type="number" id="cp-price" placeholder="1500000" min="0" step="10000" style="width:140px;" />
+      </div>
+      <div class="ctrl-group">
+        <label>Skor Kualitas (1-10)</label>
+        <input type="number" id="cp-score" placeholder="8.2" min="1" max="10" step="0.1" style="width:105px;" />
+      </div>
+      <div class="ctrl-group">
+        <label>Tier</label>
+        <select id="cp-tier">
+          <option value="AUTO">Otomatis dari Skor</option>
+          <option value="S">S-Tier</option>
+          <option value="A">A-Tier</option>
+          <option value="B">B-Tier</option>
+          <option value="C">C-Tier</option>
+          <option value="D">D-Tier</option>
+        </select>
+      </div>
+      <div class="ctrl-group">
+        <label>Karakter Suara</label>
+        <select id="cp-tuning">
+          <option value="">Netral / Standar</option>
+          <option value="Harman / Balanced Natural">Harman / Balanced Natural</option>
+          <option value="Warm / Basshead">Warm / Basshead</option>
+          <option value="V-Shape / Energetic">V-Shape / Energetic</option>
+          <option value="Bright / Vocal-Forward">Bright / Vocal-Forward</option>
+          <option value="Neutral / Mild U-Shape">Neutral / Mild U-Shape</option>
+        </select>
+      </div>
+      <div class="ctrl-group" style="flex:1 1 200px;">
+        <label>Spesifikasi / Driver (opsional)</label>
+        <input type="text" id="cp-specs" placeholder="Misal: 1DD + 2BA, 108dB/mW" style="width:100%;" />
+      </div>
+      <div class="ctrl-group" style="flex:1 1 200px;">
+        <label>Link Toko / Referensi (opsional)</label>
+        <input type="url" id="cp-url" placeholder="https://..." style="width:100%;" />
+      </div>
+      <div class="ctrl-group" style="flex:1 1 100%;">
+        <label>Catatan / Ulasan Singkat (opsional)</label>
+        <input type="text" id="cp-review" placeholder="Catatan singkat karakter suara atau pemakaian..." style="width:100%;" />
+      </div>
+    </div>
+
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+      <button class="btn-sm btn-primary" onclick="saveCustomProduct()">Simpan ke Katalog</button>
+      <button class="btn-sm" onclick="resetCustomProductForm()">Reset Form</button>
+    </div>
+
+    <div style="border-top:1px solid var(--border);padding-top:12px;">
+      <div style="font-weight:700;font-size:0.86rem;margin-bottom:8px;">Daftar Produk Tambahan Kamu</div>
+      <div id="custom-products-list" style="display:flex;flex-direction:column;gap:8px;font-size:0.81rem;"></div>
+    </div>
+  </div>
 </div>
 
 <!-- MODAL DETAIL -->
@@ -1030,14 +1268,17 @@ const ALL_DATA = {data_json};
 const SUMMARY = {summary_json};
 const SQUIG = {squig_json};
 const TAI_DATA = {tai_json};
-const CATS = ['ALL', 'IEM', 'TWS & OWS', 'Headphone & Headset', 'Speaker & Soundbar', 'DAC, Amp & DAP', 'Mic & Aksesoris'];
+const CATS = ['ALL', 'IEM', 'TWS & OWS', 'Headphone & Headset', 'Speaker & Soundbar', 'DAC, Amp & DAP', 'Mikrofon', 'Eartips', 'Kabel', 'Charger'];
 const SHORT_CAT = {{
   'IEM': 'IEM',
   'TWS & OWS': 'TWS',
   'Headphone & Headset': 'Headphone',
   'Speaker & Soundbar': 'Speaker',
   'DAC, Amp & DAP': 'DAC',
-  'Mic & Aksesoris': 'Mic/Aks'
+  'Mikrofon': 'Mikrofon',
+  'Eartips': 'Eartips',
+  'Kabel': 'Kabel',
+  'Charger': 'Charger'
 }};
 const UI_STATE_KEY = 'katalog_audio_ui_state_v1';
 
@@ -1091,8 +1332,9 @@ function tierRankScore(tier) {{
 }}
 const effScore = d => d.consensus ?? d.score ?? tierRankScore(d.tier);
 
-const SERIES_COLORS = ['#111111', '#525252', '#8a8a8a', '#b5b5b5'];
-const SERIES_DASH = ['solid', 'dash', 'dot', 'dashdot'];
+const SERIES_COLORS = ['#2563eb', '#dc2626', '#059669', '#d97706', '#7c3aed', '#0891b2'];
+const SERIES_FILLS = ['rgba(37,99,235,0.16)', 'rgba(220,38,38,0.14)', 'rgba(5,150,105,0.14)', 'rgba(217,119,6,0.14)', 'rgba(124,58,237,0.14)', 'rgba(8,145,178,0.14)'];
+const SERIES_DASH = ['solid', 'solid', 'solid', 'solid', 'dash', 'dot'];
 
 function getGorenganInfo(d, testPrice = null) {{
   const p = testPrice != null ? Number(testPrice) : d.price;
@@ -1191,12 +1433,44 @@ const GENRE_INFO = {{
   genre_gaming: {{ label: 'Gaming Kompetitif (FPS)', desc: 'Arah langkah kaki mudah dibaca karena mid-bass tidak menumpuk dan posisi imaging-nya presisi.' }}
 }};
 
+let wizState = {{ cat: 'IEM', budget: 1000000, use: 'all', taste: 'balanced' }};
+
+function getPowerInfo(d) {{
+  if (d.cat === 'TWS & OWS') return {{ needDac: false, label: 'Nirkabel (bawaan baterai dan DAC internal)', recDac: null }};
+  if (d.cat === 'DAC, Amp & DAP') return {{ needDac: false, label: 'Perangkat sumber / penguat suara', recDac: null }};
+  if (d.cat === 'Speaker & Soundbar') return {{ needDac: false, label: 'Cek tipe aktif atau butuh amplifier pasif', recDac: null }};
+  if (d.cat === 'Mikrofon') return {{ needDac: false, label: 'Mikrofon (perhatikan antarmuka USB, XLR, atau jack 3,5 mm)', recDac: null }};
+  if (d.cat === 'Eartips') return {{ needDac: false, label: 'Eartips pengganti (tidak membutuhkan daya)', recDac: null }};
+  if (d.cat === 'Kabel') return {{ needDac: false, label: 'Kabel IEM/headphone (cek kecocokan pin 2-pin, QDC, atau MMCX)', recDac: null }};
+  if (d.cat === 'Charger') return {{ needDac: false, label: 'Adaptor daya / charger', recDac: null }};
+  const txt = `${{d.name}} ${{d.specs}} ${{d.review}} ${{d.tai_warning}}`.toLowerCase();
+  if (txt.includes('dsp') || txt.includes('type-c') || txt.includes('type c')) {{
+    return {{ needDac: false, label: 'Langsung colok HP (kabel Type-C sudah membawa DAC internal)', recDac: null }};
+  }}
+  const heavyKws = ['planar', 'est ', 'butuh dac', 'butuh amp', 'power hungry', 'impedansi tinggi', 'hd600', 'hd650', 'hd6xx', 'sundara', 'edition xs', 'he400', 'dt770', 'dt880', 'dt990', 'dt1990', 'r70x', 'k702', 's12', 'timeless', 'mp145', 'pr2', 'pr3', 'heyday', 'dioko', 'arpegear', 't10', 'f1 pro', 'klean', 'supermix'];
+  const needDac = heavyKws.some(k => txt.includes(k)) || (d.cat === 'Headphone & Headset' && (d.price || 0) >= 1800000 && !d.sheet.includes('W.'));
+  if (needDac) {{
+    const minDacP = d.cat === 'Headphone & Headset' ? 350000 : 120000;
+    const maxDacP = d.cat === 'Headphone & Headset' ? 1600000 : 480000;
+    const dacs = ALL_DATA.filter(x => x.sheet === 'Dongle DAC' && x.price >= minDacP && x.price <= maxDacP)
+      .sort((a, b) => effScore(b) - effScore(a) || a.price - b.price);
+    const rec = dacs[0] || null;
+    return {{
+      needDac: true,
+      label: rec ? `Disarankan pakai Dongle DAC (misal ${{rec.name}}, ${{fmtIDR(rec.price)}})` : 'Disarankan pakai Dongle DAC / Amplifier agar suara maksimal',
+      recDac: rec
+    }};
+  }}
+  return {{ needDac: false, label: 'Cukup colok langsung ke HP/laptop (dongle murah hanya perlu bila tanpa jack 3,5 mm)', recDac: null }};
+}}
+
 function saveUIState() {{
   if (isRestoring) return;
   const st = {{
     activeTab: activeTabId,
     activeCat,
     activeSubcat,
+    wizState,
     advBudget: document.getElementById('adv-budget')?.value,
     advPriority: document.getElementById('adv-priority')?.value,
     advSource: document.getElementById('adv-source')?.value,
@@ -1209,6 +1483,9 @@ function saveUIState() {{
     cmpIds: ['cmp-1','cmp-2','cmp-3','cmp-4'].map(id => document.getElementById(id)?.value ?? ''),
     cmpGoal: document.getElementById('cmp-goal')?.value,
     dealGoal: document.getElementById('deal-goal')?.value,
+    upgBaseId: document.getElementById('upg-select')?.value ?? '',
+    upgBudget: document.getElementById('upg-budget')?.value,
+    upgTaste: document.getElementById('upg-taste')?.value,
     sqIds: ['sq-1','sq-2','sq-3','sq-4'].map(id => document.getElementById(id)?.value ?? ''),
     eqSrc: document.getElementById('eq-src')?.value ?? '',
     eqTgt: document.getElementById('eq-tgt')?.value ?? '',
@@ -1579,8 +1856,8 @@ function updateSquigChart() {{
   const idxs = [1, 2, 3, 4].map(n => document.getElementById('sq-' + n).value).filter(v => v !== '').map(Number);
   const items = idxs.map(i => SQUIG.catalog[i]).filter(Boolean);
   const traces = [
-    {{ x: SQUIG.std_freqs, y: SQUIG.target_db, mode: 'lines', name: 'Target Harman/Balanced', line: {{ color: '#a3a3a3', width: 1.8, dash: 'dot' }} }},
-    ...items.map((c, i) => ({{ x: SQUIG.std_freqs, y: c.fr_curve, mode: 'lines', name: c.full_name, line: {{ color: SERIES_COLORS[i], width: i === 0 ? 2.6 : 2.1, dash: SERIES_DASH[i] }} }}))
+    {{ x: SQUIG.std_freqs, y: SQUIG.target_db, mode: 'lines', name: 'Target Harman/Balanced', line: {{ color: '#64748b', width: 1.8, dash: 'dash' }} }},
+    ...items.map((c, i) => ({{ x: SQUIG.std_freqs, y: c.fr_curve, mode: 'lines', name: c.full_name, line: {{ color: SERIES_COLORS[i], width: 2.5, dash: SERIES_DASH[i] || 'solid' }} }}))
   ];
   Plotly.newPlot('chart-fr-squig', traces, {{
     ...baseLayout,
@@ -1615,9 +1892,9 @@ function renderValidationChartsAndTable() {{
       x: bothPriced.map(d => d.price_kitab), y: bothPriced.map(d => d.price),
       text: bothPriced.map(d => `<b>${{d.name}}</b><br>Lama: ${{fmtIDR(d.price_kitab)}}<br>Pasar: ${{fmtIDR(d.price)}}`),
       hoverinfo: 'text', mode: 'markers', name: 'Produk',
-      marker: {{ size: 7, color: bothPriced.map(d => d.price < d.price_kitab ? '#111111' : (d.price > d.price_kitab ? '#a3a3a3' : '#525252')), line: {{ color: '#ffffff', width: 0.6 }} }}
+      marker: {{ size: 7, color: bothPriced.map(d => d.price < d.price_kitab ? '#059669' : (d.price > d.price_kitab ? '#dc2626' : '#2563eb')), line: {{ color: '#ffffff', width: 0.6 }} }}
     }},
-    {{ x: [50000, maxP], y: [50000, maxP], mode: 'lines', name: 'Garis tetap (1:1)', line: {{ color: '#737373', dash: 'dash', width: 1.5 }} }}
+    {{ x: [50000, maxP], y: [50000, maxP], mode: 'lines', name: 'Garis tetap (1:1)', line: {{ color: '#64748b', dash: 'dash', width: 1.5 }} }}
   ], {{
     ...baseLayout,
     xaxis: {{ ...baseLayout.xaxis, type: 'log', title: 'Harga lama (IDR, log)' }},
@@ -1629,7 +1906,7 @@ function renderValidationChartsAndTable() {{
   Plotly.newPlot('chart-val-score', [{{
     x: bothScored.map(d => d.kitab_score), y: bothScored.map(d => d.lab_score),
     text: bothScored.map(d => `<b>${{d.name}}</b><br>Kitab: ${{d.kitab_score}} | FR: ${{d.lab_score}}`),
-    hoverinfo: 'text', mode: 'markers', marker: {{ size: 7, color: '#111111', opacity: 0.8 }}
+    hoverinfo: 'text', mode: 'markers', marker: {{ size: 7, color: '#2563eb', opacity: 0.85, line: {{ color: '#ffffff', width: 0.6 }} }}
   }}], {{
     ...baseLayout,
     xaxis: {{ ...baseLayout.xaxis, title: 'Skor ulasan Kitab Audio (0–10)' }},
@@ -1842,7 +2119,7 @@ function updateCompare() {{
   if (items.some(d => dims.some(k => d[k] != null))) {{
     Plotly.newPlot('radar-compare', items.map((d, i) => ({{
       type: 'scatterpolar', r: [...dims.map(k => d[k] ?? 0), d[dims[0]] ?? 0], theta: [...dimLabels, dimLabels[0]],
-      fill: 'toself', fillcolor: 'rgba(17,17,17,0.06)', line: {{ color: SERIES_COLORS[i], width: 2.2, dash: SERIES_DASH[i] }}, name: d.name
+      fill: 'toself', fillcolor: SERIES_FILLS[i] || 'rgba(37,99,235,0.14)', line: {{ color: SERIES_COLORS[i], width: 2.3, dash: SERIES_DASH[i] || 'solid' }}, name: d.name
     }})), {{
       paper_bgcolor: '#ffffff', font: {{ family: 'Inter, sans-serif', color: '#111111', size: 10 }},
       polar: {{ bgcolor: '#fafafa', radialaxis: {{ visible: true, range: [0, 10], gridcolor: '#e5e5e5' }} }},
@@ -1853,11 +2130,11 @@ function updateCompare() {{
     document.getElementById('radar-compare').innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:var(--muted);font-size:0.82rem;">Grafik radar dimensi suara belum tersedia untuk kategori produk terpilih.</div>';
   }}
 
-  const withFr = items.map((d, i) => ({{ d, color: SERIES_COLORS[i], dash: SERIES_DASH[i] }})).filter(x => Array.isArray(x.d.fr_curve) && x.d.fr_curve.length);
+  const withFr = items.map((d, i) => ({{ d, color: SERIES_COLORS[i], dash: SERIES_DASH[i] || 'solid' }})).filter(x => Array.isArray(x.d.fr_curve) && x.d.fr_curve.length);
   if (withFr.length) {{
     Plotly.newPlot('h2h-fr-chart', [
-      {{ x: SQUIG.std_freqs, y: SQUIG.target_db, mode: 'lines', name: 'Target', line: {{ color: '#a3a3a3', width: 1.6, dash: 'dot' }} }},
-      ...withFr.map(x => ({{ x: SQUIG.std_freqs, y: x.d.fr_curve, mode: 'lines', name: x.d.name, line: {{ color: x.color, width: 2.3, dash: x.dash }} }}))
+      {{ x: SQUIG.std_freqs, y: SQUIG.target_db, mode: 'lines', name: 'Target', line: {{ color: '#64748b', width: 1.8, dash: 'dash' }} }},
+      ...withFr.map(x => ({{ x: SQUIG.std_freqs, y: x.d.fr_curve, mode: 'lines', name: x.d.name, line: {{ color: x.color, width: 2.4, dash: x.dash }} }}))
     ], {{
       ...baseLayout,
       xaxis: {{ ...baseLayout.xaxis, type: 'log', tickvals: [20, 100, 500, 1000, 3000, 8000, 16000] }},
@@ -1964,7 +2241,7 @@ function renderLeaders(rows) {{
     if (gkDescEl) gkDescEl.textContent = 'Diurutkan berdasarkan selisih skor di atas rata-rata kelas harganya (value residual).';
     Plotly.newPlot('chart-gk-top', [{{
       x: gks.map(d => d.residual), y: gks.map(d => `${{prefix(d)}}${{d.name}} (${{fmtIDR(d.price).replace('Rp ','')}})`),
-      type: 'bar', orientation: 'h', marker: {{ color: '#111111' }}, text: gks.map(d => `+${{d.residual.toFixed(2)}}`), textposition: 'outside'
+      type: 'bar', orientation: 'h', marker: {{ color: '#059669' }}, text: gks.map(d => `+${{d.residual.toFixed(2)}}`), textposition: 'outside'
     }}], {{ ...baseLayout, margin: {{ t: 15, r: 65, b: 40, l: 230 }}, xaxis: {{ ...baseLayout.xaxis, title: 'Value residual' }} }}, {{ responsive: true }});
   }} else {{
     const affordableTopTier = [...rows].filter(d => d.price != null && tierRankScore(d.tier) >= 6.5).sort((a,b) => a.price - b.price || (tierRankScore(b.tier) - tierRankScore(a.tier))).slice(0, 10).reverse();
@@ -1973,7 +2250,7 @@ function renderLeaders(rows) {{
     if (affordableTopTier.length) {{
       Plotly.newPlot('chart-gk-top', [{{
         x: affordableTopTier.map(d => d.price / 1e6), y: affordableTopTier.map(d => `${{prefix(d)}}${{d.name}} (${{d.tier}})`),
-        type: 'bar', orientation: 'h', marker: {{ color: '#111111' }}, text: affordableTopTier.map(d => fmtIDR(d.price).replace('Rp ','')), textposition: 'outside'
+        type: 'bar', orientation: 'h', marker: {{ color: '#059669' }}, text: affordableTopTier.map(d => fmtIDR(d.price).replace('Rp ','')), textposition: 'outside'
       }}], {{ ...baseLayout, margin: {{ t: 15, r: 75, b: 40, l: 230 }}, xaxis: {{ ...baseLayout.xaxis, title: 'Harga pasar (Juta IDR)' }} }}, {{ responsive: true }});
     }} else {{
       document.getElementById('chart-gk-top').innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:var(--muted);font-size:0.82rem;">Belum cukup data harga dan skor regresi untuk grafik ini.</div>';
@@ -1988,7 +2265,7 @@ function renderLeaders(rows) {{
     if (scDescEl) scDescEl.textContent = 'Produk dengan nilai rata-rata tertinggi lintas sumber ulasan dan pengukuran.';
     Plotly.newPlot('chart-score-top', [{{
       x: tops.map(d => d.consensus ?? d.score), y: tops.map(d => `${{prefix(d)}}${{d.name}}`),
-      type: 'bar', orientation: 'h', marker: {{ color: '#525252' }}, text: tops.map(d => `${{d.consensus ?? d.score}}`), textposition: 'outside'
+      type: 'bar', orientation: 'h', marker: {{ color: '#2563eb' }}, text: tops.map(d => `${{d.consensus ?? d.score}}`), textposition: 'outside'
     }}], {{ ...baseLayout, margin: {{ t: 15, r: 60, b: 40, l: 230 }}, xaxis: {{ ...baseLayout.xaxis, range: [0, 10.6], title: 'Skor gabungan' }} }}, {{ responsive: true }});
   }} else {{
     const topByTier = [...rows].filter(d => tierRankScore(d.tier) > 0).sort((a,b) => tierRankScore(b.tier) - tierRankScore(a.tier) || (a.price ?? 1e12) - (b.price ?? 1e12)).slice(0, 10).reverse();
@@ -1997,7 +2274,7 @@ function renderLeaders(rows) {{
     if (topByTier.length) {{
       Plotly.newPlot('chart-score-top', [{{
         x: topByTier.map(d => tierRankScore(d.tier)), y: topByTier.map(d => `${{prefix(d)}}${{d.name}}`),
-        type: 'bar', orientation: 'h', marker: {{ color: '#525252' }}, text: topByTier.map(d => d.tier), textposition: 'outside'
+        type: 'bar', orientation: 'h', marker: {{ color: '#2563eb' }}, text: topByTier.map(d => d.tier), textposition: 'outside'
       }}], {{ ...baseLayout, margin: {{ t: 15, r: 60, b: 40, l: 230 }}, xaxis: {{ ...baseLayout.xaxis, range: [0, 10.8], title: 'Peringkat setara tier' }} }}, {{ responsive: true }});
     }} else {{
       document.getElementById('chart-score-top').innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:var(--muted);font-size:0.82rem;">Belum ada data skor atau tier pada sub-kategori ini.</div>';
@@ -2141,15 +2418,15 @@ function renderGorengan() {{
 function renderOverview(rows) {{
   const macroCats = CATS.filter(c => c !== 'ALL');
   Plotly.newPlot('chart-cat-overview', [
-    {{ x: macroCats.map(c=>c.split(' & ')[0]), y: macroCats.map(c => ALL_DATA.filter(d => d.cat === c).length), name: 'Jumlah produk', type: 'bar', marker: {{ color: '#111111' }} }},
-    {{ x: macroCats.map(c=>c.split(' & ')[0]), y: macroCats.map(c => (median(ALL_DATA.filter(d => d.cat === c && d.price).map(d => d.price)) || 0)/1e6), name: 'Median harga (juta Rp)', type: 'scatter', mode: 'lines+markers', yaxis: 'y2', line: {{ color: '#737373', width: 2.5, dash: 'dash' }} }}
+    {{ x: macroCats.map(c=>c.split(' & ')[0]), y: macroCats.map(c => ALL_DATA.filter(d => d.cat === c).length), name: 'Jumlah produk', type: 'bar', marker: {{ color: '#2563eb' }} }},
+    {{ x: macroCats.map(c=>c.split(' & ')[0]), y: macroCats.map(c => (median(ALL_DATA.filter(d => d.cat === c && d.price).map(d => d.price)) || 0)/1e6), name: 'Median harga (juta Rp)', type: 'scatter', mode: 'lines+markers', yaxis: 'y2', line: {{ color: '#d97706', width: 2.6 }} }}
   ], {{
     ...baseLayout, yaxis: {{ ...baseLayout.yaxis, title: 'Produk' }}, yaxis2: {{ title: 'Juta Rp', overlaying: 'y', side: 'right', gridcolor: 'transparent' }},
     legend: {{ orientation: 'h', y: 1.14 }}, margin: {{ t: 30, r: 50, b: 60, l: 45 }}
   }}, {{ responsive: true }});
 
   const scored = rows.filter(d => d.price && (d.consensus ?? d.score));
-  const tierColors = {{ 'S-Tier': '#111111', 'A-Tier': '#404040', 'B-Tier': '#737373', 'C-Tier': '#a3a3a3', 'D/E-Tier': '#d4d4d4' }};
+  const tierColors = {{ 'S-Tier': '#d97706', 'A-Tier': '#059669', 'B-Tier': '#2563eb', 'C-Tier': '#7c3aed', 'D/E-Tier': '#dc2626' }};
   Plotly.newPlot('chart-scatter', ['S-Tier', 'A-Tier', 'B-Tier', 'C-Tier', 'D/E-Tier'].map(g => {{
     const sub = scored.filter(d => d.tier_group === g);
     return {{
@@ -2166,8 +2443,8 @@ function renderOverview(rows) {{
 function renderSegments(rows) {{
   const brackets = ['< Rp 300rb (Ultra Budget)', 'Rp 300rb - 1jt (Budget)', 'Rp 1jt - 3jt (Mid-Fi)', 'Rp 3jt - 7jt (Upper-Mid)', '> Rp 7jt (Flagship)'];
   Plotly.newPlot('chart-brackets', [
-    {{ x: brackets.map(b=>b.split(' (')[0]), y: brackets.map(b => rows.filter(d => d.price_bracket === b).length), name: 'Produk', type: 'bar', marker: {{ color: '#111111' }} }},
-    {{ x: brackets.map(b=>b.split(' (')[0]), y: brackets.map(b => {{ const sc = rows.filter(d => d.price_bracket === b && (d.consensus??d.score)).map(d => d.consensus??d.score); return sc.length ? sc.reduce((a,x)=>a+x,0)/sc.length : null; }}), name: 'Rerata skor', type: 'scatter', mode: 'lines+markers', yaxis: 'y2', line: {{ color: '#737373', width: 2.5, dash: 'dash' }} }}
+    {{ x: brackets.map(b=>b.split(' (')[0]), y: brackets.map(b => rows.filter(d => d.price_bracket === b).length), name: 'Produk', type: 'bar', marker: {{ color: '#3b82f6' }} }},
+    {{ x: brackets.map(b=>b.split(' (')[0]), y: brackets.map(b => {{ const sc = rows.filter(d => d.price_bracket === b && (d.consensus??d.score)).map(d => d.consensus??d.score); return sc.length ? sc.reduce((a,x)=>a+x,0)/sc.length : null; }}), name: 'Rerata skor', type: 'scatter', mode: 'lines+markers', yaxis: 'y2', line: {{ color: '#dc2626', width: 2.6 }} }}
   ], {{
     ...baseLayout, yaxis: {{ ...baseLayout.yaxis, title: 'Produk' }}, yaxis2: {{ title: 'Skor', overlaying: 'y', side: 'right', range: [0, 10], gridcolor: 'transparent' }},
     legend: {{ orientation: 'h', y: 1.14 }}, margin: {{ t: 30, r: 45, b: 60, l: 45 }}
@@ -2175,7 +2452,7 @@ function renderSegments(rows) {{
 
   const sheets = [...new Set(rows.map(d => d.sheet))].slice(0, 16);
   Plotly.newPlot('chart-subcats', [
-    {{ x: sheets, y: sheets.map(s => rows.filter(d => d.sheet === s).length), name: 'Produk', type: 'bar', marker: {{ color: '#404040' }} }}
+    {{ x: sheets, y: sheets.map(s => rows.filter(d => d.sheet === s).length), name: 'Produk', type: 'bar', marker: {{ color: '#0891b2' }} }}
   ], {{ ...baseLayout, margin: {{ t: 25, r: 20, b: 95, l: 45 }} }}, {{ responsive: true }});
 }}
 
@@ -2286,6 +2563,7 @@ function openModal(id) {{
       ${{priceOverrides[d.id] ? `<button class="btn-sm" onclick="resetCustomPrice(${{d.id}})">Kembalikan</button>` : ''}}
     </div>
     ${{gorHtml}}
+    <div class="stat-row"><span>Kebutuhan daya / DAC</span><span>${{getPowerInfo(d).label}}</span></div>
     <div class="stat-row"><span>Skor gabungan (5 sumber)</span><span><strong>${{d.consensus ?? d.score ?? '-'}} / 10</strong></span></div>
     <div class="stat-row"><span>Kitab / CSI / ATech / Soundmeow</span><span>${{d.kitab_score ?? '-'}} / ${{d.csi_lab_score ?? '-'}} / ${{d.atech_score ?? '-'}} / ${{d.meow_score ?? '-'}}</span></div>
     ${{d.tai_badge ? `
@@ -2303,9 +2581,11 @@ function openModal(id) {{
     <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--border);padding-top:12px;">
       <button class="btn-sm btn-primary" onclick="closeModal(); sendToCompare(${{d.id}});">Bandingkan</button>
       <button class="btn-sm" onclick="closeModal(); openDealCheckFor(${{d.id}});">Cek Worth It</button>
+      ${{d.cat === 'IEM' ? `<button class="btn-sm" onclick="closeModal(); openUpgradeFor(${{d.id}});">Cari Upgrade</button>` : ''}}
       ${{mpButtons(d)}}
       ${{d.csi_squig ? `<a class="btn-sm" href="${{d.csi_squig}}" target="_blank">Kurva CSI</a>` : ''}}
       ${{d.atech_squig ? `<a class="btn-sm" href="${{d.atech_squig}}" target="_blank">Kurva ATech</a>` : ''}}
+      ${{d.is_custom ? `<button class="btn-sm" style="border-color:#dc2626;color:#b91c1c;" onclick="deleteCustomProduct(${{d.id}}); closeModal();">Hapus Produk Input Sendiri</button>` : ''}}
     </div>
   `;
   document.getElementById('detail-modal').classList.add('open');
@@ -2584,12 +2864,12 @@ function updateAutoEQ() {{
   `;
 
   Plotly.newPlot('chart-eq-compare', [
-    {{ x: SQUIG.std_freqs, y: src.fr_curve, mode: 'lines', name: 'Sumber: ' + src.full_name, line: {{ color: '#111111', width: 2.4 }} }},
-    {{ x: SQUIG.std_freqs, y: tgt.fr_curve, mode: 'lines', name: 'Target: ' + tgt.full_name, line: {{ color: '#737373', width: 2.2, dash: 'dash' }} }}
+    {{ x: SQUIG.std_freqs, y: src.fr_curve, mode: 'lines', name: 'Sumber: ' + src.full_name, line: {{ color: '#2563eb', width: 2.5 }} }},
+    {{ x: SQUIG.std_freqs, y: tgt.fr_curve, mode: 'lines', name: 'Target: ' + tgt.full_name, line: {{ color: '#d97706', width: 2.3, dash: 'dash' }} }}
   ], {{ ...baseLayout, xaxis: {{ ...baseLayout.xaxis, type: 'log', tickvals: [20, 100, 500, 1000, 3000, 8000, 16000] }}, yaxis: {{ ...baseLayout.yaxis, range: [-15, 16], title: 'dB' }}, legend: {{ orientation: 'h', y: 1.14 }} }}, {{ responsive: true }});
 
   Plotly.newPlot('chart-eq-delta', [
-    {{ x: SQUIG.std_freqs, y: delta, type: 'bar', name: 'Koreksi (dB)', marker: {{ color: delta.map(v => v >= 0 ? '#111111' : '#a3a3a3') }} }}
+    {{ x: SQUIG.std_freqs, y: delta, type: 'bar', name: 'Koreksi (dB)', marker: {{ color: delta.map(v => v >= 0 ? '#059669' : '#dc2626') }} }}
   ], {{ ...baseLayout, xaxis: {{ ...baseLayout.xaxis, type: 'log', tickvals: [20, 100, 500, 1000, 3000, 8000, 16000] }}, yaxis: {{ ...baseLayout.yaxis, title: 'Gain koreksi (dB)' }} }}, {{ responsive: true }});
 
   document.getElementById('eq-peq-table').innerHTML = `
@@ -2641,10 +2921,11 @@ function saveDealSlots() {{
   if (badge) badge.textContent = activeCnt;
 }}
 
-function evaluateDeal(d, dealPrice, goal = 'balanced') {{
+function evaluateDeal(d, dealPrice, goal = 'balanced', cond = 'new') {{
   const p = Number(dealPrice);
   const normalPrice = d.price || d.price_kitab;
   const discPct = (normalPrice && normalPrice > 0) ? Math.round(((p - normalPrice) / normalPrice) * 1000) / 10 : null;
+  const usedRatio = (cond === 'used' && normalPrice && normalPrice > 0) ? Math.round((p / normalPrice) * 100) : null;
   const reg = SUMMARY.regressions && SUMMARY.regressions[d.cat];
   const scBase = d.consensus ?? d.score;
   let predAtDeal = null;
@@ -2663,7 +2944,12 @@ function evaluateDeal(d, dealPrice, goal = 'balanced') {{
   else raw10 = 0.55 * (qRaw || 6.5) + 0.45 * valTerm;
 
   let adj = 0;
-  if (discPct != null) {{
+  if (cond === 'used' && usedRatio != null) {{
+    if (usedRatio >= 85) adj = -2.2;
+    else if (usedRatio >= 76) adj = -0.9;
+    else if (usedRatio <= 60) adj = 0.75;
+    else if (usedRatio <= 70) adj = 0.35;
+  }} else if (discPct != null) {{
     if (discPct < 0) adj = Math.min(0.8, Math.abs(discPct) * 0.025);
     else if (discPct > 0) adj = -Math.min(1.8, discPct * 0.05);
   }}
@@ -2671,22 +2957,45 @@ function evaluateDeal(d, dealPrice, goal = 'balanced') {{
 
   let status = 'Kurang Worth It';
   let tierCls = 'tier-C';
-  if ((resAtDeal != null && resAtDeal >= 1.5 && (discPct == null || discPct <= 5)) || (discPct != null && discPct <= -20 && (resAtDeal == null || resAtDeal >= 0.8)) || (worthScore >= 85 && (discPct == null || discPct <= 0))) {{
-    status = 'Sangat Worth It';
-    tierCls = 'tier-S';
-  }} else if (((resAtDeal != null && resAtDeal >= 0.6) || worthScore >= 76) && (discPct == null || discPct <= 8)) {{
-    status = 'Worth It';
-    tierCls = 'tier-A';
-  }} else if (((resAtDeal != null && resAtDeal >= -0.3) || worthScore >= 67) && (discPct == null || discPct <= 15)) {{
-    status = 'Cukup Wajar';
-    tierCls = 'tier-B';
-  }} else if ((discPct != null && discPct >= 20) || (resAtDeal != null && resAtDeal <= -0.8)) {{
-    status = 'Tidak Worth It (Kemahalan)';
-    tierCls = 'tier-D';
+  if (cond === 'used' && usedRatio != null) {{
+    if (usedRatio >= 85) {{
+      status = 'Mending Beli Baru (Bekas Kemahalan)';
+      tierCls = 'tier-D';
+    }} else if (usedRatio >= 76) {{
+      status = 'Bekas Agak Tinggi (Tawar Lagi)';
+      tierCls = 'tier-C';
+    }} else if (usedRatio <= 62 && (resAtDeal == null || resAtDeal >= 0.8)) {{
+      status = 'Sangat Worth It (Bekas)';
+      tierCls = 'tier-S';
+    }} else if (usedRatio <= 75 && worthScore >= 73) {{
+      status = 'Worth It (Bekas)';
+      tierCls = 'tier-A';
+    }} else {{
+      status = 'Cukup Wajar (Bekas)';
+      tierCls = 'tier-B';
+    }}
+  }} else {{
+    if ((resAtDeal != null && resAtDeal >= 1.5 && (discPct == null || discPct <= 5)) || (discPct != null && discPct <= -20 && (resAtDeal == null || resAtDeal >= 0.8)) || (worthScore >= 85 && (discPct == null || discPct <= 0))) {{
+      status = 'Sangat Worth It';
+      tierCls = 'tier-S';
+    }} else if (((resAtDeal != null && resAtDeal >= 0.6) || worthScore >= 76) && (discPct == null || discPct <= 8)) {{
+      status = 'Worth It';
+      tierCls = 'tier-A';
+    }} else if (((resAtDeal != null && resAtDeal >= -0.3) || worthScore >= 67) && (discPct == null || discPct <= 15)) {{
+      status = 'Cukup Wajar';
+      tierCls = 'tier-B';
+    }} else if ((discPct != null && discPct >= 20) || (resAtDeal != null && resAtDeal <= -0.8)) {{
+      status = 'Tidak Worth It (Kemahalan)';
+      tierCls = 'tier-D';
+    }}
   }}
 
   const notes = [];
-  if (discPct != null) {{
+  if (cond === 'used' && usedRatio != null) {{
+    if (usedRatio >= 85) notes.push(`Harga bekas sudah ${{usedRatio}}% dari harga baru (${{fmtIDR(normalPrice)}}); lebih aman beli unit baru bergaransi`);
+    else if (usedRatio >= 76) notes.push(`Harga bekas ${{usedRatio}}% dari baru; wajarnya barang seken di kisaran 60%–75% (${{fmtIDR(normalPrice * 0.7)}})`);
+    else notes.push(`Harga bekas ${{usedRatio}}% dari harga baru (${{fmtIDR(normalPrice)}}), pastikan cek kondisi driver, nozzle, dan filter sebelum transaksi`);
+  }} else if (discPct != null) {{
     if (discPct <= -5) notes.push(`Hemat ${{Math.abs(discPct)}}% dari harga normal ${{fmtIDR(normalPrice)}}`);
     else if (discPct >= 10) notes.push(`Lebih mahal +${{discPct}}% dibanding harga pasar ${{fmtIDR(normalPrice)}}`);
     else notes.push(`Dekat dengan harga pasar normal ${{fmtIDR(normalPrice)}}`);
@@ -2700,7 +3009,7 @@ function evaluateDeal(d, dealPrice, goal = 'balanced') {{
     notes.push(`Perhatian treble/sibilance cukup terbuka (+${{d.sibilance_db}} dB), cocok untuk volume sedang`);
   }}
 
-  return {{ dealPrice: p, normalPrice, discPct, predAtDeal, resAtDeal, worthScore, status, tierCls, summary: notes.join(' · ') }};
+  return {{ dealPrice: p, normalPrice, discPct, usedRatio, cond, predAtDeal, resAtDeal, worthScore, status, tierCls, summary: notes.join(' · ') }};
 }}
 
 function populateSingleDealSlotSelect(idx) {{
@@ -2755,10 +3064,17 @@ function renderDealSlots() {{
             <label style="font-size:0.68rem;color:var(--muted);font-weight:600;text-transform:uppercase;">Harga Didapat (IDR)</label>
             <input type="number" id="deal-price-${{idx}}" value="${{slot.price || ''}}" placeholder="cth: 242000" step="1000" oninput="onDealSlotPrice(${{idx}}, this.value)" style="width:100%;margin-top:3px;" />
           </div>
-          <div style="flex:1;">
-            <label style="font-size:0.68rem;color:var(--muted);font-weight:600;text-transform:uppercase;">Catatan Varian</label>
-            <input type="text" id="deal-note-${{idx}}" value="${{String(slot.note || '').replace(/"/g, '&quot;')}}" placeholder="cth: mic cable, DSP" oninput="onDealSlotNote(${{idx}}, this.value)" style="width:100%;margin-top:3px;" />
+          <div style="width:108px;">
+            <label style="font-size:0.68rem;color:var(--muted);font-weight:600;text-transform:uppercase;">Kondisi</label>
+            <select id="deal-cond-${{idx}}" onchange="onDealSlotCond(${{idx}}, this.value)" style="width:100%;margin-top:3px;">
+              <option value="new" ${{(slot.cond || 'new') === 'new' ? 'selected' : ''}}>Baru</option>
+              <option value="used" ${{slot.cond === 'used' ? 'selected' : ''}}>Bekas</option>
+            </select>
           </div>
+        </div>
+        <div>
+          <label style="font-size:0.68rem;color:var(--muted);font-weight:600;text-transform:uppercase;">Catatan Varian / Kelengkapan</label>
+          <input type="text" id="deal-note-${{idx}}" value="${{String(slot.note || '').replace(/"/g, '&quot;')}}" placeholder="cth: mic cable, DSP, mulus no box" oninput="onDealSlotNote(${{idx}}, this.value)" style="width:100%;margin-top:3px;" />
         </div>
       </div>
     </div>
@@ -2793,6 +3109,13 @@ function onDealSlotProduct(idx, val) {{
 function onDealSlotPrice(idx, val) {{
   if (!dealSlots[idx]) return;
   dealSlots[idx].price = val === '' ? '' : Number(val);
+  saveDealSlots();
+  renderDealCheck();
+}}
+
+function onDealSlotCond(idx, val) {{
+  if (!dealSlots[idx]) return;
+  dealSlots[idx].cond = val || 'new';
   saveDealSlots();
   renderDealCheck();
 }}
@@ -2900,7 +3223,7 @@ function renderDealCheck() {{
     const d = ALL_DATA.find(x => x.id === Number(slot.id));
     const p = Number(slot.price);
     if (!d || !p || p < 10000) return null;
-    return {{ d, slot, slotIdx, p, ev: evaluateDeal(d, p, goal) }};
+    return {{ d, slot, slotIdx, p, ev: evaluateDeal(d, p, goal, slot.cond || 'new') }};
   }}).filter(Boolean).sort((a, b) => b.ev.worthScore - a.ev.worthScore || ((b.ev.resAtDeal ?? -99) - (a.ev.resAtDeal ?? -99)));
 
   if (!evaluated.length) {{
@@ -2942,8 +3265,10 @@ function renderDealCheck() {{
 
   cardsEl.innerHTML = evaluated.map((x, idx) => {{
     const d = x.d, ev = x.ev;
+    const pwr = getPowerInfo(d);
+    const condBadge = x.slot.cond === 'used' ? `Bekas · ${{ev.usedRatio ?? '-'}}% dari baru` : 'Baru';
     const discTxt = ev.discPct != null ? `${{ev.discPct > 0 ? '+' : ''}}${{ev.discPct}}% vs normal` : 'Harga acuan';
-    const showAlts = ev.status.includes('Kurang') || ev.status.includes('Tidak') || (ev.discPct != null && ev.discPct > 8);
+    const showAlts = ev.status.includes('Kurang') || ev.status.includes('Tidak') || ev.status.includes('Beli Baru') || ev.status.includes('Tawar') || (ev.discPct != null && ev.discPct > 8);
     const alts = showAlts ? findAlternatives(d, 2, x.p) : [];
     return `
       <div class="compare-card" style="border-top: 3px solid ${{SERIES_COLORS[idx] || '#737373'}};">
@@ -2952,11 +3277,12 @@ function renderDealCheck() {{
           <span class="lab-badge">Skor ${{ev.worthScore}} / 100</span>
         </div>
         <h3><a href="javascript:void(0)" onclick="openModal(${{d.id}})" style="color:var(--text);text-decoration:none;">${{d.name}}</a></h3>
-        <div style="font-size:0.74rem;color:var(--muted);margin-bottom:8px;">${{d.cat}} · ${{d.sheet}}${{x.slot.note ? ' · <strong>' + x.slot.note + '</strong>' : ''}}</div>
+        <div style="font-size:0.74rem;color:var(--muted);margin-bottom:8px;">${{d.cat}} · ${{condBadge}}${{x.slot.note ? ' · <strong>' + x.slot.note + '</strong>' : ''}}</div>
         <div class="stat-row"><span>Harga didapat</span><span><strong>${{fmtIDR(x.p)}}</strong> (${{discTxt}})</span></div>
-        <div class="stat-row"><span>Harga pasar normal</span><span>${{fmtIDR(ev.normalPrice)}}</span></div>
+        <div class="stat-row"><span>Harga baru normal</span><span>${{fmtIDR(ev.normalPrice)}}</span></div>
         <div class="stat-row"><span>Residual di harga ini</span><span class="${{(ev.resAtDeal ?? 0) >= 0 ? 'pos' : 'neg'}}">${{ev.resAtDeal != null ? (ev.resAtDeal >= 0 ? '+' : '') + ev.resAtDeal.toFixed(2) : '-'}}</span></div>
         <div class="stat-row"><span>Skor gabungan / FR</span><span>${{d.consensus ?? d.score ?? d.tier}}${{d.lab_score ? ' / FR ' + d.lab_score : ''}}</span></div>
+        <div class="stat-row"><span>Kebutuhan daya</span><span>${{pwr.needDac ? 'Disarankan Dongle DAC' : 'Aman colok HP/laptop'}}</span></div>
         <div class="stat-row"><span>Sub-bass / Sibilance</span><span>${{d.sub_bass_db != null ? '+' + d.sub_bass_db : '-'}} / ${{d.sibilance_db != null ? '+' + d.sibilance_db : '-'}} dB</span></div>
         <p style="font-size:0.76rem;color:var(--muted);margin-top:8px;">${{ev.summary}}</p>
         ${{d.tai_verdict ? `<p style="font-size:0.74rem;color:var(--subtle);margin-top:4px;">Komunitas TAI: ${{d.tai_verdict}}</p>` : ''}}
@@ -2976,8 +3302,9 @@ function renderDealCheck() {{
 
   if (evaluated.length >= 2) {{
     const dealMetrics = [
+      {{ label: 'Kondisi unit', higherBetter: null, get: x => x.slot.cond === 'used' ? `Bekas (${{x.ev.usedRatio ?? '-'}}% baru)` : 'Baru', fmt: v => v }},
       {{ label: 'Harga promo didapat (lebih murah)', higherBetter: false, get: x => x.p, fmt: v => fmtIDR(v) }},
-      {{ label: 'Selisih vs harga pasar (%)', higherBetter: false, get: x => x.ev.discPct, fmt: v => v != null ? (v > 0 ? '+' : '') + v + '%' : '-' }},
+      {{ label: 'Selisih vs harga baru (%)', higherBetter: false, get: x => x.ev.discPct, fmt: v => v != null ? (v > 0 ? '+' : '') + v + '%' : '-' }},
       {{ label: 'Skor Worth It (0–100)', higherBetter: true, get: x => x.ev.worthScore, fmt: v => v + ' / 100' }},
       {{ label: 'Value residual di harga ini', higherBetter: true, get: x => x.ev.resAtDeal, fmt: v => v != null ? (v >= 0 ? '+' : '') + v.toFixed(2) : '-' }},
       {{ label: 'Skor gabungan (5 sumber)', higherBetter: true, get: x => x.d.consensus ?? x.d.score, fmt: v => v != null ? v + ' / 10' : '-' }},
@@ -3027,7 +3354,7 @@ function renderDealCheck() {{
     mode: 'markers+text',
     textposition: 'top center',
     name: 'Kandidat Promo',
-    marker: {{ size: evaluated.map((_, idx) => idx === 0 ? 12 : 9), color: evaluated.map((_, idx) => idx === 0 ? '#111111' : '#737373'), line: {{ color: '#ffffff', width: 1 }} }}
+    marker: {{ size: evaluated.map((_, idx) => idx === 0 ? 12 : 9), color: evaluated.map((_, idx) => SERIES_COLORS[idx] || '#737373'), line: {{ color: '#ffffff', width: 1 }} }}
   }}];
   const regIem = SUMMARY.regressions && SUMMARY.regressions['IEM'];
   if (regIem && evaluated.some(x => x.d.cat === 'IEM')) {{
@@ -3036,7 +3363,7 @@ function renderDealCheck() {{
     traces.push({{
       x: [minP, maxP],
       y: [regIem.intercept + regIem.slope_per_10x * Math.log10(minP), regIem.intercept + regIem.slope_per_10x * Math.log10(maxP)],
-      mode: 'lines', name: 'Rata-rata kelas harga IEM', line: {{ color: '#a3a3a3', width: 1.8, dash: 'dash' }}
+      mode: 'lines', name: 'Rata-rata kelas harga IEM', line: {{ color: '#64748b', width: 1.8, dash: 'dash' }}
     }});
   }}
   Plotly.newPlot('chart-deal-compare', traces, {{
@@ -3051,10 +3378,10 @@ function renderDealCheck() {{
   const withFr = evaluated.filter(x => Array.isArray(x.d.fr_curve) && x.d.fr_curve.length);
   if (withFr.length) {{
     Plotly.newPlot('chart-deal-fr', [
-      {{ x: SQUIG.std_freqs, y: SQUIG.target_db, mode: 'lines', name: 'Target', line: {{ color: '#a3a3a3', width: 1.6, dash: 'dot' }} }},
+      {{ x: SQUIG.std_freqs, y: SQUIG.target_db, mode: 'lines', name: 'Target', line: {{ color: '#64748b', width: 1.6, dash: 'dot' }} }},
       ...withFr.map((x, idx) => ({{
         x: SQUIG.std_freqs, y: x.d.fr_curve, mode: 'lines', name: x.d.name,
-        line: {{ color: SERIES_COLORS[idx] || '#737373', width: idx === 0 ? 2.5 : 2.1, dash: SERIES_DASH[idx] || 'solid' }}
+        line: {{ color: SERIES_COLORS[idx] || '#737373', width: idx === 0 ? 2.6 : 2.2, dash: SERIES_DASH[idx] || 'solid' }}
       }}))
     ], {{
       ...baseLayout,
@@ -3068,14 +3395,714 @@ function renderDealCheck() {{
   }}
 }}
 
+// PANDUAN CEPAT PEMULA (4 LANGKAH)
+const WIZ_OPTS = {{
+  cat: [
+    {{ v: 'IEM', l: 'IEM (Earphone Kabel)' }},
+    {{ v: 'TWS & OWS', l: 'TWS / Wireless' }},
+    {{ v: 'Headphone & Headset', l: 'Headphone' }},
+    {{ v: 'Speaker & Soundbar', l: 'Speaker' }},
+    {{ v: 'DAC, Amp & DAP', l: 'Dongle DAC / DAP' }},
+    {{ v: 'Mikrofon', l: 'Mikrofon' }},
+    {{ v: 'Eartips', l: 'Eartips' }}
+  ],
+  budget: [
+    {{ v: 300000, l: '≤ 300rb' }},
+    {{ v: 600000, l: '≤ 600rb' }},
+    {{ v: 1000000, l: '≤ 1 Juta' }},
+    {{ v: 2500000, l: '≤ 2,5 Juta' }},
+    {{ v: 5000000, l: '≤ 5 Juta' }},
+    {{ v: 500000000, l: 'Bebas' }}
+  ],
+  use: [
+    {{ v: 'all', l: 'Serba Bisa / Harian' }},
+    {{ v: 'genre_pop', l: 'Pop & Musik Modern' }},
+    {{ v: 'genre_rock', l: 'Rock / Metal' }},
+    {{ v: 'genre_edm', l: 'EDM / Hip-Hop' }},
+    {{ v: 'genre_jpop', l: 'J-Pop / K-Pop / Anime' }},
+    {{ v: 'genre_acoustic', l: 'Akustik & Vokal' }},
+    {{ v: 'genre_gaming', l: 'Game FPS / Call' }}
+  ],
+  taste: [
+    {{ v: 'balanced', l: 'Aman & Seimbang' }},
+    {{ v: 'bass', l: 'Bass Terasa Nendang' }},
+    {{ v: 'vocal', l: 'Vokal Jelas & Bersih' }},
+    {{ v: 'antisib', l: 'Sensitif Treble (Anti-Pedas)' }},
+    {{ v: 'smallear', l: 'Telinga Kecil (Nozzle Ramping)' }}
+  ]
+}};
+
+function setWiz(field, val) {{
+  wizState[field] = field === 'budget' ? Number(val) : val;
+  saveUIState();
+  renderWizard();
+}}
+
+function renderWizard() {{
+  const mapGrp = (elId, field, arr) => {{
+    const el = document.getElementById(elId);
+    if (!el) return;
+    el.innerHTML = arr.map(o => `<button class="pill-choice ${{String(wizState[field]) === String(o.v) ? 'active' : ''}}" onclick="setWiz('${{field}}', '${{o.v}}')">${{o.l}}</button>`).join('');
+  }};
+  mapGrp('wiz-cat-pills', 'cat', WIZ_OPTS.cat);
+  mapGrp('wiz-budget-pills', 'budget', WIZ_OPTS.budget);
+  mapGrp('wiz-use-pills', 'use', WIZ_OPTS.use);
+  mapGrp('wiz-taste-pills', 'taste', WIZ_OPTS.taste);
+
+  const outEl = document.getElementById('wizard-results');
+  if (!outEl) return;
+
+  let pool = ALL_DATA.filter(d => d.cat === wizState.cat && !getGorenganInfo(d).isGorengan);
+  let withinB = wizState.budget < 500000000 ? pool.filter(d => d.price != null && d.price <= wizState.budget) : pool;
+  if (!withinB.length) withinB = pool.filter(d => d.price != null).sort((a, b) => a.price - b.price);
+  if (!withinB.length) withinB = pool;
+
+  if (wizState.taste === 'antisib') {{
+    const f = withinB.filter(d => (d.sibilance_db == null || d.sibilance_db <= 5.8) && !(d.tai_warning || '').toLowerCase().includes('bright'));
+    if (f.length >= 2) withinB = f;
+  }} else if (wizState.taste === 'smallear') {{
+    const f = withinB.filter(d => !(d.tai_warning || '').toLowerCase().includes('nozzle') || !(d.tai_warning || '').toLowerCase().includes('besar'));
+    if (f.length >= 2) withinB = f;
+  }}
+
+  const scoreItem = d => {{
+    let sc = effScore(d) * 1.0 + (d.residual ?? 0) * 0.45 + ((d.source_count || 1) >= 2 ? 0.5 : 0);
+    if (wizState.use !== 'all' && d[wizState.use] != null) sc += (d[wizState.use] - 7.5) * 0.9;
+    if (wizState.taste === 'bass' && d.sub_bass_db != null) sc += d.sub_bass_db * 0.12;
+    if (wizState.taste === 'vocal' && d.upper_mid_db != null) sc += Math.min(8, d.upper_mid_db) * 0.12;
+    if (wizState.taste === 'antisib' && d.sibilance_db != null) sc -= Math.max(0, d.sibilance_db - 5.5) * 0.3;
+    return sc;
+  }};
+
+  const sorted = [...withinB].sort((a, b) => scoreItem(b) - scoreItem(a));
+  const p1 = sorted[0];
+  const cheaperCandidates = sorted.slice(1).filter(x => x.price && (!p1?.price || x.price < p1.price * 0.85));
+  const p2 = cheaperCandidates[0] || sorted[1];
+  const p3 = sorted.find(x => x.id !== p1?.id && x.id !== p2?.id) || sorted[2];
+  const picks = [
+    p1 ? {{ d: p1, badge: 'Pilihan #1 Paling Aman' }} : null,
+    p2 && p2.id !== p1?.id ? {{ d: p2, badge: 'Alternatif Lebih Hemat' }} : null,
+    p3 && p3.id !== p1?.id && p3.id !== p2?.id ? {{ d: p3, badge: 'Opsi Pembanding Lain' }} : null
+  ].filter(Boolean);
+
+  if (!picks.length) {{
+    outEl.innerHTML = '<p style="color:var(--muted);">Belum ada produk yang cocok untuk kombinasi ini.</p>';
+    return;
+  }}
+
+  outEl.innerHTML = picks.map(({{ d, badge }}) => {{
+    const pwr = getPowerInfo(d);
+    let simpleDesc = 'Suaranya seimbang untuk pemakaian harian tanpa membuat telinga cepat lelah.';
+    if (wizState.taste === 'bass') simpleDesc = 'Porsi bass lebih berisi sehingga ketukan drum dan musik modern terasa bertenaga.';
+    else if (wizState.taste === 'vocal') simpleDesc = 'Suara vokal terdengar jelas dan bersih di depan instrumen.';
+    else if (wizState.taste === 'antisib') simpleDesc = 'Suara atasnya lebih kalem dan minim desis tajam sehingga nyaman dipakai lama.';
+    else if (d.tai_verdict) simpleDesc = d.tai_verdict;
+
+    return `
+      <div class="rec-card">
+        <div>
+          <div class="rec-meta" style="margin-bottom:8px;">
+            <span class="tier-pill ${{tierClass(d.tier_group)}}">${{badge}}</span>
+            <span style="margin-left:auto;text-align:right;">${{formatPriceBadge(d)}}</span>
+          </div>
+          <h3>${{d.name}}</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;">
+            <span class="power-tag">${{pwr.label}}</span>
+          </div>
+          <p style="font-size:0.79rem;color:var(--text);margin-top:8px;">${{simpleDesc}}</p>
+          ${{d.tai_warning ? `<p class="warn-text">Perhatian: ${{d.tai_warning}}</p>` : ''}}
+        </div>
+        <div class="rec-reason">Skor gabungan <strong>${{d.consensus ?? d.score ?? d.tier}}</strong>${{d.best_genres ? ' · Cocok untuk: ' + d.best_genres : ''}}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding-top:6px;border-top:1px solid var(--border);">
+          <div style="display:flex;gap:5px;">
+            <button class="btn-sm btn-primary" onclick="openModal(${{d.id}})">Rincian</button>
+            <button class="btn-sm" onclick="openDealCheckFor(${{d.id}})">Cek Harga</button>
+          </div>
+          ${{mpButtons(d)}}
+        </div>
+      </div>
+    `;
+  }}).join('');
+}}
+
+// PENCARI JALUR UPGRADE
+function calcFrRmse(c1, c2) {{
+  if (!Array.isArray(c1) || !Array.isArray(c2) || !c1.length || c1.length !== c2.length) return null;
+  let sum = 0;
+  for (let i = 0; i < c1.length; i++) {{
+    const diff = c1[i] - c2[i];
+    sum += diff * diff;
+  }}
+  return Math.sqrt(sum / c1.length);
+}}
+
+function filterUpgBaseList() {{
+  const sel = document.getElementById('upg-select');
+  const cnt = document.getElementById('upg-cnt-label');
+  if (!sel) return;
+  const prev = sel.value;
+  const q = (document.getElementById('upg-search')?.value || '').trim().toLowerCase();
+  let list = ALL_DATA.filter(d => d.cat === 'IEM');
+  if (q) list = list.filter(d => d.name.toLowerCase().includes(q) || d.sheet.toLowerCase().includes(q));
+  list.sort((a, b) => (Array.isArray(b.fr_curve) ? 1 : 0) - (Array.isArray(a.fr_curve) ? 1 : 0) || effScore(b) - effScore(a));
+  const shown = list.slice(0, 220);
+  sel.innerHTML = shown.map(d => `<option value="${{d.id}}">${{d.name}} (${{fmtIDR(d.price)}} · Skor ${{effScore(d).toFixed(2)}})</option>`).join('');
+  if (prev && [...sel.options].some(o => o.value === prev)) {{
+    sel.value = prev;
+  }} else if (!prev && shown.length) {{
+    const def = shown.find(d => d.name.toLowerCase().includes('chu 2')) || shown.find(d => d.name.toLowerCase().includes('cai wenji')) || shown[0];
+    sel.value = String(def.id);
+  }} else if (q && shown.length) {{
+    sel.value = String(shown[0].id);
+  }}
+  if (cnt) cnt.textContent = q ? `(${{list.length}} cocok)` : '';
+}}
+
+function setUpgBudget(v) {{
+  document.getElementById('upg-budget').value = v;
+  saveUIState();
+  renderUpgradePath();
+}}
+
+function openUpgradeFor(id) {{
+  const d = ALL_DATA.find(x => x.id === id);
+  if (!d) return;
+  const sEl = document.getElementById('upg-search');
+  if (sEl) sEl.value = '';
+  filterUpgBaseList();
+  ensureSelectValue('upg-select', id, () => `${{d.name}} (${{fmtIDR(d.price)}})`);
+  document.getElementById('upg-select').value = String(id);
+  const bEl = document.getElementById('upg-budget');
+  if (bEl && d.price && Number(bEl.value) <= d.price) bEl.value = Math.round(d.price * 3.5);
+  renderUpgradePath();
+  saveUIState();
+  switchTab('upgrade');
+}}
+
+function renderUpgradePath() {{
+  const sel = document.getElementById('upg-select');
+  const baseInfoEl = document.getElementById('upg-base-info');
+  const simEl = document.getElementById('upg-similar-cards');
+  const conEl = document.getElementById('upg-contrast-cards');
+  const chartEl = document.getElementById('chart-upg-fr');
+  if (!sel || !baseInfoEl || !simEl || !conEl || !chartEl) return;
+
+  const base = ALL_DATA.find(d => d.id === Number(sel.value));
+  const maxB = Number(document.getElementById('upg-budget')?.value) || 500000000;
+  const taste = document.getElementById('upg-taste')?.value || 'all';
+  if (!base) {{
+    baseInfoEl.innerHTML = '';
+    simEl.innerHTML = '';
+    conEl.innerHTML = '';
+    return;
+  }}
+
+  const baseSc = effScore(base);
+  const pwrBase = getPowerInfo(base);
+  baseInfoEl.innerHTML = `
+    <div class="verdict-box" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+      <div>
+        <span style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);font-weight:600;">IEM acuan saat ini</span>
+        <h3 style="font-size:1.05rem;margin-top:2px;">${{base.name}} (${{fmtIDR(base.price)}})</h3>
+        <div style="font-size:0.78rem;color:var(--muted);">Skor ${{baseSc.toFixed(2)}}/10 · ${{base.tuning_sig || base.sheet}}${{base.sub_bass_db != null ? ` · Sub-bass +${{base.sub_bass_db}} dB, Sibilance +${{base.sibilance_db}} dB` : ''}}</div>
+      </div>
+      <span class="power-tag">${{pwrBase.label}}</span>
+    </div>
+  `;
+
+  let cands = ALL_DATA.filter(d => d.cat === 'IEM' && d.id !== base.id && d.price != null && d.price <= maxB && !getGorenganInfo(d).isGorengan);
+  let realUpgrades = cands.filter(d => effScore(d) > baseSc + 0.08 && (!base.price || d.price >= base.price * 0.9));
+  if (realUpgrades.length < 4) realUpgrades = cands.filter(d => effScore(d) >= baseSc - 0.15);
+
+  if (taste === 'bassier') {{
+    const f = realUpgrades.filter(d => d.sub_bass_db != null && base.sub_bass_db != null ? d.sub_bass_db >= base.sub_bass_db + 1.0 : true);
+    if (f.length >= 2) realUpgrades = f;
+  }} else if (taste === 'warmer') {{
+    const f = realUpgrades.filter(d => (d.sibilance_db == null || d.sibilance_db <= 6.2) && ((d.mid_bass_db ?? 3) >= 2.5));
+    if (f.length >= 2) realUpgrades = f;
+  }} else if (taste === 'cleaner') {{
+    const f = realUpgrades.filter(d => (d.rmse_db == null || d.rmse_db <= 3.0) && (d.upper_mid_db == null || d.upper_mid_db >= 5.5));
+    if (f.length >= 2) realUpgrades = f;
+  }}
+
+  const enriched = realUpgrades.map(d => {{
+    const rmse = calcFrRmse(base.fr_curve, d.fr_curve);
+    const simPct = rmse != null ? Math.max(30, Math.min(99, Math.round(100 - rmse * 12))) : null;
+    let featDist = 2.0;
+    if (rmse != null) featDist = rmse;
+    else if (d.sub_bass_db != null && base.sub_bass_db != null) {{
+      featDist = Math.abs(d.sub_bass_db - base.sub_bass_db) * 0.35 + Math.abs((d.upper_mid_db || 6) - (base.upper_mid_db || 6)) * 0.45;
+    }}
+    return {{ d, rmse, simPct, featDist, scoreGain: Math.round((effScore(d) - baseSc) * 100) / 100 }};
+  }});
+
+  const similarList = [...enriched].sort((a, b) => a.featDist - b.featDist || b.scoreGain - a.scoreGain).slice(0, 4);
+  const similarIds = new Set(similarList.map(x => x.d.id));
+  const contrastList = [...enriched].filter(x => !similarIds.has(x.d.id))
+    .sort((a, b) => (b.featDist >= 2.0 ? 1 : 0) - (a.featDist >= 2.0 ? 1 : 0) || b.scoreGain - a.scoreGain)
+    .slice(0, 4);
+
+  const renderUpgCard = (x, labelTag) => {{
+    const d = x.d;
+    const pwr = getPowerInfo(d);
+    const diffP = base.price && d.price ? d.price - base.price : null;
+    return `
+      <div class="compare-card" style="padding:14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
+          <span class="tier-pill ${{tierClass(d.tier_group)}}">${{labelTag}} · ${{d.tier}}</span>
+          <span class="lab-badge">${{x.simPct != null ? 'Mirip ' + x.simPct + '%' : (d.tuning_sig || d.sheet)}}</span>
+        </div>
+        <h3><a href="javascript:void(0)" onclick="openModal(${{d.id}})" style="color:var(--text);text-decoration:none;">${{d.name}}</a></h3>
+        <div style="font-size:0.78rem;color:var(--muted);margin:4px 0;">
+          <strong>${{fmtIDR(d.price)}}</strong>${{diffP != null && diffP > 0 ? ` (nambah ${{fmtIDR(diffP)}})` : ''}} · Skor <strong>${{effScore(d).toFixed(2)}}</strong> (${{x.scoreGain >= 0 ? '+' : ''}}${{x.scoreGain}})
+        </div>
+        <div style="margin-bottom:6px;"><span class="power-tag">${{pwr.label}}</span></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn-sm" onclick="openModal(${{d.id}})">Rincian</button>
+          <button class="btn-sm btn-primary" onclick="comparePair(${{base.id}}, ${{d.id}})">Adu dengan ${{base.name}}</button>
+          <button class="btn-sm" onclick="openDealCheckFor(${{d.id}})">Cek Harga</button>
+        </div>
+      </div>
+    `;
+  }};
+
+  simEl.innerHTML = similarList.length
+    ? similarList.map((x, idx) => renderUpgCard(x, `Searah #${{idx + 1}}`)).join('')
+    : '<p style="color:var(--muted);font-size:0.82rem;">Tidak ditemukan kandidat upgrade searah di batas dana ini. Naikkan anggaran upgrade di atas.</p>';
+
+  conEl.innerHTML = contrastList.length
+    ? contrastList.map((x, idx) => renderUpgCard(x, `Kontras #${{idx + 1}}`)).join('')
+    : '<p style="color:var(--muted);font-size:0.82rem;">Tidak ada kandidat kontras tambahan di rentang harga ini.</p>';
+
+  Plotly.purge('chart-upg-fr');
+  const topSim = similarList[0]?.d;
+  const frTraces = [{{ x: SQUIG.std_freqs, y: SQUIG.target_db, mode: 'lines', name: 'Target Harman/Balanced', line: {{ color: '#94a3b8', width: 1.6, dash: 'dot' }} }}];
+  if (Array.isArray(base.fr_curve) && base.fr_curve.length) {{
+    frTraces.push({{ x: SQUIG.std_freqs, y: base.fr_curve, mode: 'lines', name: 'Sekarang: ' + base.name, line: {{ color: '#64748b', width: 2.2, dash: 'dash' }} }});
+  }}
+  if (topSim && Array.isArray(topSim.fr_curve) && topSim.fr_curve.length) {{
+    frTraces.push({{ x: SQUIG.std_freqs, y: topSim.fr_curve, mode: 'lines', name: 'Upgrade #1: ' + topSim.name, line: {{ color: '#2563eb', width: 2.7 }} }});
+  }}
+  if (frTraces.length > 1) {{
+    Plotly.newPlot('chart-upg-fr', frTraces, {{
+      ...baseLayout,
+      xaxis: {{ ...baseLayout.xaxis, type: 'log', tickvals: [20, 100, 500, 1000, 3000, 8000, 16000] }},
+      yaxis: {{ ...baseLayout.yaxis, range: [-15, 16], title: 'dB' }},
+      legend: {{ orientation: 'h', y: 1.14 }},
+      margin: {{ t: 28, r: 16, b: 40, l: 42 }}
+    }}, {{ responsive: true }});
+  }} else {{
+    chartEl.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:var(--muted);font-size:0.82rem;">Salah satu model belum memiliki kurva pengukuran FR di database.</div>';
+  }}
+}}
+
+// KAMUS ISTILAH
+function openGlossary() {{ document.getElementById('glossary-modal')?.classList.add('open'); }}
+function closeGlossary() {{ document.getElementById('glossary-modal')?.classList.remove('open'); }}
+
+// LINK BAGIKAN HASIL (SHAREABLE URL)
+function copyShareUrl(mode) {{
+  const params = new URLSearchParams();
+  params.set('tab', mode);
+  if (mode === 'dealcheck') {{
+    params.set('goal', document.getElementById('deal-goal')?.value || 'balanced');
+    const enc = dealSlots.filter(s => s.id !== '' && Number(s.price) >= 10000)
+      .map(s => `${{s.id}}:${{Math.round(s.price)}}:${{s.cond || 'new'}}:${{encodeURIComponent(s.note || '')}}`).join('|');
+    params.set('deals', enc);
+  }} else if (mode === 'compare') {{
+    params.set('goal', document.getElementById('cmp-goal')?.value || 'balanced');
+    const ids = ['cmp-1','cmp-2','cmp-3','cmp-4'].map(id => document.getElementById(id)?.value).filter(Boolean);
+    params.set('ids', ids.join(','));
+  }} else if (mode === 'upgrade') {{
+    params.set('base', document.getElementById('upg-select')?.value || '');
+    params.set('max', document.getElementById('upg-budget')?.value || '1500000');
+    params.set('taste', document.getElementById('upg-taste')?.value || 'all');
+  }} else if (mode === 'squig') {{
+    const sq = ['sq-1','sq-2','sq-3','sq-4'].map(id => document.getElementById(id)?.value).filter(v => v !== '');
+    params.set('sq', sq.join(','));
+  }} else if (mode === 'autoeq') {{
+    params.set('src', document.getElementById('eq-src')?.value || '');
+    params.set('tgt', document.getElementById('eq-tgt')?.value || '');
+  }}
+  const baseUrl = window.location.href.split('?')[0].split('#')[0];
+  const fullUrl = `${{baseUrl}}?${{params.toString()}}`;
+  if (navigator.clipboard && window.isSecureContext) {{
+    navigator.clipboard.writeText(fullUrl).then(() => alert('Link perbandingan berhasil disalin ke clipboard:\\n' + fullUrl))
+      .catch(() => window.prompt('Salin link perbandingan berikut:', fullUrl));
+  }} else {{
+    window.prompt('Salin link perbandingan berikut:', fullUrl);
+  }}
+}}
+
+function applyUrlParams() {{
+  if (!window.location.search) return false;
+  const params = new URLSearchParams(window.location.search);
+  const tab = params.get('tab');
+  if (!tab || !document.getElementById('tab-' + tab)) return false;
+
+  if (tab === 'dealcheck') {{
+    if (params.get('goal')) document.getElementById('deal-goal').value = params.get('goal');
+    const rawDeals = params.get('deals');
+    if (rawDeals) {{
+      const parsed = rawDeals.split('|').map(part => {{
+        const [id, price, cond, note] = part.split(':');
+        return {{ id: id || '', price: Number(price) || '', cond: cond === 'used' ? 'used' : 'new', note: decodeURIComponent(note || ''), query: '' }};
+      }}).filter(x => x.id);
+      if (parsed.length) {{
+        while (parsed.length < 3) parsed.push({{ id: '', price: '', cond: 'new', note: '', query: '' }});
+        dealSlots = parsed;
+        renderDealSlots();
+        renderDealCheck();
+      }}
+    }}
+  }} else if (tab === 'compare') {{
+    if (params.get('goal')) document.getElementById('cmp-goal').value = params.get('goal');
+    const ids = (params.get('ids') || '').split(',').filter(Boolean);
+    if (ids.length) {{
+      ['cmp-1','cmp-2','cmp-3','cmp-4'].forEach((sid, idx) => {{
+        const v = ids[idx] || '';
+        ensureSelectValue(sid, v, idStr => {{
+          const d = ALL_DATA.find(x => x.id === Number(idStr));
+          return d ? `${{d.name}} (${{fmtIDR(d.price)}})` : null;
+        }});
+        if (!v) document.getElementById(sid).value = '';
+      }});
+      updateCompare();
+    }}
+  }} else if (tab === 'upgrade') {{
+    if (params.get('max')) document.getElementById('upg-budget').value = params.get('max');
+    if (params.get('taste')) document.getElementById('upg-taste').value = params.get('taste');
+    if (params.get('base')) {{
+      const bId = params.get('base');
+      ensureSelectValue('upg-select', bId, idStr => {{
+        const d = ALL_DATA.find(x => x.id === Number(idStr));
+        return d ? `${{d.name}} (${{fmtIDR(d.price)}})` : null;
+      }});
+      document.getElementById('upg-select').value = String(bId);
+    }}
+    renderUpgradePath();
+  }} else if (tab === 'squig') {{
+    const sq = (params.get('sq') || '').split(',').filter(v => v !== '');
+    if (sq.length) {{
+      ['sq-1','sq-2','sq-3','sq-4'].forEach((sid, idx) => {{
+        document.getElementById(sid).value = sq[idx] ?? '';
+      }});
+      updateSquigChart();
+    }}
+  }} else if (tab === 'autoeq') {{
+    if (params.get('src')) document.getElementById('eq-src').value = params.get('src');
+    if (params.get('tgt')) document.getElementById('eq-tgt').value = params.get('tgt');
+    updateAutoEQ();
+  }}
+
+  const bEl = document.getElementById('share-banner');
+  if (bEl) {{
+    bEl.innerHTML = `<div class="note-box" style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+      <span>Anda membuka halaman dari link bagikan (<strong>${{tab}}</strong>). Seluruh pilihan dan harga sudah dimuat otomatis.</span>
+      <button class="btn-sm" onclick="document.getElementById('share-banner').innerHTML=''">Tutup</button>
+    </div>`;
+  }}
+  switchTab(tab, null, true);
+  return true;
+}}
+
+// TAMBAH PRODUK SENDIRI (localStorage)
+const CUSTOM_PRODUCTS_KEY = 'katalog_audio_custom_products_v1';
+let customProducts = [];
+
+function updateCustomBadges() {{
+  const cnt = customProducts.length;
+  const b1 = document.getElementById('custom-prod-cnt');
+  if (b1) b1.textContent = cnt ? `(${{cnt}})` : '';
+  const b2 = document.getElementById('sb-total-txt');
+  if (b2) b2.textContent = ALL_DATA.length.toLocaleString('id-ID');
+  const b3 = document.getElementById('nav-total-cnt');
+  if (b3) b3.textContent = ALL_DATA.length;
+}}
+
+function computeCustomRegression(rec) {{
+  const reg = SUMMARY.regressions && SUMMARY.regressions[rec.cat];
+  const sc = rec.consensus ?? rec.score;
+  if (reg && sc != null && rec.price > 0) {{
+    const pred = reg.intercept + reg.slope_per_10x * Math.log10(rec.price);
+    rec.predicted = Math.round(pred * 100) / 100;
+    rec.residual = Math.round((sc - pred) * 100) / 100;
+  }} else {{
+    rec.predicted = null;
+    rec.residual = null;
+  }}
+  rec.orig_predicted = rec.predicted;
+  rec.orig_residual = rec.residual;
+}}
+
+function loadCustomProducts() {{
+  try {{
+    customProducts = JSON.parse(localStorage.getItem(CUSTOM_PRODUCTS_KEY) || '[]');
+    if (!Array.isArray(customProducts)) customProducts = [];
+  }} catch(e) {{ customProducts = []; }}
+  for (let i = ALL_DATA.length - 1; i >= 0; i--) {{
+    if (ALL_DATA[i].is_custom) ALL_DATA.splice(i, 1);
+  }}
+  customProducts.forEach((cp, idx) => {{
+    const p = cp.price > 0 ? Number(cp.price) : null;
+    const sc = cp.score != null && cp.score !== '' ? Number(cp.score) : null;
+    let tier = cp.tier || '-';
+    if (tier === 'AUTO' || !tier) {{
+      tier = sc == null ? '-' : (sc >= 9.0 ? 'S' : sc >= 8.35 ? 'A' : sc >= 7.65 ? 'B' : sc >= 6.8 ? 'C' : 'D');
+    }}
+    const tierGroup = tier !== '-' ? `${{tier}}-Tier` : 'Unknown';
+    const rec = {{
+      id: Number(cp.id) || (100000 + idx),
+      is_custom: true,
+      cat: cp.cat || 'IEM',
+      sheet: cp.sheet || `${{cp.cat || 'Produk'}} (Input Sendiri)`,
+      name: String(cp.name || 'Produk Kustom'),
+      highlight: cp.review ? cp.review.slice(0, 75) : 'Produk input pengguna (tersimpan di browser)',
+      tier: `${{tier}} (User)`,
+      tier_group: tierGroup,
+      price: p,
+      orig_price: p,
+      price_kitab: p,
+      price_diff_pct: 0,
+      orig_price_diff_pct: 0,
+      price_source: p ? 'Input Pengguna' : 'Tanpa Harga',
+      orig_price_source: p ? 'Input Pengguna' : 'Tanpa Harga',
+      price_bracket: calcBracket(p),
+      orig_price_bracket: calcBracket(p),
+      score: sc,
+      kitab_score: sc,
+      csi_lab_score: null,
+      consensus: sc,
+      source: 'Input Pengguna (Lokal)',
+      source_count: 1,
+      agreement_pct: null,
+      fr_curve: null,
+      mid_bass_db: null,
+      treble_air_db: null,
+      predicted: null,
+      residual: null,
+      bass: sc,
+      lo_mid: sc,
+      hi_mid: sc,
+      treble: sc,
+      voc: sc,
+      specs: cp.specs || '',
+      review: cp.review || 'Ditambahkan langsung oleh pengguna melalui form Katalog Audio.',
+      csi_name: null,
+      csi_price: null,
+      csi_shop: cp.url || '',
+      csi_squig: '',
+      lab_score: null,
+      rmse_db: null,
+      tuning_sig: cp.tuning || '',
+      sub_bass_db: null,
+      upper_mid_db: null,
+      sibilance_db: null,
+      toped_url: cp.url || '',
+      shopee_url: '',
+      tiktok_url: '',
+      live_price: null,
+      live_orig: null,
+      in_stock: null,
+      mp_rating: '',
+      mp_sold: '',
+      atech_name: null,
+      atech_squig: '',
+      atech_score: null,
+      meow_score: null,
+      genre_pop: sc,
+      genre_rock: sc,
+      genre_edm: sc,
+      genre_jpop: sc,
+      genre_acoustic: sc,
+      genre_classical: sc,
+      genre_gaming: sc,
+      best_genres: cp.tuning || '',
+      tai_score: null,
+      tai_badge: '',
+      tai_verdict: '',
+      tai_warning: ''
+    }};
+    computeCustomRegression(rec);
+    ALL_DATA.push(rec);
+  }});
+  updateCustomBadges();
+}}
+
+function openAddProductModal() {{
+  const catSel = document.getElementById('cp-cat');
+  if (catSel && activeCat !== 'ALL') catSel.value = activeCat;
+  renderCustomProductList();
+  document.getElementById('add-product-modal')?.classList.add('open');
+}}
+function closeAddProductModal() {{
+  document.getElementById('add-product-modal')?.classList.remove('open');
+}}
+function resetCustomProductForm() {{
+  ['cp-name','cp-sheet','cp-price','cp-score','cp-specs','cp-url','cp-review'].forEach(id => {{
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  }});
+  document.getElementById('cp-tier').value = 'AUTO';
+  document.getElementById('cp-tuning').value = '';
+}}
+function renderCustomProductList() {{
+  const box = document.getElementById('custom-products-list');
+  if (!box) return;
+  if (!customProducts.length) {{
+    box.innerHTML = '<div style="color:var(--subtle);">Belum ada produk yang kamu tambahkan sendiri.</div>';
+    return;
+  }}
+  box.innerHTML = customProducts.map(cp => `
+    <div style="border:1px solid var(--border);border-radius:8px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+      <div>
+        <strong>${{cp.name}}</strong> <span class="badge">${{cp.cat}}</span>
+        <div style="font-size:0.75rem;color:var(--muted);margin-top:2px;">
+          ${{cp.price ? fmtIDR(cp.price) : 'Tanpa harga'}} | Skor: ${{cp.score ?? '-'}}/10 ${{cp.tuning ? '| ' + cp.tuning : ''}}
+        </div>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button class="btn-sm" onclick="closeAddProductModal(); openModal(${{cp.id}});">Detail</button>
+        <button class="btn-sm" onclick="closeAddProductModal(); openDealCheckFor(${{cp.id}});">Cek Worth It</button>
+        <button class="btn-sm" onclick="closeAddProductModal(); sendToCompare(${{cp.id}});">Bandingkan</button>
+        <button class="btn-sm" style="border-color:#dc2626;color:#b91c1c;" onclick="deleteCustomProduct(${{cp.id}})">Hapus</button>
+      </div>
+    </div>
+  `).join('');
+}}
+function saveCustomProduct() {{
+  const name = (document.getElementById('cp-name')?.value || '').trim();
+  if (!name) {{ alert('Masukkan nama produk terlebih dahulu.'); return; }}
+  const cat = document.getElementById('cp-cat')?.value || 'IEM';
+  const sheet = (document.getElementById('cp-sheet')?.value || '').trim();
+  const priceVal = Number(document.getElementById('cp-price')?.value || 0);
+  const price = priceVal >= 5000 ? priceVal : null;
+  const scRaw = document.getElementById('cp-score')?.value;
+  let score = scRaw !== '' && !isNaN(Number(scRaw)) ? Math.min(10, Math.max(1, Number(scRaw))) : null;
+  if (score != null) score = Math.round(score * 10) / 10;
+  const tier = document.getElementById('cp-tier')?.value || 'AUTO';
+  const tuning = document.getElementById('cp-tuning')?.value || '';
+  const specs = (document.getElementById('cp-specs')?.value || '').trim();
+  const url = (document.getElementById('cp-url')?.value || '').trim();
+  const review = (document.getElementById('cp-review')?.value || '').trim();
+
+  const nextId = Math.max(100000, ...customProducts.map(x => Number(x.id) || 100000)) + 1;
+  customProducts.push({{ id: nextId, name, cat, sheet, price, score, tier, tuning, specs, url, review }});
+  localStorage.setItem(CUSTOM_PRODUCTS_KEY, JSON.stringify(customProducts));
+
+  loadCustomProducts();
+  applyAllPriceOverrides();
+  initCatBar(true);
+  refreshAll();
+  renderDealSlots();
+  renderDealCheck();
+  renderGorengan();
+  renderBundle();
+  renderWishlist();
+  filterUpgBaseList();
+  renderCustomProductList();
+  resetCustomProductForm();
+}}
+function deleteCustomProduct(id) {{
+  customProducts = customProducts.filter(x => Number(x.id) !== Number(id));
+  localStorage.setItem(CUSTOM_PRODUCTS_KEY, JSON.stringify(customProducts));
+  wishlistIds = wishlistIds.filter(w => Number(w) !== Number(id));
+  saveWishlist();
+  loadCustomProducts();
+  applyAllPriceOverrides();
+  initCatBar(true);
+  refreshAll();
+  renderDealSlots();
+  renderDealCheck();
+  renderGorengan();
+  renderBundle();
+  renderWishlist();
+  filterUpgBaseList();
+  renderCustomProductList();
+}}
+
+// BACKUP & IMPOR PENGATURAN JSON
+function exportBackupJSON() {{
+  const payload = {{
+    app: 'katalog-audio-id',
+    version: 2,
+    exportedAt: new Date().toISOString(),
+    wishlistIds,
+    priceOverrides,
+    dealSlots,
+    customProducts,
+    uiState: JSON.parse(localStorage.getItem(UI_STATE_KEY) || '{{}}')
+  }};
+  const blob = new Blob([JSON.stringify(payload, null, 2)], {{ type: 'application/json;charset=utf-8;' }});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `backup_katalog_audio_${{new Date().toISOString().slice(0,10)}}.json`;
+  a.click();
+}}
+
+function triggerImportBackup() {{
+  const inp = document.getElementById('backup-file-input');
+  if (inp) inp.click();
+}}
+
+function importBackupJSON(ev) {{
+  const file = ev.target?.files?.[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {{
+    try {{
+      const parsed = JSON.parse(String(reader.result || '{{}}'));
+      if (Array.isArray(parsed.customProducts)) {{
+        customProducts = parsed.customProducts;
+        localStorage.setItem(CUSTOM_PRODUCTS_KEY, JSON.stringify(customProducts));
+        loadCustomProducts();
+      }}
+      if (Array.isArray(parsed.wishlistIds)) {{
+        wishlistIds = parsed.wishlistIds;
+        localStorage.setItem('kitab_audio_wishlist', JSON.stringify(wishlistIds));
+      }}
+      if (parsed.priceOverrides && typeof parsed.priceOverrides === 'object') {{
+        priceOverrides = parsed.priceOverrides;
+        localStorage.setItem('kitab_audio_price_overrides', JSON.stringify(priceOverrides));
+        ALL_DATA.forEach(d => {{
+          d.price = d.orig_price; d.price_source = d.orig_price_source; d.price_bracket = d.orig_price_bracket;
+          d.price_diff_pct = d.orig_price_diff_pct; d.predicted = d.orig_predicted; d.residual = d.orig_residual;
+        }});
+        applyAllPriceOverrides();
+      }}
+      if (Array.isArray(parsed.dealSlots) && parsed.dealSlots.length >= 2) {{
+        dealSlots = parsed.dealSlots;
+        localStorage.setItem(DEAL_SLOTS_KEY, JSON.stringify(dealSlots));
+      }}
+      if (parsed.uiState && typeof parsed.uiState === 'object') {{
+        localStorage.setItem(UI_STATE_KEY, JSON.stringify(parsed.uiState));
+      }}
+      restoreUIState();
+      alert('Backup pengaturan, produk tambahan, daftar simpan, koreksi harga, dan promo berhasil dipulihkan.');
+    }} catch (err) {{
+      alert('File JSON tidak valid atau rusak.');
+    }} finally {{
+      ev.target.value = '';
+    }}
+  }};
+  reader.readAsText(file);
+}}
+
 function restoreUIState() {{
   isRestoring = true;
   let st = null;
   try {{ st = JSON.parse(localStorage.getItem(UI_STATE_KEY) || 'null'); }} catch(e) {{ st = null; }}
 
   if (st) {{
-    if (st.activeCat && CATS.includes(st.activeCat)) activeCat = st.activeCat;
+    if (st.activeCat) {{
+      if (CATS.includes(st.activeCat)) activeCat = st.activeCat;
+      else if (st.activeCat === 'Mic & Aksesoris') activeCat = 'Mikrofon';
+    }}
     if (st.activeSubcat) activeSubcat = st.activeSubcat;
+    if (st.wizState && typeof st.wizState === 'object') {{
+      wizState = {{ ...wizState, ...st.wizState }};
+      if (wizState.cat === 'Mic & Aksesoris') wizState.cat = 'Mikrofon';
+    }}
     if (st.advBudget != null) document.getElementById('adv-budget').value = st.advBudget;
     if (st.advPriority) document.getElementById('adv-priority').value = st.advPriority;
     if (st.advSource) document.getElementById('adv-source').value = st.advSource;
@@ -3087,6 +4114,8 @@ function restoreUIState() {{
     if (st.bndDac) document.getElementById('bnd-dac').value = st.bndDac;
     if (st.cmpGoal) document.getElementById('cmp-goal').value = st.cmpGoal;
     if (st.dealGoal) document.getElementById('deal-goal').value = st.dealGoal;
+    if (st.upgBudget != null) document.getElementById('upg-budget').value = st.upgBudget;
+    if (st.upgTaste) document.getElementById('upg-taste').value = st.upgTaste;
     if (st.gorMode) document.getElementById('gor-mode').value = st.gorMode;
     if (st.gorSearch != null) document.getElementById('gor-search').value = st.gorSearch;
     if (st.fSearch != null) document.getElementById('f-search').value = st.fSearch;
@@ -3101,6 +4130,7 @@ function restoreUIState() {{
   refreshAll();
   initSquigTab();
   initAutoEQ();
+  filterUpgBaseList();
 
   if (st) {{
     if (Array.isArray(st.cmpIds) && (st.cmpIds[0] || st.cmpIds[1])) {{
@@ -3113,6 +4143,13 @@ function restoreUIState() {{
         if (v === '') document.getElementById(sid).value = '';
       }});
       updateCompare();
+    }}
+    if (st.upgBaseId) {{
+      ensureSelectValue('upg-select', st.upgBaseId, idStr => {{
+        const d = ALL_DATA.find(x => x.id === Number(idStr));
+        return d ? `${{d.name}} (${{fmtIDR(d.price)}})` : null;
+      }});
+      document.getElementById('upg-select').value = String(st.upgBaseId);
     }}
     if (Array.isArray(st.sqIds) && st.sqIds.some(v => v !== '')) {{
       ['sq-1','sq-2','sq-3','sq-4'].forEach((sid, idx) => {{
@@ -3133,13 +4170,19 @@ function restoreUIState() {{
   renderGorengan();
   renderDealSlots();
   renderDealCheck();
+  renderWizard();
+  renderUpgradePath();
 
-  const targetTab = (st && st.activeTab && document.getElementById('tab-' + st.activeTab)) ? st.activeTab : 'advisor';
-  switchTab(targetTab, null, true);
+  const fromUrl = applyUrlParams();
+  if (!fromUrl) {{
+    const targetTab = (st && st.activeTab && document.getElementById('tab-' + st.activeTab)) ? st.activeTab : 'advisor';
+    switchTab(targetTab, null, true);
+  }}
   isRestoring = false;
   saveUIState();
 }}
 
+loadCustomProducts();
 applyAllPriceOverrides();
 restoreUIState();
 </script>

@@ -1,0 +1,1853 @@
+[
+    {
+        "name":   "4ACOUSTIC",
+        "phones": [
+            {"name":"UNISON","file":"4ACOUSTIC UNISON"},
+            {"name":"HARMONIE","file":"4ACOUSTIC HARMONIE"},
+            {"name":"SYMPHONIE ALL OFF","file":"4ACOUSTIC SYMPHONIE ALL OFF"},
+            {"name":"SYMPHONIE ALL ON","file":"4ACOUSTIC SYMPHONIE ALL ON"},
+            {"name":"SYMPHONIE 1 ON","file":"4ACOUSTIC SYMPHONIE 1 ON"},
+            {"name":"SYMPHONIE 2 ON","file":"4ACOUSTIC SYMPHONIE 2 ON"},
+            {"name":"SYMPHONIE 3 ON","file":"4ACOUSTIC SYMPHONIE 3 ON"}
+        ]
+    },
+    {
+        "name":   "64 AUDIO",
+        "phones": [
+            {"name":"U4S MX","file":"64 AUDIO U4S MX"},
+            {"name":"U4S M12","file":"64 AUDIO U4S M12"},
+            {"name":"U4S M12 S2","file":"64 AUDIO U4S M12 S2"},
+            {"name":"U4S M15","file":"64 AUDIO U4S M15"},
+            {"name":"U4S M20","file":"64 AUDIO U4S M20"},
+            {"name":"U6T M15","file":"64 AUDIO U6T M15"},
+            {"name":"U12T M15","file":"64 AUDIO U12T M15"},
+            {"name":"U12T M20","file":"64 AUDIO U12T M20"},
+            {"name":"U12T M20 S2","file":"64 AUDIO U12T M20 S2"},
+            {"name":"U12T NON APEX","file":"64 AUDIO U12T NON APEX"},
+            {"name":"U18T MX","file":"64 AUDIO U18T MX"},
+            {"name":"U18T M15","file":"64 AUDIO U18T M15"},
+            {"name":"U18T M15 S2","file":"64 AUDIO U18T M15 S2"},
+            {"name":"U18T M17","file":"64 AUDIO U18T M17"},
+            {"name":"U18T M20","file":"64 AUDIO U18T M20"},
+            {"name":"U18T M20 S2","file":"64 AUDIO U18T M20 S2"},
+            {"name":"U18S","file":"64 AUDIO U18S"},
+            {"name":"TIA TRIO","file":"64 AUDIO TIA TRIO"},
+            {"name":"TIA FOURTE BLANC","file":"64 AUDIO TIA FOURTE BLANC"},
+            {"name":"VOLUR MX","file":"64 AUDIO VOLUR MX"},
+            {"name":"VOLUR M12","file":"64 AUDIO VOLUR M12"},
+            {"name":"VOLUR M15","file":"64 AUDIO VOLUR M15"},
+            {"name":"VOLUR M20","file":"64 AUDIO VOLUR M20"}
+        ]
+    },
+    {
+        "name":   "7HZ",
+        "phones": [
+            {"name":"AERO","file":"7HZ AERO"},
+            {"name":"AURORA","file":"7HZ AURORA"},
+            {"name":"DIABLO","file":"7HZ DIABLO"},
+            {"name":"DIVINE","file":"7HZ DIVINE"},
+            {"name":"ELUA","file":"7HZ ELUA"},
+            {"name":"ELUA ULTRA","file":"7HZ ELUA ULTRA"},
+            {"name":"FIVE","file":"7HZ FIVE"},
+            {"name":"LEGATO","file":"7HZ LEGATO"},
+            {"name":"SALNOTES DIOKO","file":"7HZ SALNOTES DIOKO"},
+            {"name":"SALNOTES ZERO","file":"7HZ SALNOTES ZERO"},
+            {"name":"SALNOTES ZERO 2","file":"7HZ SALNOTES ZERO 2"},
+            {"name":"SALNOTES ZERO 3","file":"7HZ ZERO 3"},
+            {"name":"SONUS","file":"7HZ SONUS"},
+            {"name":"SONUS II","file":"7HZ SONUS II"},
+            {"name":"TIMELESS","file":"7HZ TIMELESS"},
+            {"name":"TIMELESS S2","file":"7HZ TIMELESS S2"},
+            {"name":"TIMELESS II GOLD","file":"7HZ TIMELESS II GOLD"},
+            {"name":"TIMELESS II SILVER","file":"7HZ TIMELESS II SILVER"},
+            {"name":"TIMELESS II GOLD BULLET","file":"7HZ TIMELESS II GOLD BULLET"},
+            {"name":"TIMELESS II SILVER BULLET","file":"7HZ TIMELESS II SILVER BULLET"},
+            {"name":"TIMELESS AE","file":"7HZ TIMELESS AE"}
+        ]
+    },
+    {
+        "name":   "7TH ACOUSTICS",
+        "phones": [
+            {"name":"PROXIMA","file":"7TH ACOUSTICS PROXIMA"},
+            {"name":"RYUSEI","file":"7TH ACOUSTICS RYUSEI"},
+            {"name":"RYUSEI BAROQUE","file":"7TH ACOUSTICS RYUSEI BAROQUE"},
+            {"name":"RYUSEI FINAL","file":"7TH ACOUSTICS RYUSEI FINAL"},
+            {"name":"STARGAZER 3","file":"7TH ACOUSTICS STARGAZER 3"},
+            {"name":"STARGAZER 3 PROTOTYPE","file":"7TH ACOUSTICS STARGAZER 3 PROTOTYPE"},
+            {"name":"SUPERNOVA","file":"7TH ACOUSTICS SUPERNOVA"},
+            {"name":"ASTERIA (PROTOTYPE)","file":"7TH ACOUSTICS ASTERIA (PROTOTYPE)"}
+        ]
+    },
+    {
+        "name":   "ACOUSTUNE",
+        "phones": [
+            {"name":"RS1","file":"ACOUSTUNE RS1"},
+            {"name":"HS1697 TI","file":"ACOUSTUNE HS1697 TI"},
+            {"name":"HS2000MX MKII","file":"ACOUSTUNE HS2000MX MKII"}
+        ]
+    },
+    {
+        "name":   "AFUL",
+        "phones": [
+            {"name":"DAWN X","file":"AFUL DAWN X"},
+            {"name":"MAGIC ONE","file":"AFUL MAGIC ONE"},
+            {"name":"MIRACLE ONE","file":"AFUL MIRACLE ONE"},
+            {"name":"PERFORMER 5","file":"AFUL PERFORMER 5"},
+            {"name":"PERFORMER 5+2","file":"AFUL PERFORMER 5+2"},
+            {"name":"PERFORMER 8","file":"AFUL PERFORMER 8"},
+            {"name":"PERFORMER 8S OPEN","file":"AFUL PERFORMER 8S OPEN"},
+            {"name":"PERFORMER 8S CLOSED","file":"AFUL PERFORMER 8S CLOSED"}
+        ]
+    },
+    {
+        "name":   "AGASOUND",
+        "phones": [
+            {"name":"AGA Z","file":"AGASOUND AGA Z"},
+            {"name":"PEARL","file":"AGASOUND PEARL"},
+            {"name":"PERFORMER","file":"AGASOUND PERFORMER"},
+            {"name":"SUBLIMATION","file":"AGASOUND SUBLIMATION"},
+            {"name":"SUBLIMATION BURNOUT","file":"AGASOUND SUBLIMATION BURNOUT"}
+        ]
+    },
+    {
+        "name":   "AKG",
+        "phones": [
+            {"name":"K3003 REF","file":"AKG K3003 REF"}
+        ]
+    },
+    {
+        "name":   "ANKER",
+        "phones": [
+            {"name":"LIFE DOT 3i","file":"ANKER LIFE DOT 3i"},
+            {"name":"LIFE NOTE 3i","file":"ANKER LIFE NOTE 3i"},
+            {"name":"A30i","file":"ANKER A30i"},
+            {"name":"R50i NC","file":"ANKER R50i NC"},
+            {"name":"LIBERTY 4NC","file":"ANKER LIBERTY 4NC"},
+            {"name":"LIBERTY 4NC EQ","file":"ANKER LIBERTY 4NC EQ"}
+        ]
+    },
+    {
+        "name":   "AROMA AUDIO",
+        "phones": [
+            {"name":"FEIWAN","file":"AROMA AUDIO FEIWAN"}
+        ]
+    },
+    {
+        "name":   "ARISYN",
+        "phones": [
+            {"name":"HUO SHU","file":"ARISYN HUO SHU"},
+            {"name":"HUO SHU CU","file":"ARISYN HUO SHU CU"},
+            {"name":"SILKNOTE","file":"ARISYN SILKNOTE"}
+        ]
+    },
+    {
+        "name":   "ARPEGEAR",
+        "phones": [
+            {"name":"HANE DDDD","file":"ARPEGEAR HANE DDDD"},
+            {"name":"HANE UDDD","file":"ARPEGEAR HANE UDDD"},
+            {"name":"HANE DUDD","file":"ARPEGEAR HANE DUDD"},
+            {"name":"HANE UUDD","file":"ARPEGEAR HANE UUDD"},
+            {"name":"HANE DDUD","file":"ARPEGEAR HANE DDUD"},
+            {"name":"HANE DDDU","file":"ARPEGEAR HANE DDDU"},
+            {"name":"HANE UUUU","file":"ARPEGEAR HANE UUUU"}
+        ]
+    },
+    {
+        "name":   "ARTPICAL",
+        "phones": [
+            {"name":"BLUE PLANET","file":"ARTPICAL BLUE PLANET"},
+            {"name":"LUCIFER","file":"ARTPICAL LUCIFER"},
+            {"name":"LUNAR RING","file":"ARTPICAL LUNAR RING"},
+            {"name":"MICHAEL","file":"ARTPICAL MICHAEL"}
+
+        ]
+    },
+    {
+        "name":   "ARTTI",
+        "phones": [
+            {"name":"T10","file":"ARTTI T10"},
+            {"name":"T10 PRO","file":"ARTTI T10 PRO"},
+            {"name":"R1","file":"ARTTI R1"}
+        ]
+    },
+    {
+        "name":   "AUDIO",
+        "phones": [
+            {"name":"LOKAHI","file":"AUDIO LOKAHI"},
+            {"name":"HEKILI","file":"AUDIO HEKILI"}
+        ]
+    },
+    {
+        "name":   "AUDIOSENSE",
+        "phones": [
+            {"name":"DT200","file":"AUDIOSENSE DT200"},
+            {"name":"DT600","file":"AUDIOSENSE DT600"},
+            {"name":"AQ0","file":"AUDIOSENSE AQ0"},
+            {"name":"AQ7","file":"AUDIOSENSE AQ7"}
+        ]
+    },
+    {
+        "name":   "AUDIO TECHNICA",
+        "phones": [
+            {"name":"CK330M","file":"AUDIO TECHNICA CK330M"}
+        ]
+    },
+    {
+        "name":   "ASTELL N KERN",
+        "phones": [
+            {"name":"AK ZERO1","file":"ASTELL N KERN AK ZERO1"},
+            {"name":"AK ZERO2","file":"ASTELL N KERN AK ZERO2"}
+        ]
+    },
+    {
+        "name":   "ASTROTEC",
+        "phones": [
+            {"name":"VESNA","file":"ASTROTEC VESNA"},
+            {"name":"AM850 MKII TIDE","file":"ASTROTEC AM850 MKII TIDE"},
+            {"name":"AM850 MKII NEUTRAL","file":"ASTROTEC AM850 MKII NEUTRAL"},
+            {"name":"AM850 MKII AIR","file":"ASTROTEC AM850 MKII AIR"}
+        ]
+    },
+    {
+        "name":   "AUNE",
+        "phones": [
+            {"name":"IR300 OPEN COPPER","file":"AUNE IR300 OPEN COPPER"},
+            {"name":"IR300 OPEN BLACK","file":"AUNE IR300 OPEN BLACK"},
+            {"name":"IR300 OPEN WHITE","file":"AUNE IR300 OPEN WHITE"},
+            {"name":"IR300 CLOSE COPPER","file":"AUNE IR300 CLOSE COPPER"},
+            {"name":"JASPER","file":"AUNE JASPER"}
+        ]
+    },
+    {
+        "name":   "AVARA",
+        "phones": [
+            {"name":"AV3","file":"AVARA AV3"}
+        ]
+    },
+    {
+        "name":   "AZLA",
+        "phones": [
+            {"name":"AZEL","file":"AZLA AZEL"}
+        ]
+    },
+    {
+        "name":   "BAMBOO FOREST BIRD",
+        "phones": [
+            {"name":"ZHU SKYLARK","file":"BAMBOO FOREST BIRD ZHU SKYLARK"}
+        ]
+    },
+    {
+        "name":   "BEEMIX",
+        "phones": [
+            {"name":"PISCES","file":"BEEMIX PISCES"}
+        ]
+    },
+    {
+        "name":   "BGVP",
+        "phones": [
+            {"name":"DN2","file":"BGVP DN2"},
+            {"name":"DN3","file":"BGVP DN3"},
+            {"name":"DH5","file":"BGVP DH5"},
+            {"name":"NS9 DEF FILTER","file":"BGVP NS9 DEF FILTER"},
+            {"name":"NS9 RED FILTER","file":"BGVP NS9 RED FILTER"},
+            {"name":"NS9 SILVER FILTER","file":"BGVP NS9 SILVER FILTER"},
+            {"name":"NS10 GOLD","file":"BGVP NS10 GOLD"},
+            {"name":"NS10 RED","file":"BGVP NS10 RED"},
+            {"name":"NS10 SILVER","file":"BGVP NS10 SILVER"},
+            {"name":"NS10 PRO","file":"BGVP NS10 PRO"},
+            {"name":"Q3","file":"BGVP Q3"}
+        ]
+    },
+    {
+        "name":   "BINARYACOUSTICS",
+        "phones": [
+            {"name":"1900","file":"BINARYACOUSTICS 1900"},
+            {"name":"CHOPIN","file":"BINARYACOUSTIC CHOPIN"},
+            {"name":"DYNAQUATTRO","file":"BINARYACOUSTIC DYNAQUATTRO"},
+            {"name":"EP321 MEMS","file":"BINARYACOUSTICS EP321 MEMS"},
+            {"name":"VOID","file":"BINARYACOUSTIC VOID"}
+        ]
+    },
+    {
+        "name":   "BLON",
+        "phones": [
+            {"name":"FAT GIRL","file":"BLON FAT GIRL"},
+            {"name":"BL03","file":"BLON BL03"},
+            {"name":"BL03 II","file":"BLON BL03 II"},
+            {"name":"BL07","file":"BLON BL07"},
+            {"name":"MINI","file":"BLON MINI"},
+            {"name":"MAX","file":"BLON MAX"},
+            {"name":"Z300","file":"BLON Z300"}
+        ]
+    },
+    {
+        "name":   "BQEYZ", 
+        "phones": [
+            {"name":"NI","file":"BQEYZ NI"},
+            {"name":"BQ10","file":"BQEYZ BQ10"},
+            {"name":"TOPAZ","file":"BQEYZ TOPAZ"},
+            {"name":"WIND","file":"BQEYZ WIND"},
+            {"name":"WINTER II","file":"BQEYZ WINTER II"},
+            {"name":"WINTER ULTRA","file":"BQEYZ WINTER ULTRA"}
+        ]
+    },
+    {
+        "name":   "CAMPFIRE AUDIO", 
+        "phones": [
+            {"name":"ANDROMEDA 2020","file":"CAMPFIRE ANDROMEDA 2020"},
+            {"name":"ANDROMEDA S","file":"CAMPFIRE AUDIO ANDROMEDA S"}
+        ]
+    },
+    {
+        "name":   "CATEAR", 
+        "phones": [
+            {"name":"HITAM","file":"CATEAR HITAM"}
+        ]
+    },
+    {
+        "name":   "CCA", 
+        "phones": [
+            {"name":"NRA","file":"CCA NRA"},
+            {"name":"CSN","file":"CCA CSN"},
+            {"name":"CRA","file":"CCA CRA"},
+            {"name":"CRA S2","file":"CCA CRA S2"},
+            {"name":"CRA+","file":"CCA CRA+"},
+            {"name":"C10","file":"CCA C10"},
+            {"name":"CA10","file":"CCA CA10"},
+            {"name":"POLARIS UUUU","file":"CCA POLARIS UUUU"},
+            {"name":"POLARIS DDDD","file":"CCA POLARIS DDDD"},
+            {"name":"POLARIS UDDD","file":"CCA POLARIS UDDD"},
+            {"name":"POLARIS DUDD","file":"CCA POLARIS DUDD"},
+            {"name":"POLARIS DDUD","file":"CCA POLARIS DDUD"},
+            {"name":"POLARIS DDDU","file":"CCA POLARIS DDDU"},
+            {"name":"POLARIS DDUU","file":"CCA POLARIS DDUU"},
+            {"name":"PIANIST","file":"CCA PIANIST"},
+            {"name":"RHAPSODY UUUU","file":"CCA RHAPSODY UUUU"},
+            {"name":"RHAPSODY DDDD","file":"CCA RHAPSODY DDDD"},
+            {"name":"RHAPSODY UDDD","file":"CCA RHAPSODY UDDD"},
+            {"name":"RHAPSODY DUDD","file":"CCA RHAPSODY DUDD"},
+            {"name":"RHAPSODY UUDD","file":"CCA RHAPSODY UUDD"},
+            {"name":"RHAPSODY DDUD","file":"CCA RHAPSODY DDUD"},
+            {"name":"RHAPSODY DDDU","file":"CCA RHAPSODY DDDU"},
+            {"name":"RHAPSODY DUDU","file":"CCA RHAPSODY DUDU"},
+            {"name":"RHAPSODY UDDU","file":"CCA RHAPSODY UDDU"},
+            {"name":"CA16 PRO","file":"CCA CA16 PRO"},
+            {"name":"HM 20","file":"CCA HM20"}
+        ]
+    },
+    {
+        "name":   "CCZ", 
+        "phones": [
+            {"name":"COFFEE BEAN","file":"CCZ COFFEE BEAN"},
+            {"name":"MELODY","file":"CCZ MELODY"},
+            {"name":"EMERALD","file":"CCZ EMERALD"},
+            {"name":"PLUME","file":"CCZ PLUME"},
+            {"name":"SOLO","file":"CCZ SOLO"},
+            {"name":"TIANGONG","file":"CCZ TIANGONG"}
+        ]
+    },
+    {
+        "name":   "CHIKYUU SEKAI", 
+        "phones": [
+            {"name":"COSMOS 2","file":"CHIKYUU SEKAI COSMOS 2"},
+            {"name":"COSMOS 5","file":"CHIKYUU SEKAI COSMOS 5"}
+        ]
+    },
+    {
+        "name":   "COLORFLY", 
+        "phones": [
+            {"name":"LUNAR ROAM","file":"COLORFLY LUNAR ROAM"}
+        ]
+    },
+    {
+        "name":   "COZOY", 
+        "phones": [
+            {"name":"D1","file":"COZOY D1"},
+            {"name":"D2","file":"COZOY D2"}
+        ]
+    },
+    {
+        "name":   "CRINEAR", 
+        "phones": [
+            {"name":"DAYBREAK","file":"CRINEAR DAYBREAK"},
+            {"name":"META","file":"CRINEAR META"},
+            {"name":"NIGHTFALL","file":"CRINEAR NIGHTFALL"},
+            {"name":"REFERENCE","file":"CRINEAR REFERENCE"}
+        ]
+    },
+    {
+        "name":   "CVJ", 
+        "phones": [
+            {"name":"KE-S","file":"CVJ KE-S"}, 
+            {"name":"CSN","file":"CVJ CSN"},
+            {"name":"TXS DD","file":"CVJ TXS DD"},
+            {"name":"TXS DU","file":"CVJ TXS DU"},
+            {"name":"TXS UD","file":"CVJ TXS UD"},
+            {"name":"TXS UU","file":"CVJ TXS UU"},
+            {"name":"MEI DD","file":"CVJ MEI DD"},
+            {"name":"MEI DU","file":"CVJ MEI DU"},
+            {"name":"MEI UD","file":"CVJ MEI UD"},
+            {"name":"MEI UU","file":"CVJ MEI UU"}
+        ]
+    },
+    {
+        "name":   "DBE",
+        "phones": [
+            {"name":"PR500","file":"DBE PR500"}
+        ]
+    },
+    {
+        "name":   "DDHIFI",
+        "phones": [
+            {"name":"DDHIFI X MOONDROP SURFACE","file":"DDHIFI X MOONDROP SURFACE"},
+            {"name":"JANUS 3","file":"DDHIFI JANUS 3"},
+            {"name":"MEMORY","file":"DDHIFI MEMORY"}
+        ]
+    },
+    {
+        "name":   "DIREM",
+        "phones": [
+            {"name":"E3","file":"DIREM E3"}
+        ]
+    },
+    {
+        "name":   "DITA",
+        "phones": [
+            {"name":"PRELUDE","file":"DITA PRELUDE"},
+            {"name":"PROJECT M","file":"DITA PROJECT M"},
+            {"name":"PROJECT M2","file":"DITA PROJECT M2"}
+        ]
+    },
+    {
+        "name":   "DOVE",
+        "phones": [
+            {"name":"RE DD","file":"DOVE RE DD"},
+            {"name":"RE DU","file":"DOVE RE DU"},
+            {"name":"RE UD","file":"DOVE RE UD"},
+            {"name":"RE UU","file":"DOVE RE UU"}
+        ]
+    },
+    {
+        "name":   "DUNU",
+        "phones": [
+            {"name":"242","file":"DUNU 242"},
+            {"name":"DK3001 BD","file":"DUNU DK3001 BD"},
+            {"name":"TITAN S","file":"DUNU TITAN S"},
+            {"name":"TITAN S2","file":"DUNU TITAN S2"},
+            {"name":"TITAN X","file":"DUNU TITAN X"},
+            {"name":"TITAN 5","file":"DUNU TITAN 5"},
+            {"name":"ITO (DUNU X KOTO)","file":"DUNU X KOTO ITO"},
+            {"name":"KIMA","file":"DUNU KIMA"},
+            {"name":"KIMA 2","file":"DUNU KIMA 2"},
+            {"name":"KIMA CLASSIC","file":"DUNU KIMA CLASSIC"},
+            {"name":"TALOS OFF","file":"DUNU TALOS OFF"},
+            {"name":"TALOS ON","file":"DUNU TALOS ON"},
+            {"name":"FALCON PRO REFERENCE","file":"DUNU FALCON PRO REFERENCE"},
+            {"name":"FALCON PRO TRANSPARENCY","file":"DUNU FALCON PRO TRANSPARENCY"},
+            {"name":"FALCON PRO ATMOSPHERIC","file":"DUNU FALCON PRO ATMOSPHERIC"},
+            {"name":"FALCON ULTRA BLUE","file":"DUNU FALCON ULTRA BLUE"},
+            {"name":"FALCON ULTRA GOLD","file":"DUNU FALCON ULTRA GOLD"},
+            {"name":"EST112","file":"DUNU EST 112"},
+            {"name":"SA6","file":"DUNU SA6"},
+            {"name":"SA6 ON","file":"DUNU SA6 ON"},
+            {"name":"SA6 MKII OFF","file":"DUNU SA6 MKII OFF"},
+            {"name":"SA6 MKII ON","file":"DUNU SA6 MKII ON"},
+            {"name":"SUBSURGE","file":"DUNU SUBSURGE"},
+            {"name":"ZEN PRO","file":"DUNU ZEN PRO"}
+        ]
+    },
+    {
+        "name":   "DRESSAGE",
+        "phones": [
+            {"name":"6+1","file":"DRESSAGE 6+1"}
+        ]
+    },
+    {
+        "name":   "EARACOUSTICS",
+        "phones": [
+            {"name":"GENESIS G318s","file":"EARACOUSTICS GENESIS G318s"},
+            {"name":"GENESIS MIX9","file":"EARACOUSTICS GENESIS MIX9"},
+            {"name":"SPA LIMITED","file":"EARACOUSTIC SPA LIMITED"},
+            {"name":"SPA PRO","file":"EARACOUSTIC SPA PRO"},
+            {"name":"STA HI END","file":"EARACOUSTIC STA HI END"},
+            {"name":"STA PRO","file":"EARACOUSTIC STA PRO"},
+            {"name":"STA PRO ULTRA","file":"EARACOUSTIC STA PRO ULTRA"},
+            {"name":"UTOPIA OSHUN LTD","file":"EARACOUSTICS UTOPIA OSHUN LTD"},
+            {"name":"X ZKAAAI ANALOG","file":"EARACOUSTIC X ZKAAAI ANALOG"},
+            {"name":"X ZKAAAI C","file":"EARACOUSTIC X ZKAAAI C"},
+            {"name":"X ZKAAAI GAMING ANALOG","file":"EARACOUSTICS X ZKAAAI GAMING ANALOG"},
+            {"name":"X ZKAAAI GAMING C","file":"EARACOUSTICS X ZKAAAI GAMING C"}
+        ]
+    },
+    {
+        "name":   "EDIFIER",
+        "phones": [
+            {"name":"NEOBUDS S DYNAMIC","file":"EDIFIER NEOBUDS S DYNAMIC"},
+            {"name":"NEOBUDS S CLASSIC","file":"EDIFIER NEOBUDS S CLASSIC"}
+        ]
+    },
+    {
+        "name":   "EFFECT AUDIO X ELYSIAN",
+        "phones": [
+            {"name":"GAEA","file":"EFFECT AUDIO X ELYSIAN GAEA"}
+        ]
+    },
+    {
+        "name":   "ELYSIAN ACOUSTICS",
+        "phones": [
+            {"name":"X AEX07","file":"ELYSIAN ACOUSTICS X AEX07"},
+            {"name":"PILGRIM","file":"ELYSIAN ACOUSTICS PILGRIM"},
+            {"name":"PILGRIM 26","file":"ELYSIAN ACOUSTICS PILGRIM 26"},
+            {"name":"ANNIHILATOR","file":"ELYSIAN ACOUSTICS ANNIHILATOR"}
+        ]
+    },
+    {
+        "name":   "EMPIRE EARS",
+        "phones": [
+            {"name":"ODIN","file":"EMPIRE EARS ODIN"}
+        ]
+    },
+    {
+        "name":   "EPZ",
+        "phones": [
+            {"name":"G10 NEW","file":"EPZ G10 NEW"},
+            {"name":"G20","file":"EPZ G20"},
+            {"name":"K1","file":"EPZ K1"},
+            {"name":"K5","file":"EPZ K5"},
+            {"name":"K9","file":"EPZ K9"},
+            {"name":"P40","file":"EPZ P40"},
+            {"name":"P50","file":"EPZ P50"},
+            {"name":"Q1 PRO","file":"EPZ Q1 PRO"},
+            {"name":"Q5","file":"EPZ Q5"},
+            {"name":"Q5 PRO","file":"EPZ Q5 PRO"},
+            {"name":"530","file":"EPZ 530"},
+            {"name":"EPZ X TIPSY STAR ONE","file":"EPZ X TIPSY STAR ONE"}
+        ]
+    },
+    {
+        "name":   "ERAND",
+        "phones": [
+            {"name":"RESONANCE 5","file":"ERAND RESONANCE 5"}
+        ]
+    },
+    {
+        "name":   "ETYMOTIC",
+        "phones": [
+            {"name":"ER4SR","file":"ETYMOTIC ER4SR"}
+        ]
+    },
+    {
+        "name":   "FAAEAL",
+        "phones": [
+            {"name":"POPPY","file":"FAAEAL POPPY"}
+        ]
+    },
+    {
+        "name":   "FAITH AUDIO LABS",
+        "phones": [
+            {"name":"E1000","file":"FAITH AUDIO LABS E1000"}
+        ]
+    },       
+    {
+        "name":   "FATFREQ",
+        "phones": [
+            {"name":"DEUCE","file":"FATFREQ DEUCE"},
+            {"name":"MAESTRO MINI","file":"FATFREQ MAESTRO MINI"},
+            {"name":"MAESTRO SE","file":"FATFREQ MAESTRO SE"},
+            {"name":"GRAND MAESTRO DOWN","file":"FATFREQ GRAND MAESTRO DOWN"},
+            {"name":"GRAND MAESTRO UP","file":"FATFREQ GRAND MAESTRO UP"}
+        ]
+    },
+    {
+        "name":   "FIDUE",
+        "phones": [
+            {"name":"SIRIUS","file":"FIDUE SIRIUS"}
+        ]
+    },
+    {
+        "name":   "FIIL",
+        "phones": [
+            {"name":"T1PRO","file":"FIIL T1 PRO"}
+        ]
+    },
+    {
+        "name":   "FIIO",
+        "phones": [
+            {"name":"JD3","file":"FIIO JD3"},
+            {"name":"JD7","file":"FIIO JD7"},
+            {"name":"JD10","file":"FIIO JD10"},
+            {"name":"JH3","file":"FIIO JH3"},
+            {"name":"F1","file":"FIIO F1"},
+            {"name":"FA19 MONITOR","file":"FIIO FA19 MONITOR"},
+            {"name":"FA19 ON","file":"FIIO FA19 ON"},
+            {"name":"FD5 LARGE NOZZLE","file":"FIIO FD5 LARGE NOZZLE"},
+            {"name":"FD5 SMALL NOZZLE","file":"FIIO FD5 SMALL NOZZLE"},
+            {"name":"FD11","file":"FIIO FD11"},
+            {"name":"FD15 RED","file":"FIIO FD15 RED"},
+            {"name":"FD15 BLACK","file":"FIIO FD15 BLACK"},
+            {"name":"FHE ECLIPSE","file":"FIIO FHE ECLIPSE"},
+            {"name":"FH11","file":"FIIO FH11"},
+            {"name":"FH15 GREEN","file":"FIIO FH15 GREEN"},
+            {"name":"FH15 BLACK","file":"FIIO FH15 BLACK"},
+            {"name":"FH15 RED","file":"FIIO FH15 RED"},
+            {"name":"FH15 FILTERLESS","file":"FIIO FH15 FILTERLESS"},
+            {"name":"FH19 RED","file":"FIIO FH19 RED"},
+            {"name":"FH19 BLACK","file":"FIIO FH19 BLACK"},
+            {"name":"FH19 GREEN","file":"FIIO FH19 GREEN"},
+            {"name":"FW5","file":"FIIO FW5"},
+            {"name":"FX15","file":"FIIO FX15"}
+        ]
+    },
+    {
+        "name":   "FINAL AUDIO",
+        "phones": [
+            {"name":"A4000","file":"FINAL AUDIO A4000"}
+        ]
+    },
+    {
+        "name":   "FIR",
+        "phones": [
+            {"name":"RADON BLACK","file":"FIR RADON BLACK"},
+            {"name":"RADON RED","file":"FIR RADON RED"},
+            {"name":"XENON BLACK","file":"FIR XENON BLACK"},
+            {"name":"E12","file":"FIR E12"}
+        ]
+    },
+    {
+        "name":   "FITEAR",
+        "phones": [
+            {"name":"TG334 BLUE","file":"FITEAR TG334 BLUE"},
+            {"name":"MH335 DW","file":"FITEAR MH335 DW"}
+        ]
+    },
+    {
+        "name":   "FLARE AUDIO",
+        "phones": [
+            {"name":"FLARES PRO","file":"FLARE AUDIO FLARES PRO"}
+        ]
+    },
+    {
+        "name":   "FLIPEARS",
+        "phones": [
+            {"name":"AISHA ELECTRI","file":"FLIPEARS AISHA ELECTRI"}
+        ]
+    },
+    {
+        "name":   "FOSI",
+        "phones": [
+            {"name":"IM4 BLACK","file":"FOSI IM4 BLACK"},
+            {"name":"IM4 GOLD","file":"FOSI IM4 GOLD"}
+        ]
+    },
+    {
+        "name":   "FOSTEX",
+        "phones": [
+            {"name":"TE02N","file":"FOSTEX TE02N"}
+        ]
+    },
+    {
+        "name":   "GEEKWOLD",
+        "phones": [
+            {"name":"GK10","file":"GEEK WORLD GK10"},
+            {"name":"GK260","file":"GEEKWOLD GK260"}
+        ]
+    },
+    {
+        "name":   "GK",
+        "phones": [
+            {"name":"KUNTEN","file":"GK KUNTEN"}
+        ]
+    },
+    {
+        "name":   "HARMONIC EMPIRE",
+        "phones": [
+            {"name":"CAI WENJI","file":"HARMONIC EMPIRE CAI WENJI"},
+            {"name":"GUO JIA","file":"HARMONIC EMPIRE GUO JIA"},
+            {"name":"XIAO QIAO","file":"HARMONIC EMPIRE XIAO QIAO"}
+        ]
+    },
+    {
+        "name":   "HIDIZS",
+        "phones": [
+            {"name":"MK12 TURRIS GOLD","file":"HIDIZS MK12 TURRIS GOLD"},
+            {"name":"MK12 TURRIS SILVER","file":"HIDIZS MK12 TURRIS SILVER"},
+            {"name":"MK12 TURRIS RED","file":"HIDIZS MK12 TURRIS RED"},
+            {"name":"MP143 GOLD","file":"HIDIZS MP143 GOLD"},
+            {"name":"MP143 SILVER","file":"HIDIZS MP143 SILVER"},
+            {"name":"MP143 RED","file":"HIDIZS MP143 RED"},
+            {"name":"MS1 GALAXY","file":"HIDIZS MS1 GALAXY"},
+            {"name":"MS2 PRO RED","file":"HIDIZS MS2 PRO RED"},
+            {"name":"MS2 PRO BLACK","file":"HIDIZS MS2 PRO BLACK"},
+            {"name":"MS2 PRO WHITE","file":"HIDIZS MS2 PRO WHITE"},
+            {"name":"MS3 GOLD","file":"HIDIZS MS3 ROSE GOLD"},
+            {"name":"MS3 SILVER","file":"HIDIZS MS3 SILVER"},
+            {"name":"MS3 RED","file":"HIDIZS MS3 RED"},
+            {"name":"MY LIN RED","file":"HIDIZS MY LIN RED"},
+            {"name":"MY LIN BLACK","file":"HIDIZS MY LIN BLACK"},
+            {"name":"MY LIN CLEAR","file":"HIDIZS MY LIN CLEAR"},
+            {"name":"ST2 PRO","file":"HIDIZS ST2 PRO"}
+        ]
+    },
+    {
+        "name":   "HIFIMAN",
+        "phones": [
+            {"name":"RE 400","file":"HIFIMAN RE 400"}
+        ]
+    },
+    {
+        "name":   "HISENIOR",
+        "phones": [
+            {"name":"T2","file":"HISENIOR T2"},
+            {"name":"CANO CRISTALES","file":"HISENIOR CANO CRISTALES"},
+            {"name":"MEGA 7","file":"HISENIOR MEGA 7"},
+            {"name":"OKAVANGO DD","file":"HISENIOR OKAVANGO DD"},
+            {"name":"OKAVANGO DU","file":"HISENIOR OKAVANGO DU"},
+            {"name":"OKAVANGO UD","file":"HISENIOR OKAVANGO UD"},
+            {"name":"OKAVANGO UU","file":"HISENIOR OKAVANGO UU"}
+        ]
+    },
+    {
+        "name":   "HZSOUND",
+        "phones": [
+            {"name":"HEART MIRROR","file":"HZSOUND HEART MIRROR"},
+            {"name":"HEART MIRROR ZERO","file":"HZSOUND HEART MIRROR ZERO"},
+            {"name":"WHITE SNOW","file":"HZSOUND WHITE SNOW"}
+        ]
+    },
+    {
+        "name":   "IBASSO",
+        "phones": [
+            {"name":"3T 154","file":"IBASSO 3T 154"},
+            {"name":"COOKIE TI GOLD","file":"IBASSO COOKIE TI GOLD"},
+            {"name":"COOKIE TI SILVER","file":"IBASSO COOKIE TI SILVER"},
+            {"name":"GELATO","file":"IBASSO GELATO"},
+            {"name":"KLEE","file":"IBASSO KLEE"}
+        ]
+    },
+    {
+        "name":   "ICELAB",
+        "phones": [
+            {"name":"SPECTRUMICA","file":"ICELAB SPECTRUMICA"}
+        ]
+    },
+    {
+        "name":   "IKKO",
+        "phones": [
+            {"name":"OH2","file":"IKKO OH2"}
+        ]
+    },
+    {
+        "name":   "INTIME",
+        "phones": [
+            {"name":"GO","file":"INTIME GO"},
+            {"name":"SORA LIGHT","file":"INTIME SORA LIGHT"},
+            {"name":"SORA MIDNIGHT","file":"INTIME SORA MIDNIGHT"}
+        ]
+    },
+    {
+        "name":   "INTUAURA",
+        "phones": [
+            {"name":"BALANCE","file":"INTUAURA BALANCE"},
+            {"name":"SPLENDOR II","file":"INTUAURA SPLENDOR II"},
+            {"name":"SPLENDOR II DSP","file":"INTUAURA SPLENDOR II DSP"}
+        ]
+    },
+    {
+        "name":   "IO",
+        "phones": [
+            {"name":"VOLARE","file":"IO VOLARE"}
+        ]
+    },
+    {
+        "name":   "JOYODIO",
+        "phones": [
+            {"name":"SHINE ALL OFF","file":"JOYODIO SHINE ALL OFF"},
+            {"name":"SHINE 1 ON","file":"JOYODIO SHINE 1 ON"},
+            {"name":"SHINE 2 ON","file":"JOYODIO SHINE 2 ON"},
+            {"name":"SHINE 3 ON","file":"JOYODIO SHINE 3 ON"},
+            {"name":"SHINE 4 ON","file":"JOYODIO SHINE 4 ON"},
+            {"name":"SHINE ALL ON","file":"JOYODIO SHINE ALL ON"},
+            {"name":"VZ10 DDDD DDDD","file":"JOYODIO VZ10 DDDD DDDD"},
+            {"name":"VZ10 UDDD DDDD","file":"JOYODIO VZ10 UDDD DDDD"},
+            {"name":"VZ10 DUDD DDDD","file":"JOYODIO VZ10 DUDD DDDD"},
+            {"name":"VZ10 DDUD DDDD","file":"JOYODIO VZ10 DDUD DDDD"},
+            {"name":"VZ10 DDDU DDDD","file":"JOYODIO VZ10 DDDU DDDD"},
+            {"name":"VZ10 DDDD UDDD","file":"JOYODIO VZ10 DDDD UDDD"},
+            {"name":"VZ10 DDDD DUDD","file":"JOYODIO VZ10 DDDD DUDD"},
+            {"name":"VZ10 DDDD DDUD","file":"JOYODIO VZ10 DDDD DDUD"},
+            {"name":"VZ10 DDDD DDDU","file":"JOYODIO VZ10 DDDD DDDU"}
+        ]
+    },
+    {
+        "name":   "JQ",
+        "phones": [
+            {"name":"4U","file":"JQ 4U"}
+        ]
+    },
+    {
+        "name":   "JUZEAR",
+        "phones": [
+            {"name":"CLEAR","file":"JUZEAR CLEAR"},
+            {"name":"FIESTA","file":"JUZEAR FIESTA"},
+            {"name":"DEFIANT","file":"JUZEAR DEFIANT"},
+            {"name":"HARRIER","file":"JUZEAR HARRIER"},
+            {"name":"LIGHT SHUTTLE","file":"JUZEAR LIGHT SHUTTLE"},
+            {"name":"NEBULA","file":"JUZEAR NEBULA"},
+            {"name":"NIMBUS WHITE","file":"JUZEAR NIMBUS WHITE"},
+            {"name":"NIMBUS RED","file":"JUZEAR NIMBUS RED"},
+            {"name":"NIMBUS BLACK","file":"JUZEAR NIMBUS BLACK"},
+            {"name":"41T","file":"JUZEAR 41T"}
+        ]
+    },
+    {
+        "name":   "KBEAR",
+        "phones": [
+            {"name":"KS1","file":"KBEAR KS1"},
+            {"name":"KS2","file":"KBEAR KS2"},
+            {"name":"KB01","file":"KBEAR KB01"},
+            {"name":"NEON","file":"KBEAR NEON"},
+            {"name":"QINGLONG","file":"KBEAR QINGLONG"},
+            {"name":"FLASH","file":"KBEAR FLASH"},
+            {"name":"STORM","file":"KBEAR STORM"},
+            {"name":"STREAM","file":"KBEAR STREAM"}
+        ]
+    },
+    { 
+        "name":   "KEFINE",
+        "phones": [
+            {"name":"ARNAR BLACK","file":"KEFINE ARNAR BLACK"},
+            {"name":"ARNAR GOLD","file":"KEFINE ARNAR GOLD"},
+            {"name":"ARNAR SILVER","file":"KEFINE ARNAR SILVER"},
+            {"name":"DELCI","file":"KEFINE DELCI"},
+            {"name":"DELCI AE SILVER","file":"KEFINE DELCI AE SILVER"},
+            {"name":"DELCI AE GOLD","file":"KEFINE DELCI AE GOLD"},
+            {"name":"KLANAR","file":"KEFINE KLANAR"},
+            {"name":"KLEAN BLACK","file":"KEFINE KLEAN BLACK"},
+            {"name":"KLEAN SV SILVER","file":"KEFINE KLEAN SV SILVER"},
+            {"name":"KLEAN SV BLACK","file":"KEFINE KLEAN SV BLACK"},
+            {"name":"KLEAN SV GOLD","file":"KEFINE KLEAN SV GOLD"},
+            {"name":"LORIC","file":"KEFINE LORIC"},
+            {"name":"QUATIO SILVER","file":"KEFINE QUATIO SILVER"},
+            {"name":"QUATIO GOLD","file":"KEFINE QUATIO GOLD"},
+            {"name":"QUATIO BLACK","file":"KEFINE QUATIO BLACK"}
+        ]
+    },
+    {
+        "name":   "KINERA",
+        "phones": [
+            {"name":"BD005 PRO","file":"KINERA BD005 PRO"},
+            {"name":"CELEST GUMIHO","file":"KINERA CELEST GUMIHO"},
+            {"name":"CELEST IGNITE BEAST X","file":"KINERA CELEST IGNITE BEAST X"},
+            {"name":"CELEST PANDAMON 2.0","file":"KINERA CELEST PANDAMON 2.0"},
+            {"name":"CELEST PHOENIX CALL","file":"KINERA CELEST PHOENIX CALL"},
+            {"name":"CELEST WYVERN ABYSS","file":"KINERA CELEST WYVERN ABYSS"},
+            {"name":"CELEST WYVERN BLACK","file":"KINERA CELEST WYVERN BLACK"},
+            {"name":"CELEST WYVERN BLACK CAT","file":"KINERA CELEST WYVERN BLACK CAT"},
+            {"name":"CELEST WYVERN QING","file":"KINERA CELEST WYVERN QING"},
+            {"name":"CELEST WYVERN REMASTERED","file":"KINERA CELEST WYVERN REMASTERED"},
+            {"name":"HODUR","file":"KINERA HODUR"},
+            {"name":"IDUN GOLDEN","file":"KINERA IDUN GOLDEN"},
+            {"name":"NORN","file":"KINERA NORN"},
+            {"name":"SKULD","file":"KINERA SKULD"}
+        ]
+    },
+    {
+        "name":   "KIWI EARS",
+        "phones": [
+            {"name":"AETHER","file":"KIWI EARS AETHER"},
+            {"name":"AIROSO","file":"KIWI EARS ARIOSO"},
+            {"name":"ASTRAL","file":"KIWI EARS ASTRAL"},
+            {"name":"BELLE","file":"KIWI EARS BELLE"},
+            {"name":"CADENZA","file":"KIWI EARS CADENZA"},
+            {"name":"CADENZA 2","file":"KIWI EARS CADENZA 2"},
+            {"name":"CANTA","file":"KIWI EARS CANTA"},
+            {"name":"ETUDE","file":"KIWI EARS ETUDE"},
+            {"name":"FORTEZA","file":"KIWI EARS FORTEZA"},
+            {"name":"HALCYON","file":"KIWI EARS HALCYON"},            
+            {"name":"KE4","file":"KIWI EARS KE4"},
+            {"name":"KE4 II","file":"KIWI EARS KE4 II"},
+            {"name":"ORCHESTRA 2","file":"KIWI EARS ORCHESTRA 2"},
+            {"name":"PUNCH","file":"KIWI EARS PUNCH"},
+            {"name":"SEPTET","file":"KIWI EARS SEPTET"},
+            {"name":"SEPTET WIDE BORE","file":"KIWI EARS SEPTET WIDE BORE"},
+            {"name":"SINGOLO","file":"KIWI EARS SINGOLO"},
+            {"name":"STARDUST","file":"KIWI EARS STARDUST"}
+        ]
+    },
+    {
+        "name":   "KKI",
+        "phones": [
+            {"name":"1 BA SWITCH 1","file":"KKI 1 BA SWITCH 1"},
+            {"name":"1 BA SWITCH 2","file":"KKI 1 BA SWITCH 2"},
+            {"name":"1 BA SWITCH 3","file":"KKI 1 BA SWITCH 3"}
+        ]
+    },
+    {
+        "name":   "KONTINUM",
+        "phones": [
+            {"name":"ULIM","file":"KONTINUM ULIM"},
+            {"name":"SOARA","file":"KONTINUM SOARA"}
+        ]
+    },
+    {
+        "name":   "KOTORI",
+        "phones": [
+            {"name":"VAMPIRE","file":"KOTORI VAMPIRE"}
+        ]
+    },
+    {
+        "name":   "KZ",
+        "phones": [
+            {"name":"AS24 DDDD DDDD","file":"KZ AS24 DDDD DDDD"},
+            {"name":"AS24 UDDD DDDD","file":"KZ AS24 UDDD DDDD"},
+            {"name":"AS24 DUDD DDDD","file":"KZ AS24 DUDD DDDD"},
+            {"name":"AS24 DUDD DDDD","file":"KZ AS24 DUDD DDDD"},
+            {"name":"AS24 DDUD DDDD","file":"KZ AS24 DDUD DDDD"},
+            {"name":"AS24 DDDU DDDD","file":"KZ AS24 DDDU DDDD"},
+            {"name":"AS24 DDDD UDDD","file":"KZ AS24 DDDD UDDD"},
+            {"name":"AS24 DDDD DUDD","file":"KZ AS24 DDDD DUDD"},
+            {"name":"AS24 DDDD DDUD","file":"KZ AS24 DDDD DDUD"},
+            {"name":"AS24 DDDD DDDU","file":"KZ AS24 DDDD DDDU"},
+            {"name":"AS24 DDDD UUDD","file":"KZ AS24 DDDD UUDD"},
+            {"name":"AS24 DDDU DUDD","file":"KZ AS24 DDDU DUDD"},
+            {"name":"AS24 UDDU DUDD","file":"KZ AS24 UDDU DUDD"},
+            {"name":"CASTOR BLACK DDDD","file":"KZ CASTOR BLACK DDDD"},
+            {"name":"CASTOR BLACK UDDD","file":"KZ CASTOR BLACK UDDD"},
+            {"name":"CASTOR BLACK DUDD","file":"KZ CASTOR BLACK DUDD"},
+            {"name":"CASTOR BLACK DDUD","file":"KZ CASTOR BLACK DDUD"},
+            {"name":"CASTOR BLACK DDDU","file":"KZ CASTOR BLACK DDDU"},
+            {"name":"CASTOR BLACK DUDU","file":"KZ CASTOR BLACK DUDU"},
+            {"name":"CASTOR BLACK UUUU","file":"KZ CASTOR BLACK UUUU"},
+            {"name":"CASTOR PRO HARMAN DDDD","file":"KZ CASTOR PRO DDDD"},
+            {"name":"CASTOR PRO HARMAN UDDD","file":"KZ CASTOR PRO UDDD"},
+            {"name":"CASTOR PRO HARMAN DUDD","file":"KZ CASTOR PRO DUDD"},
+            {"name":"CASTOR PRO HARMAN DDUD","file":"KZ CASTOR PRO DDUD"},
+            {"name":"CASTOR PRO HARMAN DDDU","file":"KZ CASTOR PRO DDDU"},
+            {"name":"CASTOR PRO HARMAN UUUU","file":"KZ CASTOR PRO UUUU"},
+            {"name":"CASTOR PRO BLACK DDDD","file":"KZ CASTOR PRO BLACK DDDD"},
+            {"name":"CASTOR PRO BLACK UDDD","file":"KZ CASTOR PRO BLACK UDDD"},
+            {"name":"CASTOR PRO BLACK DUDD","file":"KZ CASTOR PRO BLACK DUDD"},
+            {"name":"CASTOR PRO BLACK DDUD","file":"KZ CASTOR PRO BLACK DDUD"},
+            {"name":"CASTOR PRO BLACK DDDU","file":"KZ CASTOR PRO BLACK DDDU"},
+            {"name":"CASTOR PRO BLACK UUUU","file":"KZ CASTOR PRO BLACK UUUU"},
+            {"name":"CAROL","file":"KZ CAROL"},
+            {"name":"D-FI NON SWITCH","file":"KZ D-FI NON SWITCH"},
+            {"name":"D-FI DDDD","file":"KZ D-FI DDDD"},
+            {"name":"D-FI UDDD","file":"KZ D-FI UDDD"},
+            {"name":"D-FI DUDD","file":"KZ D-FI DUDD"},
+            {"name":"D-FI DDUD","file":"KZ D-FI DDUD"},
+            {"name":"D-FI DDDU","file":"KZ D-FI DDDU"},
+            {"name":"D-FI UUDD","file":"KZ D-FI UUDD"},
+            {"name":"D-FI DDDU FINAL E","file":"KZ D-FI DDDU FINAL E"},        
+            {"name":"EDX","file":"KZ EDX"},
+            {"name":"EDX PRO","file":"KZ EDX PRO"},
+            {"name":"EDX ULTRA","file":"KZ EDX ULTRA"},
+            {"name":"EDXS","file":"KZ EDXS"},
+            {"name":"EDC PRO","file":"KZ EDC PRO"},
+            {"name":"DQ6","file":"KZ DQ6"},
+            {"name":"DQ6S","file":"KZ DQ6S"},
+            {"name":"ZST X","file":"KZ ZST X"},
+            {"name":"ZSN PRO","file":"KZ ZSN PRO"},
+            {"name":"ZSN PRO X","file":"KZ ZSN PRO X"},
+            {"name":"ZS10 PRO","file":"KZ ZS10 PRO"},
+            {"name":"ZENITH DDDD","file":"KZ ZENITH DDDD"},
+            {"name":"ZENITH UDDD","file":"KZ ZENITH UDDD"},
+            {"name":"ZENITH DUDD","file":"KZ ZENITH DUDD"},
+            {"name":"ZENITH DDUD","file":"KZ ZENITH DDUD"},
+            {"name":"ZENITH DDDU","file":"KZ ZENITH DDDU"},
+            {"name":"ZENITH UUUU","file":"KZ ZENITH UUUU"},
+            {"name":"ZEX PRO","file":"KZ ZEX PRO"},
+            {"name":"ZES","file":"KZ ZES"},
+            {"name":"ZS10 PRO","file":"KZ ZS10 PRO"},
+            {"name":"ZS12 PRO X DDDD","file":"KZ ZS12 PRO X DDDD"},
+            {"name":"ZS12 PRO X UDDD","file":"KZ ZS12 PRO X UDDD"},
+            {"name":"ZS12 PRO X DUDD","file":"KZ ZS12 PRO X DUDD"},
+            {"name":"ZS12 PRO X DDUD","file":"KZ ZS12 PRO X DDUD"},
+            {"name":"ZS12 PRO X DDDU","file":"KZ ZS12 PRO X DDDU"},
+            {"name":"ZS12 PRO X UUUU","file":"KZ ZS12 PRO X UUUU"},
+            {"name":"EDA BALANCE","file":"KZ EDA BALANCE"},
+            {"name":"EDA BASS","file":"KZ EDA BASS"},
+            {"name":"EDA HIGH","file":"KZ EDA HIGH"},
+            {"name":"AS16 PRO","file":"KZ AS16 PRO"},
+            {"name":"VXS","file":"KZ VXS"},
+            {"name":"ZVX","file":"KZ ZVX"},
+            {"name":"ZVX FINAL TIPS","file":"KZ ZVX FINAL TIPS"},
+            {"name":"LINLONG","file":"KZ LINLONG"},
+            {"name":"KRILLA DDDD","file":"KZ KRILLA DDDD"},
+            {"name":"KRILLA UDDD","file":"KZ KRILLA UDDD"},
+            {"name":"KRILLA DUDD","file":"KZ KRILLA DUDD"},
+            {"name":"KRILLA DDUD","file":"KZ KRILLA DDUD"},
+            {"name":"KRILLA DDDU","file":"KZ KRILLA DDDU"},
+            {"name":"KZ PR2","file":"KZ PR2"},
+            {"name":"KZ PRX","file":"KZ PRX"},
+            {"name":"KZ TAURUS","file":"KZ TAURUS"}
+        ]
+    },
+    {
+        "name":   "LETSHUOER",
+        "phones": [
+            {"name":"GALILEO","file":"SHUOER GALILEO"},
+            {"name":"DX1","file":"LETSHUOER DX1"},
+            {"name":"DZ4","file":"SHUOER DZ4"},
+            {"name":"S08","file":"SHUOER S08"},
+            {"name":"S12","file":"SHUOER S12"},
+            {"name":"S12 PRO","file":"SHUOER S12 PRO"},
+            {"name":"S12 PRO S2","file":"SHUOER S12 PRO S2"},
+            {"name":"S12 ED24","file":"LETSHUOER S12 ED24"},
+            {"name":"S15","file":"SHUOER S15"},
+            {"name":"S15 S2","file":"SHUOER S15 S2"},
+            {"name":"EJ07M","file":"SHUOER EJ07M"},
+            {"name":"EJ09","file":"SHUOER EJ09"},
+            {"name":"EJ10 TI","file":"LETSHUOER EJ10 TI"},
+            {"name":"CADENZA 4","file":"SHUOER CADENZA 4"},
+            {"name":"CADENZA 12","file":"SHUOER CADENZA 12"},
+            {"name":"CADENZA 12 S2","file":"LETSHUOER CADENZA12 S2"}
+        ]
+    },
+    {
+        "name":   "LINSOUL",
+        "phones": [
+            {"name":"AVANT","file":"LINSOUL AVANT"}
+        ]
+    },
+    {
+        "name":   "LZ",
+        "phones": [
+            {"name":"A7 BLACK MONITOR","file":"LZ A7 BLACK MONITOR"},
+            {"name":"A7 BLACK POP","file":"LZ A7 BLACK POP"},
+            {"name":"A7 BLUE MONITOR","file":"LZ A7 BLUE MONITOR"},
+            {"name":"A7 BLUE POP","file":"LZ A7 BLUE POP"},
+            {"name":"A7 GOLD MONITOR","file":"LZ A7 GOLD MONITOR"},
+            {"name":"A7 GOLD POP","file":"LZ A7 GOLD POP"},
+            {"name":"A7 RED MONITOR","file":"LZ A7 RED MONITOR"},
+            {"name":"A7 RED POP","file":"LZ A7 RED POP"},
+            {"name":"A7 SILVER MONITOR","file":"LZ A7 SILVER MONITOR"},
+            {"name":"A7 SILVER POP","file":"LZ A7 SILVER POP"}
+        ]
+    },
+    {
+        "name":   "LYEPERTEK",
+        "phones": [
+            {"name":"LEVI","file":"LYPERTEK LEVI"},
+            {"name":"TEVI","file":"LYPERTEK TEVI"},
+            {"name":"S10","file":"LYPERTEK S10"}
+        ]
+    },
+    {
+        "name":   "MADOO",
+        "phones": [
+            {"name":"TYPE 512","file":"MADOO TYPE 512"},
+            {"name":"TYPE 821","file":"MADOO TYPE 821"}
+        ]
+    },
+    {
+        "name":   "MASSDROP",
+        "phones": [
+            {"name":"PLUS","file":"MASSDROP PLUS"}
+        ]
+    },
+    {
+        "name":   "MEE",
+        "phones": [
+            {"name":"X20","file":"MEE X20"}
+        ]
+    },
+    {
+        "name":   "MELODY WINGS",
+        "phones": [
+            {"name":"JUPITER","file":"MELODY WINGS JUPITER"},
+            {"name":"NEPTUNE","file":"MELODY WINGS NEPTUNE"},
+            {"name":"URANUS","file":"MELODY WINGS URANUS"},
+            {"name":"VENUS","file":"MELODY WINGS VENUS"}
+        ]
+    },
+    {
+        "name":   "MINISO",
+        "phones": [
+            {"name":"HF236","file":"MINISO HF236"}
+        ]
+    },
+    {
+        "name":   "MOONDROP",
+        "phones": [
+            {"name":"ARIA (OLD)","file":"MOONDROP ARIA (OLD)"},
+            {"name":"ARIA","file":"MOONDROP ARIA"},
+            {"name":"ARIA 2","file":"MOONDROP ARIA 2"},
+            {"name":"ARIA 2 FREE DSP","file":"MOONDROP ARIA 2 FREE DSP"},
+            {"name":"BEAUTIFUL WORLD","file":"MOONDROP BEAUTIFUL WORLD"},
+            {"name":"BLESSING 2","file":"MOONDROP BLESSING 2"},
+            {"name":"BLESSING 3","file":"MOONDROP BLESSING 3"},
+            {"name":"CHU","file":"MOONDROP CHU"},
+            {"name":"CHU II","file":"MOONDROP CHU II"},
+            {"name":"CHU DSP","file":"MOONDROP CHU DSP"},
+            {"name":"CHU DSP CABLE","file":"MOONDROP CHU DSP CABLE"},
+            {"name":"CHU III","file":"MOONDROP CHU 3"},
+            {"name":"CRESCENT","file":"MOONDROP CRESCENT"},
+            {"name":"DARK SABER","file":"MOONDROP DARK SABER"},
+            {"name":"DUSK","file":"MOONDROP DUSK"},
+            {"name":"DUSK DSP","file":"MOONDROP DUSK DSP"},            
+            {"name":"DROPLET","file":"MOONDROP DROPLET"},
+            {"name":"GOLDEN AGES REFERENCE","file":"MOONDROP GOLDEN AGES REFERENCE"},
+            {"name":"GOLDEN AGES 5128","file":"MOONDROP GOLDEN AGES 5128"},
+            {"name":"GOLDEN AGES BASSHEAD","file":"MOONDROP GOLDEN AGES BASSHEAD"},
+            {"name":"GOLDEN AGES MONITOR","file":"MOONDROP GOLDEN AGES MONITOR"},
+            {"name":"GOLDEN AGES SECRET","file":"MOONDROP GOLDEN AGES SECRET"},
+            {"name":"GOLDEN AGES 2","file":"MOONDROP GOLDEN AGES 2"},
+            {"name":"IX","file":"MOONDROP IX"},
+            {"name":"KATO NON SPRING (STEEL)","file":"MOONDROP KATO NON SPRING (STEEL)"},
+            {"name":"KATO NON SPRING (BRASS)","file":"MOONDROP KATO NON SPRING (BRASS)"},
+            {"name":"KATO (STEEL)","file":"MOONDROP KATO (STEEL)"},
+            {"name":"KATO (BRASS)","file":"MOONDROP KATO (BRASS)"},
+            {"name":"KXXS","file":"MOONDROP KXXS"},
+            {"name":"KXXX","file":"MOONDROP KXXX"},
+            {"name":"LAN II POP","file":"MOONDROP LAN II POP"},
+            {"name":"LAN II REFERENCE","file":"MOONDROP LAN II REFERENCE"},
+            {"name":"MAY STANDARD","file":"MOONDROP MAY STANDARD"},
+            {"name":"MAY FLAT","file":"MOONDROP MAY FLAT"},
+            {"name":"MAY BASSHEAD","file":"MOONDROP MAY BASSHEAD"},
+            {"name":"MAY VSDF","file":"MOONDROP MAY VSDF"},
+            {"name":"MAY HARMAN","file":"MOONDROP MAY HARMAN"},
+            {"name":"MAY S2 STANDARD","file":"MOONDROP MAY S2 STANDARD"},
+            {"name":"MAY S2 CABLE","file":"MOONDROP MAY S2 CABLE"},
+            {"name":"METEOR","file":"MOONDROP METEOR"},
+            {"name":"NEKOCAKE","file":"MOONDROP NEKOCAKE"},
+            {"name":"PUDDING","file":"MOONDROP NEKOCAKE"},
+            {"name":"POSITION","file":"MOONDROP POSITION"},
+            {"name":"POSITION DSP","file":"MOONDROP POSITION DSP"},
+            {"name":"QUARKS","file":"MOONDROP QUARKS"},
+            {"name":"RAYS","file":"MOONDROP RAYS"},
+            {"name":"RAYS ANALOGUE","file":"MOONDROP RAYS ANALOGUE"},
+            {"name":"SILICON","file":"MOONDROP X CRINACLE SILICON"}, 
+            {"name":"SPACE TRAVEL 2","file":"MOONDROP SPACE TRAVEL 2"},         
+            {"name":"SSP","file":"MOONDROP SSP"},
+            {"name":"SSR","file":"MOONDROP SSR"},
+            {"name":"STARDUST","file":"MOONDROP STARDUST"},
+            {"name":"STARFIELD III","file":"MOONDROP STARFIELD III"},
+            {"name":"STELLARIS","file":"MOONDROP STELLARIS"},
+            {"name":"SPACESHIP","file":"MOONDROP SPACESHIP"},
+            {"name":"A8","file":"MOONDROP A8"},
+            {"name":"S8","file":"MOONDROP S8"},
+            {"name":"SPARKS","file":"MOONDROP SPARKS"},
+            {"name":"VARIATIONS","file":"MOONDROP VARIATIONS"},
+            {"name":"X HATSUNE MIKU MIRAGE","file":"MOONDROP X HATSUNE MIKU MIRAGE"}
+        ]
+    },
+    {
+        "name":   "MR LEE",
+        "phones": [
+            {"name":"5+2","file":"MR LEE 5+2"},
+            {"name":"AROUSE D8","file":"MR LEE AROUSE D8"}
+        ]
+    },
+    {
+        "name":   "MR WATER",
+        "phones": [
+            {"name":"ARIA","file":"MR WATER ARIA"}
+        ]
+    },
+    {
+        "name":   "MUSEHIFI",
+        "phones": [
+            {"name":"POWER","file":"MUSEHIFI POWER"}
+        ]
+    },
+    {
+        "name":   "MUXICBOX",
+        "phones": [
+            {"name":"STERANKO 40","file":"MUXICBOX STERANKO 40"},
+            {"name":"STERANKO 40 NH","file":"MUXICBOX STERANKO 40 NH"},
+            {"name":"STERANKO 40 V2","file":"MUXICBOX STERANKO 40 V2"}
+        ]
+    },
+    {
+        "name":   "MYSTICRAFT",
+        "phones": [
+            {"name":"MYTH","file":"MYSTICRAFT MYTH"}
+        ]
+    },
+    {
+        "name":   "ND",
+        "phones": [
+            {"name":"NICE","file":"ND NICE"},
+            {"name":"PLANET","file":"ND PLANET"}
+        ]
+    },
+    {
+        "name":   "NF AUDIO",
+        "phones": [
+            {"name":"RA05","file":"NF AUDIO RA05"},
+            {"name":"GRA15","file":"NF AUDIO GR15"},
+            {"name":"NM2","file":"NF AUDIO NM2"},
+            {"name":"NA2+","file":"NF AUDIO NA2+"},
+            {"name":"NE4 REFERENCE","file":"NF AUDIO NE4 REFERENCE"},
+            {"name":"NE4 POP","file":"NF AUDIO NE4 POP"},
+            {"name":"NE4 TRANSPARENCY","file":"NF AUDIO NE4 TRANSPARENCY"},
+            {"name":"NE4 CLEAR","file":"NF AUDIO NE4 CLEAR"}
+        ]
+    },
+    {
+        "name":   "NICEHCK",
+        "phones": [
+            {"name":"DB1","file":"NICEHCK DB1"},
+            {"name":"DB3","file":"NICEHCK DB3"},
+            {"name":"NX8 TI","file":"NICEHCK NX8 TI"},
+            {"name":"TEARS","file":"NICEHCK TEARS"}
+        ]
+    },
+        {
+        "name":   "NIGHT OBLIVION",
+        "phones": [
+            {"name":"W20 DDD","file":"NIGHT OBLIVION W20 DDD"},
+            {"name":"W20 UDD","file":"NIGHT OBLIVION W20 UDD"},
+            {"name":"W20 DUD","file":"NIGHT OBLIVION W20 DUD"},
+            {"name":"W20 DDU","file":"NIGHT OBLIVION W20 DDU"},
+            {"name":"W20 UUU","file":"NIGHT OBLIVION W20 UUU"}
+        ]
+    },
+    {
+        "name":   "NYK NEMESIS",
+        "phones": [
+            {"name":"AURORA","file":"NYK NEMESIS AURORA"}
+        ]
+    },
+    {
+        "name":   "OMNIWAVE",
+        "phones": [
+            {"name":"ALPHA","file":"OMNIWAVE ALPHA"},
+            {"name":"EUNOIA","file":"OMNIWAVE EUNOIA"}
+        ]
+    },
+    {
+        "name":   "OOOPUSX",
+        "phones": [
+            {"name":"OP.22 MODE 1","file":"OOOPUSX OP.22 MODE 1"},
+            {"name":"OP.22 MODE 2","file":"OOOPUSX OP.22 MODE 2"},
+            {"name":"OP.24 MODE 1","file":"OOOPUSX OP.24 MODE 1"},
+            {"name":"OP.24 MODE 2","file":"OOOPUSX OP.24 MODE 2"}
+        ]
+    },
+    {
+        "name":   "OPERAFACTORY",
+        "phones": [
+            {"name":"OM01","file":"OPERAFACTORY OM01"}
+        ]
+    },
+    {
+        "name":   "ORIOLUS",
+        "phones": [
+            {"name":"SZALAYI","file":"ORIOLUS SZALAYI"}
+        ]
+    },
+    {
+        "name":   "ORIVETI",
+        "phones": [
+            {"name":"OD100","file":"ORIVETI OD100"},
+            {"name":"DYNABIRD","file":"ORIVETI DYNABIRD"}
+        ]
+    },
+    {
+        "name":   "PENON",
+        "phones": [
+            {"name":"SPHERE","file":"PENON SPHERE"},
+            {"name":"GLOBE","file":"PENON GLOBE"}
+        ]
+    },
+    {
+        "name":   "PULA",
+        "phones": [
+            {"name":"ARC","file":"PULA ARC"},
+            {"name":"PA02","file":"PULA PA02"},
+            {"name":"UNICROM","file":"PULA UNICROM"}
+        ]
+    },
+    {
+        "name":   "PLEXTONE",
+        "phones": [
+            {"name":"RX1","file":"PLEXTONE RX1"}
+        ]
+    },
+    {
+        "name":   "PMG",
+        "phones": [
+            {"name":"APX SE","file":"PMG APX SE"}
+        ]
+    },
+    {
+        "name":   "PMV",
+        "phones": [
+            {"name":"PP","file":"PMV PP"}
+        ]
+    },
+    {
+        "name":   "PUNCH AUDIO",
+        "phones": [
+            {"name":"MARTILO","file":"PUNCH AUDIO MARTILO"},
+            {"name":"PORTAZO","file":"PUNCH AUDIO PORTAZO"}
+        ]
+    },
+    {
+        "name":   "QIANER",
+        "phones": [
+            {"name":"BOYA","file":"QIANER BOYA"}
+        ]
+    },
+    {
+        "name":   "QKZ",
+        "phones": [
+            {"name":"VK4","file":"QKZ VK4"},
+            {"name":"QKZ X HBB","file":"QKZ QKZ X HBB"},
+            {"name":"QKZ X HBB KHAN","file":"QKZ X HBB KHAN"},
+            {"name":"QKZ X HBB HADES","file":"QKZ X HBB HADES"}
+        ]
+    },
+    {
+        "name":   "QDC",
+        "phones": [
+            {"name":"ANOLE VX ALL OFF","file":"QDC ANOLE VX ALL OFF"},
+            {"name":"ANOLE VX 1 ON","file":"QDC ANOLE VX 1 ON"},
+            {"name":"ANOLE VX 2 ON","file":"QDC ANOLE VX 2 ON"},
+            {"name":"ANOLE VX 3 ON","file":"QDC ANOLE VX 3 ON"},
+            {"name":"ANOLE VX ALL ON","file":"QDC ANOLE VX ALL ON"},
+            {"name":"GEMINI OFF","file":"QDC GEMINI OFF"},
+            {"name":"GEMINI ON","file":"QDC GEMINI ON"}
+        ]
+    },
+    {
+        "name":   "QOA",
+        "phones": [
+            {"name":"BIJOU","file":"QOA BIJOU"},
+            {"name":"GIMLET","file":"QOA GIMLET"},
+            {"name":"X EIR AOI MISTY BLUE","file":"QOA MISTY BLUE"},
+            {"name":"MATADOR","file":"QOA MATADOR"},
+            {"name":"NEW ADONIS","file":"QOA NEW ADONIS"},
+            {"name":"VESPER","file":"QOA VESPER"}
+        ]
+    },
+    {
+        "name":   "RADIUS",
+        "phones": [
+            {"name":"NEF31","file":"RADIUS NEF 31"}
+        ]
+    },
+    {
+        "name":   "RAPTGO",
+        "phones": [
+            {"name":"HOOK X","file":"RAPTGO HOOK X"},
+            {"name":"HOOK X HBB","file":"RAPTGO HOOK X HBB"}
+        ]
+    },
+    {
+        "name":   "REECHO",
+        "phones": [
+            {"name":"SG01","file":"REECHO SG01"},
+            {"name":"INSECTS AWAKEN","file":"REECHO INSECTS AWAKEN"}
+        ]
+    },
+    {
+        "name":   "ROSESELSA",
+        "phones": [
+            {"name":"CERAMICS X POP","file":"ROSELSEA CERAMICS X POP"},
+            {"name":"CERAMICS X ROCK","file":"ROSELSEA CERAMICS X ROCK"},
+            {"name":"CERAMICS X HIFI","file":"ROSELSEA CERAMICS X HIFI"},
+            {"name":"CERAMICS 2","file":"ROSESELSA CERAMICS 2"},
+            {"name":"CJ20","file":"ROSESELSA CJ20"},
+            {"name":"EARFREE i3 POP","file":"ROSE TECHNICS EARFREE I3 POP"},
+            {"name":"EARFREE i3 ROCK","file":"ROSE TECHNICS EARFREE I3 ROCK"},
+            {"name":"EARFREE i3 HIFI","file":"ROSE EARFREE I3 HIFI"},
+            {"name":"EARFREE i5","file":"ROSE TECHNICS EARFREE I5"},
+            {"name":"PHOTON","file":"ROSESELSA PHOTON"},
+            {"name":"QUIETSEA","file":"ROSE TECHNICS QUIETSEA"},
+            {"name":"QUIETSEA 2","file":"ROSESELSA QUIETSEA 2"},
+            {"name":"STAR CITY 5 PRO","file":"ROSE TECHNICS STAR CITY 5 PRO"}
+        ]
+    },
+    {
+        "name":   "SAMSUNG",
+        "phones": [
+            {"name":"SAMSUNG X AKG TYPE C","file":"SAMSUNG X AKG C"}
+        ]
+    },
+    {
+        "name":   "SEEAUDIO",
+        "phones": [
+            {"name":"BRAVERY","file":"SEEAUDIO BRAVERY"},
+            {"name":"KAGUYA","file":"SEEAUDIO KAGUYA"},
+            {"name":"NEO","file":"SEEAUDIO NEO"},
+            {"name":"YUME","file":"SEEAUDIO YUME"},
+            {"name":"YUME MIDNIGHT","file":"SEEAUDIO YUME MIDNIGHT"}
+        ]
+    },
+    {
+        "name":   "SENFER",
+        "phones": [
+            {"name":"MT300","file":"SENFER MT300"}
+        ]
+    },
+    {
+        "name":   "SENNHEISER ",
+        "phones": [
+            {"name":"IE200","file":"SENNHEISER IE200"},
+            {"name":"IE300","file":"SENNHEISER IE300"},
+            {"name":"IE600","file":"SENNHEISER IE600"},
+            {"name":"IE600 AET08","file":"SENNHEISER IE600 AET08"},
+            {"name":"IE900","file":"SENNHEISER IE900"}
+        ]
+    },
+    {
+        "name":   "SG AIRLINE ",
+        "phones": [
+            {"name":"IEM","file":"SG AIRLINE IEM"}
+        ]
+    },
+    {
+        "name":   "SGOR",
+        "phones": [
+            {"name":"ADONIS","file":"SGOR ADONIS"},
+            {"name":"LUNA","file":"SGOR LUNA"},
+            {"name":"VENUS","file":"SGOR VENUS"}
+        ]
+    },
+    {
+        "name":   "SHANLING",
+        "phones": [
+            {"name":"ME80","file":"SHANLING ME80"},
+            {"name":"MTW300","file":"SHANLING MTW300"}
+        ]
+    },
+    {
+        "name":   "SHURE",
+        "phones": [
+            {"name":"SE846 WHITE","file":"SHURE SE846 WHITE"}
+        ]
+    },
+    {
+        "name":   "SIMGOT",
+        "phones": [
+            {"name":"EW100P","file":"SIMGOT EW100P"},
+            {"name":"EW100 DSP","file":"SIMGOT EW100 DSP"},
+            {"name":"EW200","file":"SIMGOT EW200"},
+            {"name":"EM2 ROLTION","file":"SIMGOT EM2 ROLTION"},
+            {"name":"EW300 RED","file":"SIMGOT EW300 RED"},
+            {"name":"EW300 PINK","file":"SIMGOT EW300 PINK"},
+            {"name":"EW300 HBB RED","file":"SIMGOT EW300 HBB RED"},
+            {"name":"EW300 HBB PINK","file":"SIMGOT EW300 HBB PINK"},
+            {"name":"EW300 DSP RED","file":"SIMGOT EW300 DSP RED"},
+            {"name":"EW300 DSP PINK","file":"SIMGOT EW300 DSP PINK"},            
+            {"name":"EA500 HARMAN","file":"SIMGOT EA500 HARMAN"},
+            {"name":"EA500 CLASSIC","file":"SIMGOT EA500 CLASSIC"},
+            {"name":"EA500 BLACK FOAM MESH 500","file":"SIMGOT EA500 BLACK FOAM MESH 500"},
+            {"name":"EA500LM RED SILVER","file":"SIMGOT EA500LM RED SILVER"},
+            {"name":"EA500LM BLACK SILVER","file":"SIMGOT EA500LM BLACK SILVER"},
+            {"name":"EA500LM RED GOLD","file":"SIMGOT EA500LM RED GOLD"},
+            {"name":"EM6L","file":"SIMGOT EM6L"},
+            {"name":"SUPERMIX 4","file":"SIMGOT SUPERMIX 4"},
+            {"name":"SUPERMIX 5","file":"SIMGOT SUPERMIX 5"},
+            {"name":"EA1000 GOLD","file":"SIMGOT EA1000 GOLD"},
+            {"name":"EA1000 BLACK","file":"SIMGOT EA1000 BLACK"},
+            {"name":"EA1000 RED","file":"SIMGOT EA1000 RED"},
+            {"name":"EM10","file":"SIMGOT EM10"},
+            {"name":"ET142 BLUE","file":"SIMGOT ET142 BLUE"},
+            {"name":"ET142 BLACK","file":"SIMGOT ET142 BLACK"},
+            {"name":"ET142 RED","file":"SIMGOT ET142 RED"},
+            {"name":"ET142 FOAM","file":"SIMGOT ET142 FOAM"}
+        ]
+    },
+    {
+        "name":   "SIVGA",
+        "phones": [
+            {"name":"M100","file":"SIVGA M100"},
+            {"name":"NIGHTINGALE","file":"SIVGA NIGHTINGALE"},
+            {"name":"LYREBIRD","file":"SIVGA LYREBIRD"},
+            {"name":"QUE","file":"SIVGA QUE"},
+            {"name":"QUE UTG","file":"SIVGA QUE UTG"}
+        ]
+    },
+    {
+        "name":   "SKALD",
+        "phones": [
+            {"name":"S11","file":"SKALD S11"}
+        ]
+    },
+    {
+        "name":   "SMABAT",
+        "phones": [
+            {"name":"NCO","file":"SMABAT NCO"}
+        ]
+    },
+    {
+        "name":   "SOFTEARS",
+        "phones": [
+            {"name":"EDGE","file":"SOFTEARS EDGE"},
+            {"name":"ENIGMA","file":"SOFTEARS ENIGMA"},
+            {"name":"KARMA","file":"SOFTEARS KARMA"},
+            {"name":"RSV MKII","file":"SOFTEARS RSV MKII"},
+            {"name":"STUDIO 4","file":"SOFTEARS STUDIO 4"},
+            {"name":"TWILIGHT","file":"SOFTEARS TWILIGHT"},
+            {"name":"TURII TI","file":"SOFTEARS TURII TI"},
+            {"name":"VOLUME S LOW IMPEDANCE","file":"SOFTEARS VOLUME S LOW IMP"},
+            {"name":"VOLUME S HIGH IMPEDANCE","file":"SOFTEARS VOLUME S HIGH IMP"}
+        ]
+    },
+    {
+        "name":   "SONCIE MEORY",
+        "phones": [
+            {"name":"SM2","file":"SONCIE MEORY SM2"}
+        ]
+    },
+    {
+        "name":   "SONY",
+        "phones": [
+            {"name":"IER M9","file":"SONY IER M9"},
+            {"name":"IER Z1R","file":"SONY IER Z1R"},
+            {"name":"MH755","file":"SONY MH755"}
+        ]
+    },
+    {
+        "name":   "SORANIK",
+        "phones": [
+            {"name":"MEMS 3S 2025","file":"SORANIK MEMS 3S 2025"}
+        ]
+    },
+    {
+        "name":   "SORATUNE",
+        "phones": [
+            {"name":"YI01","file":"SORATUNE YI01"}
+        ]
+    },
+    {
+        "name":   "SOUNDRHYME",
+        "phones": [
+            {"name":"SR1","file":"SOUNDRHYME SR1"},
+            {"name":"SR8 DD","file":"SOUNDRHYME SR8 DD"},
+            {"name":"SR8 DU","file":"SOUNDRHYME SR8 DU"},
+            {"name":"SR8 UD","file":"SOUNDRHYME SR8 UD"},
+            {"name":"SR8 UU","file":"SOUNDRHYME SR8 UU"}
+        ]
+    },
+    {
+        "name":   "SUDIO",
+        "phones": [
+            {"name":"T2","file":"SUDIO T2"}
+        ]
+    },
+    {
+        "name":   "SYMPHONIUM",
+        "phones": [
+            {"name":"METEOR","file":"SYMPHONIUM METEOR"},
+            {"name":"HELIOS","file":"SYMPHONIUM HELIOS"},
+            {"name":"HELIOS SPINFIT","file":"SYMPHONIUM HELIOS SPINFIT"},
+            {"name":"CRIMSON","file":"SYMPHONIUM CRIMSON"},
+            {"name":"ZENITH","file":"SYMPHONIUM ZENITH"}
+        ]
+    },
+    {
+        "name":   "T-FORCE",
+        "phones": [
+            {"name":"YUAN LI (PRE FINAL)","file":"T-FORCE YUAN LI (PRE FINAL)"},
+            {"name":"YUAN LI","file":"T-FORCE YUAN LI"}
+        ]
+    },
+    {
+        "name":   "TAGO",
+        "phones": [
+            {"name":"T3-02","file":"TAGO T3-02"},
+            {"name":"T3-02 BUCK TICK","file":"TAGO T3-02 BUCK TICK"}
+        ]
+    },
+    {
+        "name":   "TANCHJIM",
+        "phones": [
+            {"name":"BUNNY","file":"TANCHJIM BUNNY"},
+            {"name":"BUNNY DSP","file":"TANCHJIM BUNNY DSP"},
+            {"name":"BUNNY G","file":"TANCHJIM BUNNY G"},
+            {"name":"FOLA","file":"TANCHJIM FOLA"},
+            {"name":"FORCE","file":"TANCHJIM FORCE"},
+            {"name":"HANA (OLD)","file":"TANCHJIM HANA (OLD)"},
+            {"name":"KARA","file":"TANCHJIM KARA"},
+            {"name":"KASIER","file":"TANCHJIM KASIER"},
+            {"name":"NORA","file":"TANCHJIM NORA"}, 
+            {"name":"OLA II","file":"TANCHJIM OLA II"},
+            {"name":"ONE","file":"TANCHJIM ONE"},
+            {"name":"ONE DSP","file":"TANCHJIM ONE DSP"},         
+            {"name":"OXYGEN","file":"TANCHJIM OXYGEN"},
+            {"name":"OXYGEN S2","file":"TANCHJIM OXYGEN S2"},
+            {"name":"OXYGEN S3","file":"TANCHJIM OXYGEN S3"},
+            {"name":"SODA","file":"TANCHJIM SODA"},
+            {"name":"TANYA","file":"TANCHJIM TANYA"},
+            {"name":"4U ATMOSPHERIC","file":"TANCHJIM 4U ATMOSPHERIC"},
+            {"name":"4U POP","file":"TANCHJIM 4U POP"},
+            {"name":"4U NATURAL","file":"TANCHJIM 4U NATURAL"},
+            {"name":"4U MONITORING","file":"TANCHJIM 4U MONITORING"}
+        ]
+    },
+    {
+        "name":   "TANGZU",
+        "phones": [
+            {"name":"CHANG LE","file":"TANGZU CHANG LE"},
+            {"name":"FUDU 2","file":"TANGZU FUDU 2"},
+            {"name":"LI YUAN REMAKE","file":"TANGZU LI YUAN REMAKE"},
+            {"name":"WAN ER","file":"TANGZU WAN ER"},
+            {"name":"WAN ER II","file":"TANGZU WAN ER II"},
+            {"name":"WAN ER II RED LION","file":"TANGZU WAN ER II RED LION"},
+            {"name":"SHIMIN LI","file":"TANGZU SHIMIN LI"},
+            {"name":"SHIMIN LI ENCOUNTER","file":"TANGZU SHIMIN LI ENCOUNTER"},
+            {"name":"WUKONG (MONKEY KING)","file":"TANGZU WUKONG"},
+            {"name":"XUAN NV","file":"TANGZU XUAN NV"},
+            {"name":"XUAN WU GATE","file":"TANGZU XUAN WU GATE"},
+            {"name":"XUETAO","file":"TANGZU XUETAO"},
+            {"name":"ZETIAN WU HEYDAY","file":"TANGZU ZETIAN WU HEYDAY"}
+        ]
+    },
+    {
+        "name":   "TFZ",
+        "phones": [
+            {"name":"ESSENCE","file":"TFZ ESSENCE"},
+            {"name":"TFZ X ANGELEARS ATHENA","file":"TFZ X ANGELEARS ATHENA"}
+        ]
+    },
+    {
+        "name":   "THHIFI",
+        "phones": [
+            {"name":"FACE RED","file":"THHIFI FACE RED"}
+        ]
+    },
+    {
+        "name":   "THIEAUDIO",
+        "phones": [
+            {"name":"ELIXIR","file":"THIEAUDIO ELIXIR"},
+            {"name":"LEGACY 3 OFF","file":"THIEAUDIO LEGACY 3 OFF"},
+            {"name":"LEGACY 3 ALL ON","file":"THIEAUDIO LEGACY 3 ALL ON"},
+            {"name":"LEGACY 3 1 ON","file":"THIEAUDIO LEGACY 3 1 ON"},
+            {"name":"LEGACY 3 2 ON","file":"THIEAUDIO LEGACY 3 2 ON"},
+            {"name":"LEGACY 4 OFF","file":"THIEAUDIO LEGACY 4 OFF"},
+            {"name":"LEGACY 4 ALL ON","file":"THIEAUDIO LEGACY 4 ALL ON"},
+            {"name":"LEGACY 4 1 ON","file":"THIEAUDIO LEGACY 4 1 ON"},
+            {"name":"LEGACY 4 2 ON","file":"THIEAUDIO LEGACY 4 2 ON"},
+            {"name":"LEGACY 5","file":"THIEAUDIO LEGACY 5"},
+            {"name":"HYPE 2","file":"THIEAUDIO HYPE 2"},
+            {"name":"HYPE 4","file":"THIEAUDIO HYPE 4"},
+            {"name":"HYPE 4 MKII","file":"THIEAUDIO HYPE 4 MKII"},
+            {"name":"ORACLE MKII","file":"THIEAUDIO ORACLE MKII"},
+            {"name":"CLAIRVOYANCE","file":"THIEAUDIO CLAIRVOYANCE"},
+            {"name":"MONARCH MKII","file":"THIEAUDIO MONARCH MKII"},
+            {"name":"MONARCH MKIII","file":"THIEAUDIO MONARCH MKIII"},
+            {"name":"V16 DIVINITY","file":"THIEAUDIO V16 DIVINITY"}
+        ]
+    },
+    {
+        "name":   "TIN HIFI",
+        "phones": [
+            {"name":"BUDS 3","file":"TIN BUDS 3"},
+            {"name":"C0","file":"TIN C0"},
+            {"name":"C2 2025","file":"TIN HIFI C2 2025"},
+            {"name":"C2 MECH WARRIOR","file":"TIN C2 MECH WARRIOR"},
+            {"name":"C3 II","file":"TIN HIFI C3 II"},
+            {"name":"C5","file":"TIN C5"},
+            {"name":"HUO","file":"TIN HIFI HUO"},
+            {"name":"T2 2PIN","file":"TIN T2 2PIN"},
+            {"name":"T2PLUS","file":"TIN T2PLUS"},
+            {"name":"T2 EVO","file":"TIN T2 EVO"},
+            {"name":"T3PLUS","file":"TIN T3PLUS"},
+            {"name":"T5","file":"TIN T5"},
+            {"name":"T6 GREEN","file":"TIN HIFI T6 GREEN"},
+            {"name":"T6 PINK","file":"TIN HIFI T6 PINK"},
+            {"name":"T6 BLACK","file":"TIN HIFI T6 BLACK"},
+            {"name":"P2","file":"TIN P2"}
+        ]
+    },
+    {
+        "name":   "TKZK",
+        "phones": [
+            {"name":"WAVE","file":"TKZK WAVE"}
+        ]
+    },
+    {
+        "name":   "TRI",
+        "phones": [
+            {"name":"METEOR","file":"TRI METEOR"},
+            {"name":"STAR RIVER ALL OFF","file":"TRI STAR RIVER ALL OFF"},
+            {"name":"STAR RIVER 1 ON","file":"TRI STAR RIVER 1 ON"},
+            {"name":"STAR RIVER 2 ON","file":"TRI STAR RIVER 2 ON"},
+            {"name":"STAR RIVER ALL ON","file":"TRI STAR RIVER ALL ON"},
+            {"name":"TRI X HBB KAI","file":"TRI X HBB KAI"}
+        ]
+    },
+    {
+        "name":   "TRIPOWIN",
+        "phones": [
+            {"name":"TC01","file":"TRIPOWIN TC01"},
+            {"name":"PICCOLO","file":"TRIPOWIN PICCOLO"},
+            {"name":"OLINA","file":"TRIPOWIN OLINA"},
+            {"name":"OLINA VENT COVERED","file":"TRIPOWIN OLINA VENT COVERED"},
+            {"name":"OLINA (TANYA FILTER)","file":"TRIPOWIN OLINA (TANYA FILTER)"},
+            {"name":"VIVACE","file":"TRIPOWIN VIVACE"}
+        ]
+    },
+    {
+        "name":   "TRN",
+        "phones": [
+            {"name":"BA5","file":"TRN BA5"},
+            {"name":"CONCH REFERENCE","file":"TRN CONCH REFERENCE"},
+            {"name":"CONCH TRANSPARENCY","file":"TRN CONCH TRANSPARENCY"},
+            {"name":"CONCH ATMOSPHERIC","file":"TRN CONCH ATMOSPHERIC"},
+            {"name":"DOLPHIN","file":"TRN DOLPHIN"},
+            {"name":"KIRIN (REFERENCE FILTER)","file":"TRN KIRIN (REFERENCE FILTER)"},
+            {"name":"KIRIN (TRANSPARENCY FILTER)","file":"TRN KIRIN (TRANSPARENCY FILTER)"},
+            {"name":"KIRIN (ATMOSPHERIC FILTER)","file":"TRN KIRIN (ATMOSPHERIC FILTER)"},
+            {"name":"CS1","file":"TRN CS1"},
+            {"name":"MT1","file":"TRN MT1"},
+            {"name":"MT3","file":"TRN MT3"},
+            {"name":"TA1 MAX","file":"TA1 MAX"},
+            {"name":"V80","file":"TRN V80"},
+            {"name":"WHALESHARK BLACK","file":"TRN WHALESHARK BLACK"},
+            {"name":"WHALESHARK GREEN","file":"TRN WHALESHARK GREEN"},
+            {"name":"WHALESHARK RED","file":"TRN WHALESHARK RED"}
+        ]
+    },
+    {
+        "name":   "TOZO",
+        "phones": [
+            {"name":"AEROSOUND 3","file":"TOZO AEROSOUND 3"}
+        ]
+    },
+    {
+        "name":   "TRUTHEAR",
+        "phones": [
+            {"name":"HOLA","file":"TRUTHEAR HOLA"},
+            {"name":"GATE","file":"TRUTHEAR GATE"},
+            {"name":"HEXA","file":"TRUTHEAR HEXA"},
+            {"name":"NOVA","file":"TRUTHEAR NOVA"},
+            {"name":"CRINACLE ZERO RED","file":"TRUTHEAR X CRINACLE ZERO RED"},
+            {"name":"CRINACLE ZERO RED IMP","file":"TRUTHEAR X CRINACLE ZERO RED + 10 OHM"},
+            {"name":"PURE","file":"TRUTHEAR PURE"},
+            {"name":"PURE WHT","file":"TRUTHEAR PURE WHT"},
+            {"name":"ZERO II","file":"TRUTHEAR ZERO II"},
+            {"name":"ZERO II IMP","file":"ZERO II IMP"}
+        ]
+    },
+    {
+        "name":   "TWISTURA",
+        "phones": [
+            {"name":"D MAJOR BLACK","file":"TWISTURA D MAJOR BLACK"},
+            {"name":"D MAJOR BLUE","file":"TWISTURA D MAJOR BLUE"},
+            {"name":"D MAJOR RED","file":"TWISTURA D MAJOR RED"},
+            {"name":"D MINOR BLACK","file":"TWISTURA D MINOR BLACK"},
+            {"name":"D MINOR BLUE","file":"TWISTURA D MINOR BLUE"},
+            {"name":"D MINOR RED","file":"TWISTURA D MINOR RED"},
+            {"name":"SIGMA","file":"TWISTURA SIGMA"},
+            {"name":"SIGMA IMP","file":"TWISTURA SIGMA IMP"},
+            {"name":"SIGMA DSP","file":"TWISTURA SIGMA DSP"},
+            {"name":"WOODNOTE STANDARD","file":"TWISTURA WOODNOTE STANDARD"},
+            {"name":"WOODNOTE VOCAL","file":"TWISTURA WOODNOTE VOCAL"},
+            {"name":"WOODNOTE INSTRUMENTAL","file":"TWISTURA WOODNOTE INSTRUMENTAL"}
+        ]
+    },
+    {
+        "name":   "UNIQUE MELODY",
+        "phones": [
+            {"name":"MENTOR","file":"UNIQUE MELODY MENTOR"},
+            {"name":"MEST","file":"UNIQUE MELODY MEST"},
+            {"name":"MEST MK2","file":"UNIQUE MELODY MEST MK2"},
+            {"name":"MEST INDIGO","file":"UNIQUE MELODY MEST INDIGO S2"},
+            {"name":"MEST JP","file":"UNIQUE MELODY MEST JP"}
+        ]
+    },
+    {
+        "name":   "VE",
+        "phones": [
+            {"name":"AZURE","file":"VE AZURE"},
+            {"name":"SIE","file":"VE SIE"}
+        ]
+    },
+    {
+        "name":   "VISION EARS",
+        "phones": [
+            {"name":"EXT","file":"VISION EARS EXT"},
+            {"name":"PHONIX","file":"VISION EARS PHONIX"}
+        ]
+    },
+    {
+        "name":   "WEMLIK",
+        "phones": [
+            {"name":"MISTY 1","file":"WEMLIK MISTY 1"},
+            {"name":"MISTY 2","file":"WEMLIK MISTY 2"}
+        ]
+    },
+    {
+        "name":   "WHIZZER",
+        "phones": [
+            {"name":"HE01","file":"WHIZZER HE01"}
+        ]
+    },
+    {
+        "name":   "XENNS",
+        "phones": [
+            {"name":"MANGIRD TEA 2","file":"MANGIRD TEA 2"},
+            {"name":"MANGIRD TEA PRO SE","file":"MANGIRD TEA PRO SE"},
+            {"name":"MANGIRD TOP PRO","file":"XENNS MANGIRD TOP PRO"},
+            {"name":"MANGIRD UP","file":"MANGIRD XENNS UP"}
+        ]
+    },
+    {
+        "name":   "XUANERJI",
+        "phones": [
+            {"name":"X01","file":"XUANERJI X01"}
+        ]
+    },
+    {
+        "name":   "YANYIN",
+        "phones": [
+            {"name":"CANON PRO DD","file":"YANYIN CANON PRO DD"},
+            {"name":"CANON PRO DU","file":"YANYIN CANON PRO DU"},
+            {"name":"CANON PRO UD","file":"YANYIN CANON PRO UD"},
+            {"name":"CANON PRO UU","file":"YANYIN CANON PRO UU"},
+            {"name":"MAHINA","file":"YANYIN MAHINA"}
+        ]
+    },
+    {
+        "name":   "YU9",
+        "phones": [
+            {"name":"QUE","file":"YU9 QUE"},
+            {"name":"QUE MERQURY","file":"YU9 QUE MERQURY"},
+            {"name":"QUE MERQURY DIVINUS","file":"YU9 QUE MERQURY DIVINUS"}
+        ]
+    },
+    {
+        "name":   "ZEN AFFINITY",
+        "phones": [
+            {"name":"LUCENT (PROTO)","file":"ZEN AFFINITY LUCENT (PROTO)"}
+        ]
+    },
+    {
+        "name":   "ZHULINNIAO",
+        "phones": [
+            {"name":"JINGHONG","file":"ZHULINNIAO JINGHONG"}
+        ]
+    },
+    {
+        "name":   "ZIIGAAT",
+        "phones": [
+            {"name":"ARCANIS","file":"ZIIGAAT ARCANIS"},
+            {"name":"ARETE","file":"ZIIGAAT ARETE"},
+            {"name":"ARETE 2 OFF","file":"ZIIGAAT ARETE 2 OFF"},
+            {"name":"ARETE 2 ON","file":"ZIIGAAT ARETE 2 ON"},
+            {"name":"CRESCENT","file":"ZIIGAAT CRESCENT"},
+            {"name":"ESTRELLA","file":"ZIIGAAT ESTRELLA"},
+            {"name":"ESTRELLA TAPE MOD","file":"ZIIGAAT ESTRELLA TAPE MOD"},
+            {"name":"HORIZON","file":"ZIIGAAT HORIZON"},
+            {"name":"LUNA","file":"ZIIGAAT LUNA"},
+            {"name":"LUSH","file":"ZIIGAAT LUSH"},
+            {"name":"ODYSSEY","file":"ZIIGAAT ODYSSEY"},
+            {"name":"ODYSSEY 2","file":"ZIIGAAT ODYSSEY 2"},
+            {"name":"RUMBA","file":"ZIIGAAT RUMBA"},
+            {"name":"ZIIGAAT X B MEDIA JADE","file":"ZIIGAAT X B MEDIA JADE"},
+            {"name":"ZIIGAAT X JAY SERAPHIM","file":"ZIIGAAT X JAY SERAPHIM"}
+        ]
+    },
+    {
+        "name":   "ZUO DRUMSTRING",
+        "phones": [
+            {"name":"PHANTA","file":"ZUO DRUMSTRING PHANTA"}
+        ]
+    }
+]

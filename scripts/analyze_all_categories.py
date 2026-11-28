@@ -25,11 +25,11 @@ CATEGORY_GROUP_MAP = {
     'Headphone Amp': 'DAC, Amp & DAP',
     'DAP': 'DAC, Amp & DAP',
     'Soundcard': 'DAC, Amp & DAP',
-    'Mic': 'Mic & Aksesoris',
-    'Clip On Wireless': 'Mic & Aksesoris',
-    'Eartips': 'Mic & Aksesoris',
-    'Kabel': 'Mic & Aksesoris',
-    'Charger': 'Mic & Aksesoris',
+    'Mic': 'Mikrofon',
+    'Clip On Wireless': 'Mikrofon',
+    'Eartips': 'Eartips',
+    'Kabel': 'Kabel',
+    'Charger': 'Charger',
 }
 
 def parse_price(val):

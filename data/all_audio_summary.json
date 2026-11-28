@@ -1,52 +1,76 @@
 {
   "categories": [
     {
+      "category_group": "Charger",
+      "count": 7,
+      "priced": 7,
+      "live_verified": 0,
+      "median_price": 600300.0,
+      "mean_score": null
+    },
+    {
       "category_group": "DAC, Amp & DAP",
-      "count": 196,
-      "priced": 127,
-      "live_verified": 74,
-      "median_price": 1800000.0,
-      "mean_score": 7.54
+      "count": 194,
+      "priced": 191,
+      "live_verified": 5,
+      "median_price": 1550000.0,
+      "mean_score": 7.62
+    },
+    {
+      "category_group": "Eartips",
+      "count": 28,
+      "priced": 27,
+      "live_verified": 5,
+      "median_price": 105000.0,
+      "mean_score": 9.3
     },
     {
       "category_group": "Headphone & Headset",
       "count": 107,
-      "priced": 103,
-      "live_verified": 4,
-      "median_price": 1119000.0,
-      "mean_score": 7.04
+      "priced": 104,
+      "live_verified": 18,
+      "median_price": 1219000.0,
+      "mean_score": 7.1
     },
     {
       "category_group": "IEM",
-      "count": 270,
-      "priced": 245,
-      "live_verified": 182,
-      "median_price": 1200000.0,
-      "mean_score": 7.67
+      "count": 933,
+      "priced": 843,
+      "live_verified": 84,
+      "median_price": 2500000.0,
+      "mean_score": 7.75
     },
     {
-      "category_group": "Mic & Aksesoris",
-      "count": 139,
-      "priced": 138,
-      "live_verified": 11,
-      "median_price": 494500.0,
-      "mean_score": NaN
+      "category_group": "Kabel",
+      "count": 58,
+      "priced": 58,
+      "live_verified": 5,
+      "median_price": 345000.0,
+      "mean_score": null
+    },
+    {
+      "category_group": "Mikrofon",
+      "count": 46,
+      "priced": 46,
+      "live_verified": 0,
+      "median_price": 1590000.0,
+      "mean_score": null
     },
     {
       "category_group": "Speaker & Soundbar",
-      "count": 58,
-      "priced": 29,
-      "live_verified": 29,
-      "median_price": 1269000.0,
-      "mean_score": NaN
+      "count": 455,
+      "priced": 451,
+      "live_verified": 0,
+      "median_price": 8910000.0,
+      "mean_score": 7.25
     },
     {
       "category_group": "TWS & OWS",
-      "count": 164,
-      "priced": 158,
-      "live_verified": 20,
+      "count": 173,
+      "priced": 166,
+      "live_verified": 18,
       "median_price": 864500.0,
-      "mean_score": 6.95
+      "mean_score": 7.12
     }
   ],
   "regressions": {
@@ -57,22 +81,28 @@
       "spearman_rho": 0.768
     },
     "Headphone & Headset": {
-      "slope_per_10x": 1.518,
-      "intercept": -2.3,
-      "r_squared": 0.479,
-      "spearman_rho": 0.721
+      "slope_per_10x": 1.457,
+      "intercept": -1.857,
+      "r_squared": 0.436,
+      "spearman_rho": 0.679
     },
     "IEM": {
-      "slope_per_10x": 1.997,
-      "intercept": -4.938,
-      "r_squared": 0.55,
-      "spearman_rho": 0.813
+      "slope_per_10x": 0.678,
+      "intercept": 3.375,
+      "r_squared": 0.223,
+      "spearman_rho": 0.495
+    },
+    "Speaker & Soundbar": {
+      "slope_per_10x": 0.602,
+      "intercept": 3.034,
+      "r_squared": 0.06,
+      "spearman_rho": 0.271
     },
     "TWS & OWS": {
-      "slope_per_10x": 2.39,
-      "intercept": -7.272,
-      "r_squared": 0.482,
-      "spearman_rho": 0.722
+      "slope_per_10x": 2.105,
+      "intercept": -5.365,
+      "r_squared": 0.435,
+      "spearman_rho": 0.675
     }
   },
   "price_shift_stats": {
