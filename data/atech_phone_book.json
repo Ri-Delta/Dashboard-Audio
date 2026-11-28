@@ -1,0 +1,4263 @@
+[
+    {
+        "name":   "7Hz",
+        "phones": [
+            {
+                "name": "Elua Ultra",
+                "file": "7Hz Elua Ultra",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "G1",
+                "file": ["7Hz G1","7Hz G1 (Shallow Fit)","7Hz G1 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Sonus",
+                "file": [
+                    "7Hz Sonus",
+                    "7Hz Sonus (Shallow Fit)",
+                    "7Hz Sonus (Deep Fit)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Timeless",
+                "file": "7Hz Timeless",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Timeless 2",
+                "file": ["7Hz Timeless 2 (Gold Flower)","7Hz Timeless 2 (Gold Round)","7Hz Timeless 2 (Silver Flower)","7Hz Timeless 2 (Silver Round)"], 
+                "suffix":["(Gold Flower)","(Gold Round)","(Silver Flower)","(Silver Round)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Diablo",
+                "file": ["7Hz x Crinacle Diablo","7Hz x Crinacle Diablo (Shallow Fit)","7Hz x Crinacle Diablo (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Divine",
+                "file": ["7Hz x Crinacle Divine","7Hz x Crinacle Divine (Shallow Fit)","7Hz x Crinacle Divine (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Salnotes Dioko",
+                "file": ["7Hz x Crinacle Salnotes Dioko","7Hz x Crinacle Salnotes Dioko (Shallow Fit)","7Hz x Crinacle Salnotes Dioko (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Zero 2",
+                "file": "7Hz Zero 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "AFUL",
+        "phones": [
+            {
+                "name": "Cantor",
+                "file": [
+                    "AFUL Cantor",
+                    "AFUL Cantor (Shallow Fit)",
+                    "AFUL Cantor (Deep Fit)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "DAWN-X",
+                "file": ["AFUL DAWN-X","AFUL DAWN-X (Shallow Fit)","AFUL DAWN-X (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Explorer",
+                "file": "AFUL Explorer",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "MagicOne",
+                "file": "AFUL MagicOne",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Performer 5",
+                "file": "AFUL Performer 5",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Performer 5+2",
+                "file": [
+                    "AFUL Performer 5+2",
+                    "AFUL Performer 5+2 (Shallow Fit)",
+                    "AFUL Performer 5+2 (Deep Fit)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)"              
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Performer 8",
+                "file": "AFUL Performer 8",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Performer 8S",
+                "file": ["AFUL Performer 8S","AFUL Performer 8S (Shallow Fit)","AFUL Performer 8S (Deep Fit)","AFUL Performer 8S (PR Port Closed)","AFUL Performer 8S (Stock Clear Ear Tips)","AFUL Performer 8S (Stock Gray Ear Tips)","AFUL Performer 8S (Stock White Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(PR Port Closed)","(Stock Clear Ear Tips)","(Stock Gray Ear Tips)","(Stock White Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Arpegear",
+        "phones": [
+            {
+                "name": "Hane",
+                "file": ["Arpegear Hane (DDDD)","Arpegear Hane (UDDD)","Arpegear Hane (DUDD)","Arpegear Hane (DUUD)","Arpegear Hane (DDUD)","Arpegear Hane (DDDU)","Arpegear Hane (DDUU)","Arpegear Hane (UUDD)","Arpegear Hane (UUUD)","Arpegear Hane (UUUU)"], "suffix":["(DDDD)","(UDDD)","(DUDD)","(DUUD)","(DDUD)","(DDDU)","(DDUU)","(UUDD)","(UUUD)","(UUUU)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Artti",
+        "phones": [
+            {
+                "name": "T10",
+                "file": "Artti T10",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "T10 Pro",
+                "file": ["Artti T10 Pro","Artti T10 Pro (Shallow Fit)","Artti T10 Pro (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Astrotec",
+        "phones": [
+            {
+                "name": "Archimedes",
+                "file": "Astrotec Archimedes",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Binary Acoustics",
+        "phones": [
+            {
+                "name": "1900",
+                "file": [
+                    "Binary Acoustics 1900",
+                    "Binary Acoustics 1900 (Shallow Fit)",
+                    "Binary Acoustics 1900 (Deep Fit)",
+                    "Binary Acoustics 1900 (Stock Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "DynaQuattro",
+                "file": "Binary Acoustics DynaQuattro",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EP321 MEMS",
+                "file": [
+                    "Binary Acoustics EP321 MEMS",
+                    "Binary Acoustics EP321 MEMS (Shallow Fit)",
+                    "Binary Acoustics EP321 MEMS (Deep Fit)",
+                    "Binary Acoustics EP321 MEMS (Divinus Velvet Wide Bore Eartips)",
+                    "Binary Acoustics EP321 MEMS (DUNU Candy Eartips)",
+                    "Binary Acoustics EP321 MEMS (Kiwi Ears Flex Eartips)",
+                    "Binary Acoustics EP321 MEMS (Foam Eartips)",
+                    "Binary Acoustics EP321 MEMS (TinHiFi Blue Foam Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(Kiwi Ears Flex Eartips)",
+                    "(Foam Eartips)",
+                    "(TinHiFi Blue Foam Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Gizaudio Chopin",
+                "file": "Binary Acoustics x Gizaudio Chopin",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "BGVP",
+        "phones": [
+            {
+                "name": "NS10 Pro",
+                "file": ["BGVP NS10 Pro (Long Silver)","BGVP NS10 Pro (Short Silver)","BGVP NS10 Pro (Red)"], 
+                "suffix":["(Long Silver)","(Short Silver)","(Red)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Phantom SE",
+                "file": "BGVP Phantom SE",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Solomon",
+                "file": "BGVP Solomon",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "BLON",
+        "phones": [
+            {
+                "name": "Mini",
+                "file": "BLON Mini",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "BQEYZ",
+        "phones": [
+            {
+                "name": "BQ-10",
+                "file": "BQEYZ BQ-10",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Cloud",
+                "file": "BQEYZ Cloud",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Frost",
+                "file": "BQEYZ Frost",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "CrinEar",
+        "phones": [
+            {
+                "name": "Daybreak",
+                "file": ["CrinEar Daybreak","CrinEar Daybreak (Coffee Tips)","CrinEar Daybreak (Shallow Fit)","CrinEar Daybreak (Deep Fit)"], 
+                "suffix":["","(Coffee Tips)","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Nightfall",
+                "file": [
+                    "CrinEar Nightfall",
+                    "CrinEar Nightfall (Shallow Fit)",
+                    "CrinEar Nightfall (Deep Fit)",
+                    "CrinEar Nightfall (Stock Standard Eartips)",
+                    "CrinEar Nightfall (Stock Wide Bore Eartips)",
+                    "CrinEar Nightfall (Stock Foam Eartips)",
+                    "CrinEar Nightfall (KBEAR 4540 Eartips)",
+                    "CrinEar Nightfall (Divinus Velvet Eartips)",
+                    "CrinEar Nightfall (Divinus Velvet Wide Bore Eartips)",
+                    "CrinEar Nightfall (Eloit Narrow Bore Eartips)",
+                    "CrinEar Nightfall (NiceHCK C04 Eartips)",
+                    "CrinEar Nightfall (Spinfit W1 Eartips)",
+                    "CrinEar Nightfall (Softears UC Eartips)",
+                    "CrinEar Nightfall (5 Ohm Impedance Adapter)",
+                    "CrinEar Nightfall (10 Ohm Impedance Adapter)"                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Standard Eartips)",
+                    "(Stock Wide Bore Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(KBEAR 4540 Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Eloit Narrow Bore Eartips)",
+                    "(NiceHCK C04 Eartips)",
+                    "(Spinfit W1 Eartips)",
+                    "(Softears UC Eartips)",
+                    "(5 Ohm Impedance Adapter)",
+                    "(10 Ohm Impedance Adapter)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Reference",
+                "file": [
+                    "CrinEar Reference",
+                    "CrinEar Reference (Shallow Fit)",
+                    "CrinEar Reference (Deep Fit)",
+                    "CrinEar Reference (Stock Standard Bore Eartips)",
+                    "CrinEar Reference (Stock Shorter Bore Eartips)",
+                    "CrinEar Reference (Stock Shortwide Eartips)",
+                    "CrinEar Reference (Stock Foam Eartips)",
+                    "CrinEar Reference (Divinus Velvet Eartips)",
+                    "CrinEar Reference (Divinus Velvet Wide Bore Eartips)",
+                    "CrinEar Reference (Divinus Prism Wide Bore Eartips)",
+                    "CrinEar Reference (Spinfit W1 Eartips)",
+                    "CrinEar Reference (Softears UC Eartips)",
+                    "CrinEar Reference (DUNU Candy Eartips)",
+                    "CrinEar Reference (DUNU SS Eartips)",
+                    "CrinEar Reference (AZLA Mithryl Eartips)",
+                    "CrinEar Reference (Final Type E Eartips)",
+                    "CrinEar Reference (impedance adapter 10 ohm)",
+                    "CrinEar Reference (Unit 2)",
+                    "CrinEar Reference (Unit 3)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Standard Bore Eartips)",
+                    "(Stock Shorter Bore Eartips)",
+                    "(Stock Shortwide Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Divinus Prism Wide Bore Eartips)",
+                    "(Spinfit W1 Eartips)",
+                    "(Softears UC Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(DUNU SS Eartips)",
+                    "(AZLA Mithryl Eartips)",
+                    "(Final Type E Eartips)",
+                    "(impedance adapter 10 ohm)",
+                    "(Unit 2)",
+                    "(Unit 3)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Colorfly",
+        "phones": [
+            {
+                "name": "Silver Reference",
+                "file": "Colorfly Silver Reference",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "DITA Audio",
+        "phones": [
+            {
+                "name": "Mecha",
+                "file": "DITA Audio Mecha",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "DUNU",
+        "phones": [
+            {
+                "name": "x Gizaudio DaVinci",
+                "file": "DUNU x Gizaudio DaVinci",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x KOTO ITO",
+                "file": "DUNU x KOTO ITO",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "142",
+                "file": ["DUNU 142","DUNU 142 (Shallow Fit)","DUNU 142 (Deep Fit)","DUNU 142 (Stock Candy Eartips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Candy Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "242",
+                "file": ["DUNU 242","DUNU 242 (Shallow Fit)","DUNU 242 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "DK3001 BD",
+                "file": "DUNU DK3001 BD",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Falcon Ultra Blue Nozzle",
+                "file": "DUNU Falcon Ultra Blue Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Falcon Ultra Gold Nozzle",
+                "file": "DUNU Falcon Ultra Gold Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },         
+            {
+                "name": "Glacier",
+                "file": "DUNU Glacier",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kima 2",
+                "file": "DUNU Kima 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kima 2 Raven Teal",
+                "file": ["DUNU Kima 2 Raven Teal","DUNU Kima 2 Raven Teal (Shallow Fit)","DUNU Kima 2 Raven Teal (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kima Classic",
+                "file": "DUNU Kima Classic",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "PRS6",
+                "file": [
+                    "DUNU PRS6",
+                    "DUNU PRS6 (Shallow Fit)",
+                    "DUNU PRS6 (Deep Fit)",
+                    "DUNU PRS6 (Stock DUNU SS Eartips)",
+                    "DUNU PRS6 (Stock Gray Eartips)",
+                    "DUNU PRS6 (Stock Black Eartips)",
+                    "DUNU PRS6 (Stock Foam Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock SS Eartips)",
+                    "(Stock Gray Eartips)",
+                    "(Stock Black Eartips)",
+                    "(Stock Foam Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "PRS5",
+                "file": [
+                    "DUNU PRS5",
+                    "DUNU PRS5 (Shallow Fit)",
+                    "DUNU PRS5 (Deep Fit)",
+                    "DUNU PRS5 (Stock DUNU SS Eartips)",
+                    "DUNU PRS5 (Stock Gray Eartips)",
+                    "DUNU PRS5 (Stock Gray Red Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock DUNU SS Eartips)",
+                    "(Stock Gray Eartips)",
+                    "(Stock Gray Red Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SA6 EST",
+                "file": "DUNU SA6 EST",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SA6 MK II",
+                "file": ["DUNU SA6 MK II (Switch off)","DUNU SA6 MK II (Switch on)"], "suffix":["(Switch off)","(Switch on)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SA6 Ultra",
+                "file": ["DUNU SA6 Ultra (Bass OFF)","DUNU SA6 Ultra (Bass ON)"], 
+                "suffix":["(Bass OFF)","(Bass ON)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },           
+            {
+                "name": "Titan S",
+                "file": "DUNU Titan S",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Titan S2",
+                "file": "DUNU Titan S2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Titan X",
+                "file": ["DUNU Titan X","DUNU Titan X (Type-C)","DUNU Titan X (Shallow Fit)","DUNU Titan X (Deep Fit)","DUNU Titan X (Stock Black Ear Tips)","DUNU Titan X (Stock Candy Ear Tips)","DUNU Titan X (Stock Gray Ear Tips)"], 
+                "suffix":["","(Type-C)","(Shallow Fit)","(Deep Fit)","(Stock Black Ear Tips)","(Stock Candy Ear Tips)","(Stock Gray Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Vulkan 2",
+                "file": "DUNU Vulkan 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }             
+        ]
+    },
+    {
+        "name":   "EarAcoustic Audio",
+        "phones": [
+            {
+                "name": "SPA Limited Edition",
+                "file": "EarAcoustic Audio SPA Limited Edition",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "EarFun",
+        "phones": [
+            {
+                "name": "Air Pro 4",
+                "file": "EarFun Air Pro 4",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "EPZ",
+        "phones": [
+            {
+                "name": "550",
+                "file": ["EPZ 550","EPZ 550 (Shallow Fit)","EPZ 550 (Deep Fit)","EPZ 550 (Stock Silicone Eartips)","EPZ 550 (Stock M100 Eartips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Silicone Eartips)","(Stock M100 Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "P40",
+                "file": ["EPZ P40","EPZ P40 (Shallow Fit)","EPZ P40 (Deep Fit)","EPZ P40 (Stock Eartips)","EPZ P40 (Coffee Eartips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Eartips)","(Coffee Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "P50",
+                "file": "EPZ P50",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Elysian Acoustic Labs",
+        "phones": [
+            {
+                "name": "Annihilator 2023",
+                "file": "Elysian Acoustic Labs Annihilator 2023",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Annihilator 2026",
+                "file": ["Elysian Acoustic Labs Annihilator 2026","Elysian Acoustic Labs Annihilator 2026 (Shallow Fit)","Elysian Acoustic Labs Annihilator 2026 (Deep Fit)","Elysian Acoustic Labs Annihilator 2026 (Stock Divinus Velvet Ear Tips)","Elysian Acoustic Labs Annihilator 2026 (Divinus Velvet Wide Bore Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Divinus Velvet Ear Tips)","(Divinus Velvet Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Apostle 2025",
+                "file": ["Elysian Acoustic Labs Apostle 2025","Elysian Acoustic Labs Apostle 2025 (Shallow Fit)","Elysian Acoustic Labs Apostle 2025 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Apostle 2026",
+                "file": ["Elysian Acoustic Labs Apostle 2026","Elysian Acoustic Labs Apostle 2026 (Shallow Fit)","Elysian Acoustic Labs Apostle 2026 (Deep Fit)","Elysian Acoustic Labs Apostle 2026 (Stock Divinus Velvet Ear Tips)","Elysian Acoustic Labs Apostle 2026 (Divinus Velvet Wide Bore Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Divinus Velvet Ear Tips)","(Divinus Velvet Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "DIVA",
+                "file": ["Elysian Acoustic Labs DIVA (Blue Switch)","Elysian Acoustic Labs DIVA (Red Switch)","Elysian Acoustic Labs DIVA (White Switch)"], 
+                "suffix":["(Blue Switch)","(Red Switch)","(White Switch)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Pilgrim",
+                "file": "Elysian Acoustic Labs Pilgrim",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Pilgrim Noir",
+                "file": "Elysian Acoustic Labs Pilgrim Noir",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Erand",
+        "phones": [
+            {
+                "name": "Resonance 5",
+                "file": [
+                    "Erand Resonance 5",
+                    "Erand Resonance 5 (Shallow Fit)",
+                    "Erand Resonance 5 (Deep Fit)",
+                    "Erand Resonance 5 (Stock Black Eartips)",
+                    "Erand Resonance 5 (Stock Gray Eartips)",
+                    "Erand Resonance 5 (Stock Red Eartips)",
+                    "Erand Resonance 5 (Stock White Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Black Eartips)",
+                    "(Stock Gray Eartips)",
+                    "(Stock Red Eartips)",
+                    "(Stock White Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Etymotic",
+        "phones": [
+            {
+                "name": "ER2XR",
+                "file": "Etymotic ER2XR",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Final Audio",
+        "phones": [
+            {
+                "name": "A5000",
+                "file": "Final Audio A5000",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "FiiO",
+        "phones": [
+            {
+                "name": "FA19 Switch Off",
+                "file": "FiiO FA19 Switch Off",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "FA19 Switch On",
+                "file": "FiiO FA19 Switch On",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "FH19 Balanced",
+                "file": "FiiO FH19 Balanced",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "FH19 Bass",
+                "file": "FiiO FH19 Bass",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "FH19 Treble",
+                "file": "FiiO FH19 Treble",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "FP3",
+                "file": "FiiO FP3",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "FX17",
+                "file": "FiiO FX17",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Oak Nano",
+                "file": [
+                    "FiiO Oak Nano (Black Nozzle)",
+                    "FiiO Oak Nano (Red Nozzle)",
+                    "FiiO Oak Nano (Black Nozzle Shallow Fit)",
+                    "FiiO Oak Nano (Black Nozzle Deep Fit)",
+                    "FiiO Oak Nano (Black Nozzle Stock Balanced Silicone Ear Tips)",
+                    "FiiO Oak Nano (Black Nozzle Stock Bass Silicone Ear Tips)",
+                    "FiiO Oak Nano (Black Nozzle Stock Bi-flange Silicone Ear Tips)",
+                    "FiiO Oak Nano (Black Nozzle Stock Foam Ear Tips)",
+                    "FiiO Oak Nano (Black Nozzle Stock HS18 Ear Tips)",
+                    "FiiO Oak Nano (Black Nozzle Stock HS20 Ear Tips)",
+                    "FiiO Oak Nano (Black Nozzle Stock Spinfit Ear Tips)",
+                    "FiiO Oak Nano (Black Nozzle Stock Vocal Silicone Ear Tips)"
+                ], 
+                "suffix":[
+                    "(Black Nozzle)",
+                    "(Red Nozzle)",
+                    "(Black Nozzle Shallow Fit)",
+                    "(Black Nozzle Deep Fit)",
+                    "(Black Nozzle Stock Balanced Silicone Ear Tips)",
+                    "(Black Nozzle Stock Bass Silicone Ear Tips)",
+                    "(Black Nozzle Stock Bi-flange Silicone Ear Tips)",
+                    "(Black Nozzle Stock Foam Ear Tips)",
+                    "(Black Nozzle Stock HS18 Ear Tips)",
+                    "(Black Nozzle Stock HS20 Ear Tips)",
+                    "(Black Nozzle Stock Spinfit Ear Tips)",
+                    "(Black Nozzle Stock Vocal Silicone Ear Tips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Fosi Audio",
+        "phones": [
+            {
+                "name": "IM4",
+                "file": ["Fosi Audio IM4 (Black)","Fosi Audio IM4 (Black Shallow Fit)","Fosi Audio IM4 (Black Deep Fit)","Fosi Audio IM4 (Gold)"], 
+                "suffix":["Black","(Black Shallow Fit)","(Black Deep Fit)","(Gold)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Geekfly",
+        "phones": [
+            {
+                "name": "Legend 6",
+                "file": "Geekfly Legend 6",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Geek Wold",
+        "phones": [
+            {
+                "name": "GK20 Pro",
+                "file": "Geek Wold GK20 Pro",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Hiby",
+        "phones": [
+            {
+                "name": "Project Ace",
+                "file": "Hiby Project Ace",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Hidizs",
+        "phones": [
+            {
+                "name": "MP145",
+                "file": ["Hidizs MP145 (Rose)","Hidizs MP145 (Red)","Hidizs MP145 (Silver)"],
+                "suffix":["(Rose)","(Red)","(Silver)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "MP145 Pro",
+                "file": ["Hidizs MP145 Pro (Gold Nozzle)","Hidizs MP145 Pro (Silver Nozzle)","Hidizs MP145 Pro (Red Nozzle)","Hidizs MP145 Pro (Red Nozzle Shallow Fit)","Hidizs MP145 Pro (Red Nozzle Deep Fit)","Hidizs MP145 Pro (Red Nozzle Stock Vocal Ear Tips)","Hidizs MP145 Pro (Red Nozzle Stock Balanced Ear Tips)","Hidizs MP145 Pro (Red Nozzle Stock Bass Ear Tips)","Hidizs MP145 Pro (Red Nozzle Stock Anemone Ear Tips)"], 
+                "suffix":["(Gold Nozzle)","(Silver Nozzle)","(Red Nozzle)","(Red Nozzle Shallow Fit)","(Red Nozzle Deep Fit)","(Red Nozzle Stock Vocal Ear Tips)","(Red Nozzle Stock Balanced Ear Tips)","(Red Nozzle Stock Bass Ear Tips)","(Red Nozzle Stock Anemone Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Hisenior",
+        "phones": [
+            {
+                "name": "Cano Cristales",
+                "file": "Hisenior Cano Cristales",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Mega5est 7th Anniversary Edition",
+                "file": ["Hisenior Mega5est 7th Anniversary Edition (Sample 2)","Hisenior Mega5est 7th Anniversary Edition (Sample 2 Shallow Fit)","Hisenior Mega5est 7th Anniversary Edition (Sample 2 Deep Fit)","Hisenior Mega5est 7th Anniversary Edition (Sample 2 Softears UT Eartips)","Hisenior Mega5est 7th Anniversary Edition (Sample 2 AZLA Mithryl Eartips)","Hisenior Mega5est 7th Anniversary Edition (Sample 1)"], 
+                "suffix":["(Sample 2)","(Sample 2 Shallow Fit)","(Sample 2 Deep Fit)","(Sample 2 Softears UT Eartips)","(Sample 2 AZLA Mithryl Eartips)","(Sample 1)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Mega5est Bass+ Limited Edition",
+                "file": "Hisenior Mega5est Bass+ Limited Edition",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Mega7",
+                "file": ["Hisenior Mega7","Hisenior Mega7 (Smooth Tips)","Hisenior Mega7 (Balance Tips)","Hisenior Mega7 (Shallow Fit)","Hisenior Mega7 (Deep Fit)"], 
+                "suffix":["","(Smooth Tips)","(Balance Tips)","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "InAwaken",
+        "phones": [
+            {
+                "name": "Dawn Ms",
+                "file": "InAwaken Dawn Ms",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Dawn Mistwood",
+                "file": [
+                    "InAwaken Dawn Mistwood (Silver Nozzle)",
+                    "InAwaken Dawn Mistwood (Silver Nozzle Shallow Fit)",
+                    "InAwaken Dawn Mistwood (Silver Nozzle Deep Fit)",
+                    "InAwaken Dawn Mistwood (Silver Nozzle Stock Blue Eartips)",
+                    "InAwaken Dawn Mistwood (Silver Nozzle Stock Yellow Eartips)",
+                    "InAwaken Dawn Mistwood (Gold Nozzle)"
+                ], 
+                "suffix":[
+                    "(Silver Nozzle)",
+                    "(Silver Nozzle Shallow Fit)",
+                    "(Silver Nozzle Deep Fit)",
+                    "(Silver Nozzle Stock Blue Eartips)",
+                    "(Silver Nozzle Stock Yellow Eartips)",
+                    "(Gold Nozzle)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    }, 
+    {
+        "name":   "Intuaura",
+        "phones": [
+            {
+                "name": "Balance",
+                "file": "Intuaura Balance",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "IO",
+        "phones": [
+            {
+                "name": "Cielo",
+                "file": [
+                    "IO Cielo",
+                    "IO Cielo (Shallow Fit)",
+                    "IO Cielo (Deep Fit)",
+                    "IO Cielo (Stock IO-F49 Ear Tips)",
+                    "IO Cielo (Stock IO-ST50 Ear Tips)",
+                    "IO Cielo (Stock IO-TW40 Ear Tips)",
+                    "IO Cielo (Stock IO-TW43 Ear Tips)",
+                    "IO Cielo (Stock IO-TW45 Ear Tips)",
+                    "IO Cielo (Stock IO-TW51 Ear Tips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock IO-F49 Ear Tips)",
+                    "(Stock IO-ST50 Ear Tips)",
+                    "(Stock IO-TW40 Ear Tips)",
+                    "(Stock IO-TW43 Ear Tips)",
+                    "(Stock IO-TW45 Ear Tips)",
+                    "(Stock IO-TW51 Ear Tips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Juzear",
+        "phones": [
+            {
+                "name": "Butterfly 61T",
+                "file": "Juzear Butterfly 61T",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Dragonfly 81T",
+                "file": "Juzear Dragonfly 81T",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Harrier",
+                "file": ["Juzear Harrier","Juzear Harrier (Shallow Fit)","Juzear Harrier (Deep Fit)","Juzear Harrier (Stock Gray Eartips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Gray Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Light Shuttle",
+                "file": [
+                    "Juzear Light Shuttle",
+                    "Juzear Light Shuttle (Shallow Fit)",
+                    "Juzear Light Shuttle (Deep Fit)",
+                    "Juzear Light Shuttle (Stock Gray Red Eartips)",
+                    "Juzear Light Shuttle (Stock Wide Bore Eartips)",
+                    "Juzear Light Shuttle (Stock Foam Eartips)",
+                    "Juzear Light Shuttle (Divinus Velvet Eartips)",
+                    "Juzear Light Shuttle (Divinus Velvet Wide Bore Eartips)",
+                    "Juzear Light Shuttle (Coffee Eartips)",
+                    "Juzear Light Shuttle (Eloit Narrow Bore Eartips)",
+                    "Juzear Light Shuttle (Spinfit W1 Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Red Eartips)",
+                    "(Stock Wide Bore Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Eloit Narrow Bore Eartips)",
+                    "(Spinfit W1 Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Nimbus",
+                "file": [
+                    "Juzear Nimbus (White Nozzle)",
+                    "Juzear Nimbus (Black Nozzle)",
+                    "Juzear Nimbus (Red Nozzle)",
+                    "Juzear Nimbus (White Nozzle Shallow Fit)",
+                    "Juzear Nimbus (White Nozzle Deep Fit)",
+                    "Juzear Nimbus (White Nozzle Stock Gray Eartips)",
+                    "Juzear Nimbus (White Nozzle Stock Gray Red Eartips)",
+                    "Juzear Nimbus (White Nozzle Stock Wide Bore Eartips)",
+                    "Juzear Nimbus (White Nozzle Divinus Velvet Eartips)",
+                    "Juzear Nimbus (White Nozzle Divinus Velvet Wide Bore Eartips)",
+                    "Juzear Nimbus (White Nozzle Coffee Eartips)",
+                    "Juzear Nimbus (White Nozzle Eloit Narrow Bore Eartips)",
+                    "Juzear Nimbus (White Nozzle Softears UC Eartips)",
+                    "Juzear Nimbus (White Nozzle Spinfit W1 Eartips)"
+                ], 
+                "suffix":[
+                    "(White Nozzle)",
+                    "(Black Nozzle)",
+                    "(Red Nozzle)",
+                    "(White Nozzle Shallow Fit)",
+                    "(White Nozzle Deep Fit)",
+                    "(White Nozzle Stock Gray Eartips)",
+                    "(White Nozzle Stock Gray Red Eartips)",
+                    "(White Nozzle Stock Wide Bore Eartips)",
+                    "(White Nozzle Divinus Velvet Eartips)",
+                    "(White Nozzle Divinus Velvet Wide Bore Eartips)",
+                    "(White Nozzle Coffee Eartips)",
+                    "(White Nozzle Eloit Narrow Bore Eartips)",
+                    "(White Nozzle Softears UC Eartips)",
+                    "(White Nozzle Spinfit W1 Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x KOTO Nebula",
+                "file": [
+                    "Juzear x KOTO Nebula",
+                    "Juzear x KOTO Nebula (Shallow Fit)",
+                    "Juzear x KOTO Nebula (Deep Fit)",
+                    "Juzear x KOTO Nebula (Stock Gray Eartips)",
+                    "Juzear x KOTO Nebula (Stock White Eartips)",
+                    "Juzear x KOTO Nebula (Stock Foam Eartips)",
+                    "Juzear x KOTO Nebula (Divinus Velvet Eartips)",
+                    "Juzear x KOTO Nebula (Divinus Velvet Wide Bore Eartips)",
+                    "Juzear x KOTO Nebula (Eloit Narrow Bore Eartips)",
+                    "Juzear x KOTO Nebula (KBEAR 4540 Eartips)",
+                    "Juzear x KOTO Nebula (Spinfit W1 Eartips)",
+                    "Juzear x KOTO Nebula (Softears UC Eartips)",
+                    "Juzear x KOTO Nebula (DUNU Candy Eartips)",
+                    "Juzear x KOTO Nebula (10 Ohm Impedance Adapter)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Eartips)",
+                    "(Stock White Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Eloit Narrow Bore Eartips)",
+                    "(KBEAR 4540 Eartips)",
+                    "(Spinfit W1 Eartips)",
+                    "(Softears UC Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(10 Ohm Impedance Adapter)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Vivir Digital Fiesta",
+                "file": [
+                    "Juzear x Vivir Digital Fiesta",
+                    "Juzear x Vivir Digital Fiesta (Shallow Fit)",
+                    "Juzear x Vivir Digital Fiesta (Deep Fit)",
+                    "Juzear x Vivir Digital Fiesta (Stock Gray Silicone Eartips)",
+                    "Juzear x Vivir Digital Fiesta (Stock White Silicone Eartips)",
+                    "Juzear x Vivir Digital Fiesta (Stock Foam Eartips)",
+                    "Juzear x Vivir Digital Fiesta (Divinus Velvet Eartips)",
+                    "Juzear x Vivir Digital Fiesta (Divinus Velvet Wide Bore Eartips)",
+                    "Juzear x Vivir Digital Fiesta (Coffee Eartips)",
+                    "Juzear x Vivir Digital Fiesta (Softears UC Eartips)",
+                    "Juzear x Vivir Digital Fiesta (AZLA Mithryl Eartips)",
+                    "Juzear x Vivir Digital Fiesta (DUNU Candy Eartips)",
+                    "Juzear x Vivir Digital Fiesta (DUNU SS Eartips)",
+                    "Juzear x Vivir Digital Fiesta (Spinfit W1 Eartips)",
+                    "Juzear x Vivir Digital Fiesta (impedance adapter 10 ohm)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Silicone Eartips)",
+                    "(Stock White Silicone Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Softears UC Eartips)",
+                    "(AZLA Mithryl Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(DUNU SS Eartips)",
+                    "(Spinfit W1 Eartips)",
+                    "(impedance adapter 10 ohm)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Z Reviews Defiant",
+                "file": [
+                    "Juzear x Z Reviews Defiant",
+                    "Juzear x Z Reviews Defiant (Shallow Fit)",
+                    "Juzear x Z Reviews Defiant (Deep Fit)",
+                    "Juzear x Z Reviews Defiant (Stock Gray Silicone Eartips)",
+                    "Juzear x Z Reviews Defiant (Stock White Silicone Eartips)",
+                    "Juzear x Z Reviews Defiant (Stock Foam Eartips)",
+                    "Juzear x Z Reviews Defiant (Divinus Velvet Eartips)",
+                    "Juzear x Z Reviews Defiant (Divinus Velvet Wide Bore Eartips)",
+                    "Juzear x Z Reviews Defiant (Divinus Prism Wide Bore Eartips)",
+                    "Juzear x Z Reviews Defiant (Coffee Eartips)",
+                    "Juzear x Z Reviews Defiant (Softears UC Eartips)",
+                    "Juzear x Z Reviews Defiant (Softears UT Eartips)",
+                    "Juzear x Z Reviews Defiant (AZLA Mithryl Eartips)",
+                    "Juzear x Z Reviews Defiant (DUNU Candy Eartips)",
+                    "Juzear x Z Reviews Defiant (DUNU SS Eartips)",
+                    "Juzear x Z Reviews Defiant (Final E Eartips)",
+                    "Juzear x Z Reviews Defiant (Kiwi Ears Flex Eartips)",
+                    "Juzear x Z Reviews Defiant (Render Eartips)",
+                    "Juzear x Z Reviews Defiant (EPZ M100 Eartips)",
+                    "Juzear x Z Reviews Defiant (Tangzu Tang Sancai Narrow Bore Eartips)",
+                    "Juzear x Z Reviews Defiant (Tangzu Tang Sancai Wide Bore Eartips)",
+                    "Juzear x Z Reviews Defiant (Tangzu Sancai Noble Wide Bore Brass Eartips)",
+                    "Juzear x Z Reviews Defiant (Tangzu HE Sonic Eartips)",
+                    "Juzear x Z Reviews Defiant (TinHiFi Blue Foam Eartips)",
+                    "Juzear x Z Reviews Defiant (Final Type E Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Silicone Eartips)",
+                    "(Stock White Silicone Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Divinus Prism Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Softears UC Eartips)",
+                    "(Softears UT Eartips)",
+                    "(AZLA Mithryl Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(DUNU SS Eartips)",
+                    "(Final E Eartips)",
+                    "(Kiwi Ears Flex Eartips)",
+                    "(Render Eartips)",
+                    "(EPZ M100 Eartips)",
+                    "(Tangzu Tang Sancai Narrow Bore Eartips)",
+                    "(Tangzu Tang Sancai Wide Bore Eartips)",
+                    "(Tangzu Sancai Noble Wide Bore Brass Eartips)",
+                    "(Tangzu HE Sonic Eartips)",
+                    "(TinHiFi Blue Foam Eartips)",
+                    "(Final Type E Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Z Reviews Defiant Gamefidelity Edition",
+                "file": [
+                    "Juzear x Z Reviews Defiant Gamefidelity Edition",
+                    "Juzear x Z Reviews Defiant Gamefidelity Edition (Shallow Fit)",
+                    "Juzear x Z Reviews Defiant Gamefidelity Edition (Deep Fit)",
+                    "Juzear x Z Reviews Defiant Gamefidelity Edition (Stock Gray Silicone Eartips)",
+                    "Juzear x Z Reviews Defiant Gamefidelity Edition (Stock White Silicone Eartips)",
+                    "Juzear x Z Reviews Defiant Gamefidelity Edition (Stock Foam Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Silicone Eartips)",
+                    "(Stock White Silicone Eartips)",
+                    "(Stock Foam Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Kefine",
+        "phones": [
+            {
+                "name": "Arnar",
+                "file": ["Kefine Arnar (Silver Nozzle Filter)","Kefine Arnar (Black Nozzle Filter)","Kefine Arnar (Gold Nozzle Filter)","Kefine Arnar (Silver Nozzle Filter Shallow Fit)","Kefine Arnar (Silver Nozzle Filter Deep Fit)","Kefine Arnar (Silver Nozzle Filter Stock Gray Narrow Bore Ear Tips)","Kefine Arnar (Silver Nozzle Filter Stock Gray Wide Bore Ear Tips)","Kefine Arnar (Silver Nozzle Filter Stock White Narrow Bore Ear Tips)","Kefine Arnar (Silver Nozzle Filter Stock White Wide Bore Ear Tips)"], 
+                "suffix":["(Silver Nozzle Filter)","(Black Nozzle Filter)","(Gold Nozzle Filter)","(Silver Nozzle Filter Shallow Fit)","(Silver Nozzle Filter Deep Fit)","(Silver Nozzle Filter Stock Gray Narrow Bore Ear Tips)","(Silver Nozzle Filter Stock Gray Wide Bore Ear Tips)","(Silver Nozzle Filter Stock White Narrow Bore Ear Tips)","(Silver Nozzle Filter Stock White Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Delci",
+                "file": "Kefine Delci",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Delci AE Gold Nozzle",
+                "file": "Kefine Delci AE Gold Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Delci AE Silver Nozzle",
+                "file": "Kefine Delci AE Silver Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Klean",
+                "file": ["Kefine Klean (Silver Nozzle)","Kefine Klean (Black Nozzle)", "Kefine Klean (Shallow Fit)","Kefine Klean (Deep Fit)"],
+                "suffix":["(Silver Nozzle)","(Black Nozzle)","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Klean SV",
+                "file": ["Kefine Klean SV (Silver Nozzle Filter)","Kefine Klean SV (Black Nozzle Filter)", "Kefine Klean SV (Gold Nozzle Filter)", "Kefine Klean SV (Silver Nozzle Filter Stock Gray Ear Tips)","Kefine Klean SV (Silver Nozzle Filter Stock White Ear Tips)","Kefine Klean SV (Silver Nozzle Filter Foam Ear Tips)","Kefine Klean SV (Silver Nozzle Filter Shallow Fit)","Kefine Klean SV (Silver Nozzle Filter Deep Fit)"],
+                "suffix":["(Silver Nozzle Filter)","(Black Nozzle Filter)","(Gold Nozzle Filter)","(Silver Nozzle Filter Stock Gray Ear Tips)","(Silver Nozzle Filter Stock White Ear Tips)","(Silver Nozzle Filter Foam Ear Tips)","(Silver Nozzle Filter Shallow Fit)","(Silver Nozzle Filter Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Loric",
+                "file": [
+                    "Kefine Loric",
+                    "Kefine Loric (Shallow Fit)",
+                    "Kefine Loric (Deep Fit)",
+                    "Kefine Loric (Stock Gray Eartips)",
+                    "Kefine Loric (Stock White Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Eartips)",
+                    "(Stock White Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Quatio",
+                "file": ["Kefine Quatio (Silver)","Kefine Quatio (Black)","Kefine Quatio (Gold)"], "suffix":["(Silver)","(Black)","(Gold)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Kinera",
+        "phones": [
+            {
+                "name": "Nanna",
+                "file": "Kinera Nanna",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Kinera Celest",
+        "phones": [
+            {
+                "name": "IgniteX Beast",
+                "file": "Kinera Celest IgniteX Beast",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Relentless",
+                "file": "Kinera Celest Relentless",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Relentless Foam Ear Tips",
+                "file": "Kinera Celest Relentless Foam Ear Tips",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Wyvern Black",
+                "file": "Kinera Celest Wyvern Black",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Wyvern Pro",
+                "file": "Kinera Celest Wyvern Pro",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Yaksha",
+                "file": "Kinera Celest Yaksha",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Kiwi Ears",
+        "phones": [
+            {
+                "name": "Aether",
+                "file": "Kiwi Ears Aether",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Airoso",
+                "file": ["Kiwi Ears Airoso","Kiwi Ears Airoso (Shallow Fit)","Kiwi Ears Airoso (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Astral",
+                "file": ["Kiwi Ears Astral","Kiwi Ears Astral (Foam Eartips)","Kiwi Ears Astral (Kiwi Ears Flex Eartips)"], 
+                "suffix":["","(Foam Eartips)","(Kiwi Ears Flex Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Belle",
+                "file": ["Kiwi Ears Belle","Kiwi Ears Belle (Shallow Fit)","Kiwi Ears Belle (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Cadenza",
+                "file": ["Kiwi Ears Cadenza","Kiwi Ears Cadenza (Shallow Fit)","Kiwi Ears Cadenza (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Cadenza II",
+                "file": ["Kiwi Ears Cadenza II","Kiwi Ears Cadenza II (Shallow Fit)","Kiwi Ears Cadenza II (Deep Fit)","Kiwi Ears Cadenza II (Stock Narrow Bore Ear Tips)","Kiwi Ears Cadenza II (Stock Wide Bore Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Narrow Bore Ear Tips)","(Stock Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Dolce",
+                "file": "Kiwi Ears Dolce",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Etude",
+                "file": "Kiwi Ears Etude",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Halcyon",
+                "file": ["Kiwi Ears Halcyon","Kiwi Ears Halcyon (Shallow Fit)","Kiwi Ears Halcyon (Deep Fit)","Kiwi Ears Halcyon (Stock Narrow Bore Ear Tips)","Kiwi Ears Halcyon (Stock Wide Bore Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Narrow Bore Ear Tips)","(Stock Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "KE4",
+                "file": ["Kiwi Ears KE4","Kiwi Ears KE4 (Kiwi Ears Flex Eartips)"], 
+                "suffix":["","(Kiwi Ears Flex Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Orchestra II",
+                "file": ["Kiwi Ears Orchestra II","Kiwi Ears Orchestra II (Shallow Fit)","Kiwi Ears Orchestra II (Deep Fit)","Kiwi Ears Orchestra II (Stock Black Wide Bore Ear Tips)","Kiwi Ears Orchestra II (Stock Red Ear Tips)","Kiwi Ears Orchestra II (Stock White Ear Tips)","Kiwi Ears Orchestra II (Stock Yellow Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Black Wide Bore Ear Tips)","(Stock Red Ear Tips)","(Stock White Ear Tips)","(Stock Yellow Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Orchestra Lite",
+                "file": "Kiwi Ears Orchestra Lite",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Quartet",
+                "file": ["Kiwi Ears Quartet (OFF-OFF)","Kiwi Ears Quartet (OFF-ON)","Kiwi Ears Quartet (ON-OFF)","Kiwi Ears Quartet (ON-ON)"], 
+                "suffix":["(OFF-OFF)","(OFF-ON)","(ON-OFF)","(ON-ON)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Quintet",
+                "file": ["Kiwi Ears Quintet","Kiwi Ears Quintet (Shallow Fit)","Kiwi Ears Quintet (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Septet",
+                "file": "Kiwi Ears Septet",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Stardust",
+                "file": [
+                    "Kiwi Ears Stardust",
+                    "Kiwi Ears Stardust (Shallow Fit)",
+                    "Kiwi Ears Stardust (Deep Fit)",
+                    "Kiwi Ears Stardust (Stock Gray Eartips)",
+                    "Kiwi Ears Stardust (Stock White Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Eartips)",
+                    "(Stock White Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x B_Media Chorus",
+                "file": ["Kiwi Ears x B_Media Chorus","Kiwi Ears x B_Media Chorus (Shallow Fit)","Kiwi Ears x B_Media Chorus (Deep Fit)","Kiwi Ears x B_Media Chorus (Stock Gray Ear Tips)","Kiwi Ears x B_Media Chorus (Stock White Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Gray Ear Tips)","(Stock White Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Singolo",
+                "file": ["Kiwi Ears x Crinacle Singolo","Kiwi Ears x Crinacle Singolo (Shallow Fit)","Kiwi Ears x Crinacle Singolo (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Letshuoer",
+        "phones": [
+            {
+                "name": "Astralis",
+                "file": ["Letshuoer Astralis","Letshuoer Astralis (Shallow Fit)","Letshuoer Astralis (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Cadenza 4",
+                "file": ["Letshuoer Cadenza 4","Letshuoer Cadenza 4 (Shallow Fit)","Letshuoer Cadenza 4 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "DX1",
+                "file": "Letshuoer DX1",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Mystic 8",
+                "file": "Letshuoer Mystic 8",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "S08",
+                "file": ["Letshuoer S08","Letshuoer S08 (Shallow Fit)","Letshuoer S08 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "S12",
+                "file": "Letshuoer S12",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "S12 Pro",
+                "file": ["Letshuoer S12 Pro","Letshuoer S12 Pro (Shallow Fit)","Letshuoer S12 Pro (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "S12 Ultra",
+                "file": ["Letshuoer S12 Ultra","Letshuoer S12 Ultra (Shallow Fit)","Letshuoer S12 Ultra (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "S15",
+                "file": ["Letshuoer S15","Letshuoer S15 (Shallow Fit)","Letshuoer S15 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Z12",
+                "file": "Letshuoer Z12",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Lime Ears",
+        "phones": [
+            {
+                "name": "Terra",
+                "file": "Lime Ears Terra",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Linsoul",
+        "phones": [
+            {
+                "name": "Avant",
+                "file": [
+                    "Linsoul Avant",
+                    "Linsoul Avant (Shallow Fit)",
+                    "Linsoul Avant (Deep Fit)",
+                    "Linsoul Avant (Stock Clear Eartips)",
+                    "Linsoul Avant (Stock Gray Eartips)",
+                    "Linsoul Avant (Stock Foam Eartips)",
+                    "Linsoul Avant (Divinus Velvet Eartips)",
+                    "Linsoul Avant (Divinus Velvet Wide Bore Eartips)",
+                    "Linsoul Avant (Eloit Narrow Bore Eartips)",
+                    "Linsoul Avant (KBEAR 4540 Eartips)",
+                    "Linsoul Avant (Spinfit W1 Eartips)",
+                    "Linsoul Avant (Softears UC Eartips)",
+                    "Linsoul Avant (10 Ohm Impedance Adapter)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Clear Eartips)",
+                    "(Stock Gray Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Eloit Narrow Bore Eartips)",
+                    "(KBEAR 4540 Eartips)",
+                    "(Spinfit W1 Eartips)",
+                    "(Softears UC Eartips)",
+                    "(10 Ohm Impedance Adapter)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Melody Wings",
+        "phones": [
+            {
+                "name": "Venus",
+                "file": ["Melody Wings Venus","Melody Wings Venus (Shallow Fit)","Melody Wings Venus (Deep Fit)","Melody Wings Venus (Stock Narrow Bore Ear Tips)","Melody Wings Venus (Stock Wide Bore Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Narrow Bore Ear Tips)","(Stock Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Meze",
+        "phones": [
+            {
+                "name": "Astru",
+                "file": ["Meze Astru","Meze Astru (Shallow Fit)","Meze Astru (Deep Fit)","Meze Astru (Stock Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Moondrop",
+        "phones": [
+            {
+                "name": "Aria 2",
+                "file": "Moondrop Aria 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Armature Art 12",
+                "file": ["Moondrop Armature Art 12","Moondrop Armature Art 12 (Shallow Fit)","Moondrop Armature Art 12 (Deep Fit)","Moondrop Armature Art 12 (Stock ddHiFi ST35 Eartips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock ddHiFi ST35 Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Blessing 2",
+                "file": "Moondrop Blessing 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Blessing 3",
+                "file": ["Moondrop Blessing 3","Moondrop Blessing 3 (Shallow Fit)","Moondrop Blessing 3 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Chu 2",
+                "file": "Moondrop Chu 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Chu 2 DSP",
+                "file": "Moondrop Chu 2 DSP",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Chu 3",
+                "file": [
+                    "Moondrop Chu 3",
+                    "Moondrop Chu 3 (Shallow Fit)",
+                    "Moondrop Chu 3 (Deep Fit)",
+                    "Moondrop Chu 3 (Stock Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Golden Ages",
+                "file": ["Moondrop Golden Ages (Reference)","Moondrop Golden Ages (Basshead)","Moondrop Golden Ages (Monitor)","Moondrop Golden Ages (5128 Target)","Moondrop Golden Ages (Secret)"], "suffix":["(Reference)","(Basshead)","(Monitor)","(5128 Target)","(Secret)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Golden Ages 2",
+                "file": ["Moondrop Golden Ages 2 (Pop ANC Off)","Moondrop Golden Ages 2 (Pop ANC On)","Moondrop Golden Ages (Reference)","Moondrop Golden Ages (Monitor)"], "suffix":["(Pop ANC Off)","(Pop ANC On)","(Reference)","(Monitor)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Harmon",
+                "file": ["Moondrop Harmon","Moondrop Harmon (Shallow Fit)","Moondrop Harmon (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Illustrious",
+                "file": "Moondrop Illustrious",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz A Nozzle",
+                "file": "Moondrop Kadenz A Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz Bass+",
+                "file": "Moondrop Kadenz Bass+",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz Bass++",
+                "file": "Moondrop Kadenz Bass++",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz B Nozzle",
+                "file": "Moondrop Kadenz B Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz B Nozzle Spring Tips",
+                "file": "Moondrop Kadenz B Nozzle Spring Tips",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz C Nozzle",
+                "file": "Moondrop Kadenz C Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz Sound stage+",
+                "file": "Moondrop Kadenz Sound stage+",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kadenz Treble+",
+                "file": "Moondrop Kadenz Treble+",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "KATO",
+                "file": "Moondrop Kato",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Lan",
+                "file": "Moondrop Lan",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Lan 2 POP",
+                "file": ["Moondrop Lan 2 POP","Moondrop Lan 2 POP (Shallow Fit)","Moondrop Lan 2 POP (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Lan 2 REF",
+                "file": ["Moondrop Lan 2 REF","Moondrop Lan 2 REF (Shallow Fit)","Moondrop Lan 2 REF (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Meteor",
+                "file": "Moondrop Meteor",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "MOCA",
+                "file": ["Moondrop MOCA (Standard)","Moondrop MOCA (Reference)","Moondrop MOCA (Ultra Bass)","Moondrop MOCA (No Bass)","Moondrop MOCA (Solis Bass)"], "suffix":["(Standard)","(Reference)","(Ultra Bass)","(No Bass)","(Solis Bass)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Pudding",
+                "file": ["Moondrop Pudding (ANC off)","Moondrop Pudding (ANC on)","Moondrop Pudding (Shallow Fit)","Moondrop Pudding (Deep Fit)"], 
+                "suffix":["(ANC off)","(ANC on)","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Quark",
+                "file": "Moondrop Quark",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Quark 2",
+                "file": "Moondrop Quark 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Rays Analog",
+                "file": "Moondrop Rays Analog",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Rays EQ Default",
+                "file": "Moondrop Rays EQ Default",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Rays EQ Equalized",
+                "file": "Moondrop Rays EQ Equalized",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Robin",
+                "file": ["Moondrop Robin (Standard)","Moondrop Robin (Standard ANC ON)","Moondrop Robin (Ultra Bass)","Moondrop Robin (Pop)","Moondrop Robin (Classic)","Moondrop Robin (Monitor)"], "suffix":["(Standard)","(Standard ANC ON)","(Ultra Bass)","(Pop)","(Classic)","(Monitor)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Space Travel",
+                "file": ["Moondrop Space Travel (Reference)","Moondrop Space Travel (Basshead)","Moondrop Space Travel (Monitor)"], "suffix":["(Reference)","(Basshead)","(Monitor)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Space Travel 2",
+                "file": ["Moondrop Space Travel 2 (Reference ANC Off)","Moondrop Space Travel 2 (Reference ANC On)","Moondrop Space Travel 2 (Bass+)","Moondrop Space Travel 2 (Bass-)"], "suffix":["(Reference ANC Off)","(Reference ANC On)","(Bass+)","(Bass-)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Space Travel 2 Ultra",
+                "file": ["Moondrop Space Travel 2 Ultra (Reference)","Moondrop Space Travel 2 Ultra (Pop)","Moondrop Space Travel 2 Ultra (Monitor)"], "suffix":["(Reference)","(Pop)","(Monitor)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Starfield 2",
+                "file": [
+                    "Moondrop Starfield 2",
+                    "Moondrop Starfield 2 (Shallow Fit)",
+                    "Moondrop Starfield 2 (Deep Fit)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Starfield 3",
+                "file": [
+                    "Moondrop Starfield 3",
+                    "Moondrop Starfield 2 (Shallow Fit)",
+                    "Moondrop Starfield 3 (Deep Fit)",
+                    "Moondrop Starfield 3 (Stock Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Ultrasonic",
+                "file": ["Moondrop Ultrasonic (Reference)","Moondrop Ultrasonic (Club)","Moondrop Ultrasonic (Monitor)","Moondrop Ultrasonic (89XX)","Moondrop Ultrasonic (336XX)"], "suffix":["(Reference)","(Club)","(Monitor)","(89XX)","(336XX)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Dusk",
+                "file": ["Moondrop x Crinacle Dusk (3.5mm)","Moondrop x Crinacle Dusk (3.5mm Shallow Fit)","Moondrop x Crinacle Dusk (3.5mm Deep Fit)","Moondrop x Crinacle Dusk (USB Dusk Default)","Moondrop x Crinacle Dusk (USB Dusk V)","Moondrop x Crinacle Dusk (USB Dusk Harman)","Moondrop x Crinacle Dusk (USB Dusk Bass+)","Moondrop x Crinacle Dusk (USB Dusk Diffuse Tilted)"], 
+                "suffix":["(3.5mm)","(3.5mm Shallow Fit)","(3.5mm Deep Fit)","(USB Dusk Default)","(USB Dusk V)","(USB Dusk Harman)","(USB Dusk Bass+)","(USB Dusk Diffuse Tilted)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Silicon",
+                "file": [
+                    "Moondrop x Crinacle Silicon",
+                    "Moondrop x Crinacle Silicon (Shallow Fit)",
+                    "Moondrop x Crinacle Silicon (Deep Fit)",
+                    "Moondrop x Crinacle Silicon (Stock Softears UC Eartips)",
+                    "Moondrop x Crinacle Silicon (Stock Foam Eartips)",
+                    "Moondrop x Crinacle Silicon (Divinus Velvet Eartips)",
+                    "Moondrop x Crinacle Silicon (Divinus Velvet Wide Bore Eartips)",
+                    "Moondrop x Crinacle Silicon (Coffee Eartips)",
+                    "Moondrop x Crinacle Silicon (Eloit Narrow Bore Eartips)",
+                    "Moondrop x Crinacle Silicon (Spinfit W1 Eartips)",
+                    "Moondrop x Crinacle Silicon (Kiwi Ears Flow Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Softears UC Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Eloit Narrow Bore Eartips)",
+                    "(Spinfit W1 Eartips)",
+                    "(Kiwi Ears Flow Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Moritz",
+        "phones": [
+            {
+                "name": "Dragon",
+                "file": "Moritz Dragon",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Myer Audio",
+        "phones": [
+            {
+                "name": "CKLVX CK2V",
+                "file": "Myer Audio CKLVX CK2V",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "CKLVX D41",
+                "file": "Myer Audio CKLVX D41",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "CKLVX D62",
+                "file": "Myer Audio CKLVX D62",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SLIIVO SL224",
+                "file": "Myer Audio SLIIVO SL224",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SLIIVO SL41 MK2",
+                "file": "Myer Audio SLIIVO SL41 MK2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SLIIVO SLA3",
+                "file": "Myer Audio SLIIVO SLA3",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "NF Audio",
+        "phones": [
+            {
+                "name": "NM2+",
+                "file": "NF Audio NM2+",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "RG15",
+                "file": "NF Audio RG15",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "NiceHCK",
+        "phones": [
+            {
+                "name": "Himalaya",
+                "file": ["NiceHCK Himalaya (Blue)","NiceHCK Himalaya (Gold)","NiceHCK Himalaya (Gray)"], 
+                "suffix":["(Blue)","(Gold)","(Gray)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "NX8",
+                "file": "NiceHCK NX8",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "NX8 Ti",
+                "file": ["NiceHCK NX8 Ti (Silver Nozzle)","NiceHCK NX8 Ti (Gold Nozzle)","NiceHCK NX8 Ti (Silver Nozzle Shallow Fit)","NiceHCK NX8 Ti (Silver Nozzle Deep Fit)","NiceHCK NX8 Ti (Silver Nozzle Stock Blue Silicon Ear Tips)","NiceHCK NX8 Ti (Silver Nozzle Stock Gray Silicon Ear Tips)","NiceHCK NX8 Ti (Silver Nozzle Stock Liquid Silicon Ear Tips)","NiceHCK NX8 Ti (Silver Nozzle Stock White Silicon Ear Tips)"], 
+                "suffix":["(Silver Nozzle)","(Gold Nozzle)","(Silver Nozzle Shallow Fit)","(Silver Nozzle Deep Fit)","(Silver Nozzle Stock Blue Silicon Ear Tips)","(Silver Nozzle Stock Gray Silicon Ear Tips)","(Silver Nozzle Stock Liquid Silicon Ear Tips)","(Silver Nozzle Stock White Silicon Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Rockies",
+                "file": ["NiceHCK Rockies","NiceHCK Rockies (Shallow Fit)","NiceHCK Rockies (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Tears",
+                "file": ["NiceHCK Tears","NiceHCK Tears (Shallow Fit)","NiceHCK Tears (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "ooopusX",
+        "phones": [
+            {
+                "name": "Op.22",
+                "file": ["ooopusX Op.22 (Mode 1)","ooopusX Op.22 (Mode 2)"], 
+                "suffix":["(Mode 1)","(Mode 2)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Open Audio",
+        "phones": [
+            {
+                "name": "Alkaid",
+                "file": "Open Audio Alkaid",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Mercury",
+                "file": "Open Audio Mercury",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Mizar",
+                "file": "Open Audio Mizar",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "OA111",
+                "file": "Open Audio OA111",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "OA112",
+                "file": "Open Audio OA112",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Siren",
+                "file": "Open Audio Siren",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Witch Pro",
+                "file": "Open Audio Witch Pro",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Orivetti",
+        "phones": [
+            {
+                "name": "Dynabird",
+                "file": "Orivetti Dynabird",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Lowmaster",
+                "file": "Orivetti Lowmaster",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "OD100",
+                "file": "Orivetti OD100",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Penon",
+        "phones": [
+            {
+                "name": "Uniq",
+                "file": "Penon Uniq",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "PULA",
+        "phones": [
+            {
+                "name": "Anvil 114",
+                "file": "PULA Anvil 114",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "PA02",
+                "file": "PULA PA02",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Unicrom",
+                "file": "PULA Unicrom",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Punch Audio",
+        "phones": [
+            {
+                "name": "Martilo",
+                "file": ["Punch Audio Martilo","Punch Audio Martilo (Shallow Fit)","Punch Audio Martilo (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Portazo",
+                "file": ["Punch Audio Portazo","Punch Audio Portazo (Shallow Fit)","Punch Audio Portazo (Deep Fit)","Punch Audio Portazo (Stock Silicone Eartips)","Punch Audio Portazo (Stock Foam Eartips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Silicone Eartips)","(Stock Foam Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "QoA",
+        "phones": [
+            {
+                "name": "x 7th Acoustics Ryusei",
+                "file": [
+                    "QoA x 7th Acoustics Ryusei",
+                    "QoA x 7th Acoustics Ryusei (Shallow Fit)",
+                    "QoA x 7th Acoustics Ryusei (Deep Fit)",
+                    "QoA x 7th Acoustics Ryusei (Stock Final Type E Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Final Type E Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Roseselsa",
+        "phones": [
+            {
+                "name": "Aurora Ultra",
+                "file": "Roseselsa Aurora Ultra",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Quiet Sea II",
+                "file": "Roseselsa Quiet Sea II",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x AAV CJ20",
+                "file": ["Roseselsa x AAV CJ20","Roseselsa x AAV CJ20 (Shallow Fit)","Roseselsa x AAV CJ20 (Deep Fit)","Roseselsa x AAV CJ20 (Stock Narrow Bore Ear Tips)","Roseselsa x AAV CJ20 (Stock Wide Bore Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Narrow Bore Ear Tips)","(Stock Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Ruviest",
+        "phones": [
+            {
+                "name": "Prelude",
+                "file": "Ruviest Prelude",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "SeeAudio",
+        "phones": [
+            {
+                "name": "Bravery 2024",
+                "file": "SeeAudio Bravery 2024",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Bravery 2024 Foam",
+                "file": "SeeAudio Bravery 2024 Foam",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Rinko",
+                "file": "SeeAudio Rinko",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Yume IV",
+                "file": "SeeAudio Yume IV",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Yume Midnight",
+                "file": "SeeAudio Yume Midnight",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Sennheiser",
+        "phones": [
+            {
+                "name": "IE600",
+                "file": "Sennheiser IE600",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Shanling",
+        "phones": [
+            {
+                "name": "AE10",
+                "file": ["Shanling AE10 (DD)","Shanling AE10 (DU)","Shanling AE10 (UU)","Shanling AE10 (UD)"], 
+                "suffix":["(DD)","(DU)","(UU)","(UD)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "ME500S",
+                "file": "Shanling ME500S",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "ME600",
+                "file": ["Shanling ME600 (Black)","Shanling ME600 (Red)","Shanling ME600 (White)"], 
+                "suffix":["(Black)","(Red)","(White)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "MG20",
+                "file": "Shanling MG20",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "MTW200 Plus",
+                "file": "Shanling MG20",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Regal",
+                "file": ["Shanling Regal (DD)","Shanling Regal (UD)","Shanling Regal (UU)","Shanling Regal (UD)"], 
+                "suffix":["(DD)","(UD)","(UU)","(UD)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Sono",
+                "file": ["Shanling Sono (Black)","Shanling Sono (Red)"], 
+                "suffix":["(Black)","(Red)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Tino",
+                "file": "Shanling Tino",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "SIMGOT",
+        "phones": [
+            {
+                "name": "EA500 LM",
+                "file": "SIMGOT EA500 LM",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EA1000",
+                "file": "SIMGOT EA1000",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EG280",
+                "file": ["SIMGOT EG280","SIMGOT EG280 (USB Balanced)"], 
+                "suffix":["","(USB Balanced)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EM6L",
+                "file": "SIMGOT EM6L",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EM10",
+                "file": "SIMGOT EM10",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "ET142",
+                "file": ["SIMGOT ET142 (Blue Nozzle)","SIMGOT ET142 (Blue Nozzle Shallow Fit)","SIMGOT ET142 (Blue Nozzle Deep Fit)","SIMGOT ET142 (Short Red Nozzle)","SIMGOT ET142 (Short Black Nozzle)","SIMGOT ET142 (Gold Nozzle)"], 
+                "suffix":["(Blue Nozzle)","(Blue Nozzle Shallow Fit)","(Blue Nozzle Deep Fit)","(Short Red Nozzle)","(Short Black Nozzle)","(Gold Nozzle)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EW200",
+                "file": "SIMGOT EW200",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EW300 Gold Nozzle",
+                "file": "SIMGOT EW300 Gold Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "EW300 Silver Nozzle",
+                "file": "SIMGOT EW300 Silver Nozzle",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SuperMix 4",
+                "file": "SIMGOT SuperMix 4",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SuperMix 5",
+                "file": ["SIMGOT SuperMix 5","SIMGOT SuperMix 5 (Shallow Fit)","SIMGOT SuperMix 5 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "SIVGA",
+        "phones": [
+            {
+                "name": "Lyrebird",
+                "file": [
+                    "SIVGA Lyrebird",
+                    "SIVGA Lyrebird (Shallow Fit)",
+                    "SIVGA Lyrebird (Deep Fit)",
+                    "SIVGA Lyrebird (Stock White Eartips)",
+                    "SIVGA Lyrebird (Stock Clear Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock White Eartips)",
+                    "(Stock Clear Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Nightingale Pro",
+                "file": "SIVGA Nightingale Pro",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Que",
+                "file": "SIVGA Que",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Que UTG",
+                "file": "SIVGA Que UTG",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SM100",
+                "file": "SIVGA SM100",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Softears",
+        "phones": [
+            {
+                "name": "Cerberus",
+                "file": "Softears Cerberus",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Edge",
+                "file": [
+                    "Softears Edge",
+                    "Softears Edge (Shallow Fit)",
+                    "Softears Edge (Deep Fit)",
+                    "Softears Edge (Stock Gray Silicone Eartips)",
+                    "Softears Edge (Stock Softears UC Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Silicone Eartips)",
+                    "(Stock Softears UC Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Enigma",
+                "file": "Softears Enigma",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "RS10",
+                "file": "Softears RS10",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "RSV",
+                "file": "Softears RSV",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "RSV MK II",
+                "file": [
+                    "Softears RSV MK II",
+                    "Softears RSV MK II (Shallow Fit)",
+                    "Softears RSV MK II (Deep Fit)",
+                    "Softears RSV MK II (DUNU Candy Eartips)",
+                    "Softears RSV MK II (Softears UC Eartips)",
+                    "Softears RSV MK II (AZLA Mithryl Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(DUNU Candy Eartips)",
+                    "(Softears UC Eartips)",
+                    "(AZLA Mithryl Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Studio 2",
+                "file": "Softears Studio 2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Studio 4",
+                "file": "Softears Studio 4",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Twilight",
+                "file": "Softears Twilight",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Volume",
+                "file": "Softears Volume",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Volume S",
+                "file": [
+                    "Softears Volume S (low impedance)",
+                    "Softears Volume S (high impedance)",
+                    "Softears Volume S (low impedance DUNU Candy Eartips)",
+                    "Softears Volume S (low impedance Kiwi Ears Flex Eartips)",
+                    "Softears Volume S (low impedance Softears UC Eartips)"
+                ], 
+                "suffix":[
+                    "(low impedance)",
+                    "(high impedance)",
+                    "(low impedance DUNU Candy Eartips)",
+                    "(low impedance Kiwi Ears Flex Eartips)",
+                    "(low impedance Softears UC Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Soncie Meory",
+        "phones": [
+            {
+                "name": "SW500H",
+                "file": "Soncie Meory SW500H",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Sound Rhyme",
+        "phones": [
+            {
+                "name": "DTE264",
+                "file": "Sound Rhyme DTE264",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "DTE500",
+                "file": "Sound Rhyme DTE500",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SP01",
+                "file": ["Sound Rhyme SP01 (Balanced)","Sound Rhyme SP01 (Clear)","Sound Rhyme SP01 (Warm)"], 
+                "suffix":["(Balanced)","(Clear)","(Warm)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SR5S",
+                "file": "Sound Rhyme SR5S",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SR7",
+                "file": ["Sound Rhyme SR7 (DD)","Sound Rhyme SR7 (DU)","Sound Rhyme SR7 (UU)","Sound Rhyme SR7 (UD)"], 
+                "suffix":["(DD)","(DU)","(UU)","(UD)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SR9",
+                "file": "Sound Rhyme SR9",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "SR10",
+                "file": "Sound Rhyme SR10",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Soundpeats",
+        "phones": [
+            {
+                "name": "Air5 Pro+",
+                "file": "Soundpeats Air5 Pro+",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "H3",
+                "file": "Soundpeats H3",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Tanchjim",
+        "phones": [
+            {
+                "name": "4U",
+                "file": [
+                    "Tanchjim 4U (Atmosphere)",
+                    "Tanchjim 4U (Monitoring)",
+                    "Tanchjim 4U (Natural)",
+                    "Tanchjim 4U (Pop)"
+                ], 
+                "suffix":[
+                    "(Atmosphere)",
+                    "(Monitoring)",
+                    "(Natural)",
+                    "(Nature)",
+                    "(Pop)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Bunny",
+                "file": "Tanchjim Bunny",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Bunny DSP",
+                "file": [
+                    "Tanchjim Bunny DSP (Default)",
+                    "Tanchjim Bunny DSP (Balanced)",
+                    "Tanchjim Bunny DSP (Instrument)",
+                    "Tanchjim Bunny DSP (Nature)",
+                    "Tanchjim Bunny DSP (Popular)"
+                ], 
+                "suffix":[
+                    "(Default)",
+                    "(Balanced)",
+                    "(Instrument)",
+                    "(Nature)",
+                    "(Popular)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Bunny G",
+                "file": [
+                    "Tanchjim Bunny G (Default)",
+                    "Tanchjim Bunny G (Default Shallow Fit)",
+                    "Tanchjim Bunny G (Default Deep Fit)",
+                    "Tanchjim Bunny G (Default Stock Eartips)",
+                    "Tanchjim Bunny G (Default Stock Wide Bore Eartips)",
+                    "Tanchjim Bunny G (Ambient)",
+                    "Tanchjim Bunny G (Classical)",
+                    "Tanchjim Bunny G (Instrument)",
+                    "Tanchjim Bunny G (Natural)",
+                    "Tanchjim Bunny G (OST)",
+                    "Tanchjim Bunny G (Pop)",
+                    "Tanchjim Bunny G (Theater)",
+                    "Tanchjim Bunny G (Game EQ Delta Force)",
+                    "Tanchjim Bunny G (Game EQ Genshin Impact)",
+                    "Tanchjim Bunny G (Game EQ Valorant)",
+                    "Tanchjim Bunny G (Game EQ Virtual 5.1 Large Space)",
+                    "Tanchjim Bunny G (Game EQ Virtual 5.1 Standard Space)",
+                    "Tanchjim Bunny G (Game EQ Virtual 7.1 Large Space)",
+                    "Tanchjim Bunny G (Analog)"
+                ], 
+                "suffix":[
+                    "(Default)",
+                    "(Default Shallow Fit)",
+                    "(Default Deep Fit)",
+                    "(Default Stock Eartips)",
+                    "(Default Stock Wide Bore Eartips)",
+                    "(Ambient)",
+                    "(Classical)",
+                    "(Instrument)",
+                    "(Natural)",
+                    "(OST)",
+                    "(Pop)",
+                    "(Theater)",
+                    "(Game EQ Delta Force)",
+                    "(Game EQ Genshin Impact)",
+                    "(Game EQ Delta Force)",
+                    "(Game EQ Valorant)",
+                    "(Game EQ Virtual 5.1 Large Space)",
+                    "(Game EQ Virtual 5.1 Standard Space)",
+                    "(Game EQ Virtual 7.1 Large Space)",
+                    "(Analog)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Fission",
+                "file": ["Tanchjim Fission (Nozzle S Switch Default)","Tanchjim Fission (Nozzle S Switch Monitor)","Tanchjim Fission (Nozzle S Switch Natural)","Tanchjim Fission (Nozzle S Switch Pop)","Tanchjim Fission (Nozzle C Switch Default)","Tanchjim Fission (Nozzle C Switch Monitor)","Tanchjim Fission (Nozzle C Switch Natural)","Tanchjim Fission (Nozzle C Switch Pop)","Tanchjim Fission (Nozzle T Switch Default)","Tanchjim Fission (Nozzle T Switch Monitor)","Tanchjim Fission (Nozzle T Switch Natural)","Tanchjim Fission (Nozzle T Switch Pop)"], "suffix":["(Nozzle S Switch Default)","(Nozzle S Switch Monitor)","(Nozzle S Switch Natural)","(Nozzle S Switch Pop)","(Nozzle C Switch Default)","(Nozzle C Switch Monitor)","(Nozzle C Switch Natural)","(Nozzle C Switch Pop)","(Nozzle T Switch Default)","(Nozzle T Switch Monitor)","(Nozzle T Switch Natural)","(Nozzle T Switch Pop)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Fission DSP",
+                "file": ["Tanchjim Fission DSP (Default)","Tanchjim Fission DSP (Balance)","Tanchjim Fission DSP (Musical)","Tanchjim Fission DSP (Natural)","Tanchjim Fission DSP (Popular)"], "suffix":["(Default)","(Balance)","(Musical)","(Natural)","(Popular)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Fola",
+                "file": ["Tanchjim Fola (Nozzle S)","Tanchjim Fola (Nozzle D)","Tanchjim Fola (Nozzle L)","Tanchjim Fola (Nozzle S Shallow Fit)","Tanchjim Fola (Nozzle S Deep Fit)"], 
+                "suffix":["(Nozzle S)","(Nozzle D)","(Nozzle L)","(Nozzle S Shallow Fit)","(Nozzle S Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Force",
+                "file": ["Tanchjim Force (Analog)","Tanchjim Force (DSP Default)","Tanchjim Force (DSP Balance)","Tanchjim Force (DSP Musical)","Tanchjim Force (DSP Natural)","Tanchjim Force (DSP Popular)"], "suffix":["(Analog)","(DSP Default)","(DSP Balance)","(DSP Musical)","(DSP Natural)","(DSP Popular)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Kara",
+                "file": ["Tanchjim Kara","Tanchjim Kara (Shallow Fit)","Tanchjim Kara (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Mino",
+                "file": [
+                    "Tanchjim Mino (Default)",
+                    "Tanchjim Mino (Balanced)",
+                    "Tanchjim Mino (Instrument)",
+                    "Tanchjim Mino (Nature)",
+                    "Tanchjim Mino (Popular)",
+                    "Tanchjim Mino (Vocal)"
+                ], 
+                "suffix":[
+                    "(Default)",
+                    "(Balanced)",
+                    "(Instrument)",
+                    "(Nature)",
+                    "(Popular)",
+                    "(Vocal)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Nora",
+                "file": "Tanchjim Nora",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Ola II",
+                "file": [
+                    "Tanchjim Ola II (Analog)",
+                    "Tanchjim Ola II (Analog Shallow Fit)",
+                    "Tanchjim Ola II (Analog Deep Fit)",
+                    "Tanchjim Ola II (Analog Stock Narrow Bore Eartips)",
+                    "Tanchjim Ola II (Analog Stock Wide Bore Eartips)",
+                    "Tanchjim Ola II (DSP Default)",
+                    "Tanchjim Ola II (DSP Ambient)",
+                    "Tanchjim Ola II (DSP Classical)",
+                    "Tanchjim Ola II (DSP Instrument)",
+                    "Tanchjim Ola II (DSP Natural)",
+                    "Tanchjim Ola II (DSP OST)",
+                    "Tanchjim Ola II (DSP Pop)",
+                    "Tanchjim Ola II (DSP Theater)",
+                    "Tanchjim Ola II (DSP EQ Default)",
+                    "Tanchjim Ola II (DSP EQ Blank)"
+                ], 
+                "suffix":[
+                    "(Analog)",
+                    "(Analog Shallow Fit)",
+                    "(Analog Deep Fit)",
+                    "(Analog Stock Narrow Bore Eartips)",
+                    "(Analog Stock Wide Bore Eartips)",
+                    "(DSP Default)",
+                    "(DSP Ambient)",
+                    "(DSP Classical)",
+                    "(DSP Instrument)",
+                    "(DSP Natural)",
+                    "(DSP OST)",
+                    "(DSP Pop)",
+                    "(DSP Theater)",
+                    "(DSP EQ Default)",
+                    "(DSP EQ Blank)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "One",
+                "file": "Tanchjim One",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "One DSP Default",
+                "file": "Tanchjim One DSP Default",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Origin",
+                "file": ["Tanchjim Origin (Nozzle S)","Tanchjim Origin (Nozzle D)","Tanchjim Origin (Nozzle L)"], 
+                "suffix":["(Nozzle S)","(Nozzle D)","(Nozzle L)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Origin Lost Manor",
+                "file": ["Tanchjim Origin Lost Manor (Nozzle S)","Tanchjim Origin Lost Manor (Nozzle S Shallow Fit)","Tanchjim Origin Lost Manor (Nozzle S Deep Fit)","Tanchjim Origin Lost Manor (Nozzle D)","Tanchjim Origin Lost Manor (Nozzle L)","Tanchjim Origin Lost Manor (Nozzle S USB Default)","Tanchjim Origin Lost Manor (Nozzle S USB Natural)","Tanchjim Origin Lost Manor (Nozzle S USB Balance)","Tanchjim Origin Lost Manor (Nozzle S USB Popular)","Tanchjim Origin Lost Manor (Nozzle S USB Musical)"], 
+                "suffix":["Nozzle S","(Nozzle S Shallow Fit)","(Nozzle S Deep Fit)","(Nozzle D)","(Nozzle L)","(Nozzle S USB Default)","(Nozzle S USB Natural)","(Nozzle S USB Balance)","(Nozzle S USB Popular)","(Nozzle S USB Musical)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Oxygen",
+                "file": "Tanchjim Oxygen",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Soda",
+                "file": ["Tanchjim Soda","Tanchjim Soda (Shallow Fit)","Tanchjim Soda (Deep Fit)","Tanchjim Soda (Stock Narrow Bore Ear Tips)","Tanchjim Soda (Stock Wide Bore Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Narrow Bore Ear Tips)","(Stock Wide Bore Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Zero",
+                "file": "Tanchjim Zero",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Tangzu",
+        "phones": [
+            {
+                "name": "Waner S.G",
+                "file": "Tangzu Waner S.G",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Waner S.G 2",
+                "file": ["Tangzu Waner S.G 2","Tangzu Waner S.G 2 (Shallow Fit)","Tangzu Waner S.G 2 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Waner S.G 2 Amethyst Dragon",
+                "file": [
+                    "Tangzu Waner S.G 2 Amethyst Dragon",
+                    "Tangzu Waner S.G 2 Amethyst Dragon (Shallow Fit)",
+                    "Tangzu Waner S.G 2 Amethyst Dragon (Deep Fit)",
+                    "Tangzu Waner S.G 2 Amethyst Dragon (Stock HE Sonic Eartips)",
+                    "Tangzu Waner S.G 2 Amethyst Dragon (Stock HE Sonic Galaxy Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock HE Sonic Eartips)",
+                    "(Stock HE Sonic Galaxy Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Waner S.G 2 Red Lion Edition",
+                "file": ["Tangzu Waner S.G 2 Red Lion Edition","Tangzu Waner S.G 2 Red Lion Edition (Shallow Fit)","Tangzu Waner S.G 2 Red Lion Edition (Deep Fit)","Tangzu Waner S.G 2 Red Lion Edition (HE Sonic Ear Tips)","Tangzu Waner S.G 2 Red Lion Edition (Sancai Noble Wide Bore Brass Edition Ear Tips)","Tangzu Waner S.G 2 Red Lion Edition (Tang Sancai Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(HE Sonic Ear Tips)","(Sancai Noble Wide Bore Brass Edition Ear Tips)","(Tang Sancai Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Waner S.G Studio Edition",
+                "file": ["Tangzu Waner S.G Studio Edition","Tangzu Waner S.G Studio Edition (Shallow Fit)","Tangzu Waner S.G Studio Edition (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Xue Tao",
+                "file": ["Tangzu Xue Tao","Tangzu Xue Tao (Shallow Fit)","Tangzu Xue Tao (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Thieaudio",
+        "phones": [
+            {
+                "name": "Hype 4 MKII",
+                "file": [
+                    "Thieaudio Hype 4 MKII",
+                    "Thieaudio Hype 4 MKII (Shallow Fit)",
+                    "Thieaudio Hype 4 MKII (Deep Fit)",
+                    "Thieaudio Hype 4 MKII (Stock Silicone Eartips)",
+                    "Thieaudio Hype 4 MKII (Stock Foam Eartips)",
+                    "Thieaudio Hype 4 MKII (Divinus Velvet Eartips)",
+                    "Thieaudio Hype 4 MKII (Divinus Velvet Wide Bore Eartips)",
+                    "Thieaudio Hype 4 MKII (Divinus Prism Wide Bore Eartips)",
+                    "Thieaudio Hype 4 MKII (Coffee Eartips)",
+                    "Thieaudio Hype 4 MKII (Softears UC Eartips)",
+                    "Thieaudio Hype 4 MKII (Softears UT Eartips)",
+                    "Thieaudio Hype 4 MKII (AZLA Mithryl Eartips)",
+                    "Thieaudio Hype 4 MKII (DUNU Candy Eartips)",
+                    "Thieaudio Hype 4 MKII (DUNU SS Eartips)",
+                    "Thieaudio Hype 4 MKII (Kiwi Ears Flex Eartips)",
+                    "Thieaudio Hype 4 MKII (EPZ M100 Eartips)",
+                    "Thieaudio Hype 4 MKII (Tangzu Tang Sancai Wide Bore Eartips)",
+                    "Thieaudio Hype 4 MKII (Final Type E Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Silicone Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Divinus Prism Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Softears UC Eartips)",
+                    "(Softears UT Eartips)",
+                    "(AZLA Mithryl Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(DUNU SS Eartips)",
+                    "(Kiwi Ears Flex Eartips)",
+                    "(EPZ M100 Eartips)",
+                    "(Tangzu Tang Sancai Wide Bore Eartips)",
+                    "(Final Type E Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Prestige",
+                "file": "Thieaudio Prestige",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Tin HiFi",
+        "phones": [
+            {
+                "name": "C2 2025",
+                "file": "Tin HiFi C2 2025",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "P1",
+                "file": "Tin HiFi P1",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "P2 Ultra",
+                "file": ["Tin HiFi P2 Ultra","Tin HiFi P2 Ultra (Shallow Fit)","Tin HiFi P2 Ultra (Deep Fit)","Tin HiFi P2 Ultra (Stock Clear Ear Tips)","Tin HiFi P2 Ultra (Stock Foam Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Clear Ear Tips)","(Stock Foam Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "T2",
+                "file": "Tin HiFi T2",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "T6",
+                "file": ["Tin HiFi T6 (Green Nozzle)","Tin HiFi T6 (Pink Nozzle)","Tin HiFi T6 (Black Nozzle)"], 
+                "suffix":["(Green Nozzle)","(Pink Nozzle)","(Black Nozzle)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Tipsy",
+        "phones": [
+            {
+                "name": "Dunmer Pro 4",
+                "file": "Tipsy Dunmer Pro 4",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Spica 260",
+                "file": "Tipsy Spica 260",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "TRI",
+        "phones": [
+            {
+                "name": "Draco",
+                "file": "TRI Draco",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "i3 MK3",
+                "file": ["TRI i3 MK3","TRI i3 MK3 (Shallow Fit)","TRI i3 MK3 (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "Tripowin",
+        "phones": [
+            {
+                "name": "x 0diBi Vivace",
+                "file": "Tripowin x 0diBi Vivace",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "TRN",
+        "phones": [
+            {
+                "name": "Jaws",
+                "file": "TRN Jaws",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Medusa",
+                "file": "TRN Medusa",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Shell",
+                "file": ["TRN Shell (Green)","TRN Shell (Black)","TRN Shell (Red)"], 
+                "suffix":["(Green)","(Black)","(Red)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "ST7",
+                "file": "TRN ST7",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Starfish",
+                "file": "TRN Starfish",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Whale Shark",
+                "file": ["TRN Whale Shark (Green)","TRN Whale Shark (Black)","TRN Whale Shark (Red)"], 
+                "suffix":["(Green)","(Black)","(Red)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "White Tiger",
+                "file": ["TRN White Tiger (Green)","TRN White Tiger (Black)","TRN White Tiger (Red)"], 
+                "suffix":["(Green)","(Black)","(Red)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Truthear",
+        "phones": [
+            {
+                "name": "Gate",
+                "file": ["Truthear Gate","Truthear Gate (Shallow Fit)","Truthear Gate (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Hexa",
+                "file": "Truthear Hexa",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Nova",
+                "file": "Truthear Nova",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Pure",
+                "file": [
+                    "Truthear Pure",
+                    "Truthear Pure (Shallow Fit)",
+                    "Truthear Pure (Deep Fit)",
+                    "Truthear Pure (Stock Black Eartips)",
+                    "Truthear Pure (Stock Gray Eartips)",
+                    "Truthear Pure (Stock Foam Eartips)",
+                    "Truthear Pure (Divinus Velvet Eartips)",
+                    "Truthear Pure (Divinus Velvet Wide Bore Eartips)",
+                    "Truthear Pure (KBEAR 4540 Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Black Eartips)",
+                    "(Stock Wide Bore Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(KBEAR 4540 Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Pure WHT",
+                "file": [
+                    "Truthear Pure WHT",
+                    "Truthear Pure WHT (Shallow Fit)",
+                    "Truthear Pure WHT (Deep Fit)",
+                    "Truthear Pure WHT (Stock White Eartips)",
+                    "Truthear Pure WHT (Stock White Colored Eartips)",
+                    "Truthear Pure WHT (Stock Foam Eartips)",
+                    "Truthear Pure WHT (Divinus Velvet Eartips)",
+                    "Truthear Pure WHT (Divinus Velvet Wide Bore Eartips)",
+                    "Truthear Pure WHT (Eloit Narrow Bore Eartips)",
+                    "Truthear Pure WHT (KBEAR 4540 Eartips)",
+                    "Truthear Pure WHT (Spinfit W1 Eartips)",
+                    "Truthear Pure WHT (Softears UC Eartips)",
+                    "Truthear Pure WHT (10 Ohm Impedance Adapter)"                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock White Eartips)",
+                    "(Stock White Colored Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Eloit Narrow Bore Eartips)",
+                    "(KBEAR 4540 Eartips)",
+                    "(Spinfit W1 Eartips)",
+                    "(Softears UC Eartips)",
+                    "(10 Ohm Impedance Adapter)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Zero",
+                "file": ["Truthear x Crinacle Zero","Truthear x Crinacle Zero (impedance adapter 10 ohm)"], 
+                "suffix":["","(impedance adapter 10 ohm)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Zero Blue 2",
+                "file": ["Truthear x Crinacle Zero Blue 2","Truthear x Crinacle Zero Blue 2 (foam tips)","Truthear x Crinacle Zero Blue 2 (impedance adapter 5 ohm)","Truthear x Crinacle Zero Blue 2 (impedance adapter 10 ohm)"], 
+                "suffix":["","(foam tips)","(impedance adapter 5 ohm)","(impedance adapter 10 ohm)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Crinacle Zero Red",
+                "file": ["Truthear x Crinacle Zero Red","Truthear x Crinacle Zero Red (impedance adapter 10 ohm)"], 
+                "suffix":["","(impedance adapter 10 ohm)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Twistura",
+        "phones": [
+            {
+                "name": "Woodnote",
+                "file": ["Twistura Woodnote (Standard)","Twistura Woodnote (Instrumental)","Twistura Woodnote (Vocal)"], 
+                "suffix":["(Standard)","(Instrumental)","(Vocal)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+        {
+        "name":   "Unique Melody",
+        "phones": [
+            {
+                "name": "MEST Fortune",
+                "file": ["Unique Melody MEST Fortune","Unique Melody MEST Fortune (Shallow Fit)","Unique Melody MEST Fortune (Deep Fit)","Unique Melody MEST Fortune (Stock Silicone Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Silicone Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "MEST Jet Black",
+                "file": ["Unique Melody MEST Jet Black","Unique Melody MEST Jet Black (Shallow Fit)","Unique Melody MEST Jet Black (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "MEST MK III CF",
+                "file": "Unique Melody MEST MK III CF",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Stardust",
+                "file": ["Unique Melody Stardust","Unique Melody Stardust (Shallow Fit)","Unique Melody Stardust (Deep Fit)","Unique Melody Stardust (Stock Silicone Ear Tips)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)","(Stock Silicone Ear Tips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "XENNS Mangird",
+        "phones": [
+            {
+                "name": "Tea Pro",
+                "file": ["XENNS Mangird Tea Pro","XENNS Mangird Tea Pro (Shallow Fit)","XENNS Mangird Tea Pro (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Tea Pro SE",
+                "file": [
+                    "XENNS Mangird Tea Pro SE",
+                    "XENNS Mangird Tea Pro SE (Shallow Fit)",
+                    "XENNS Mangird Tea Pro SE (Deep Fit)",
+                    "XENNS Mangird Tea Pro SE (Stock Black Silicone Eartips)",
+                    "XENNS Mangird Tea Pro SE (Stock White Silicone Eartips)",
+                    "XENNS Mangird Tea Pro SE (Stock Foam Eartips)",
+                    "XENNS Mangird Tea Pro SE (Divinus Velvet Eartips)",
+                    "XENNS Mangird Tea Pro SE (Divinus Velvet Wide Bore Eartips)",
+                    "XENNS Mangird Tea Pro SE (Coffee Eartips)",
+                    "XENNS Mangird Tea Pro SE (Softears UC Eartips)",
+                    "XENNS Mangird Tea Pro SE (AZLA Mithryl Eartips)",
+                    "XENNS Mangird Tea Pro SE (DUNU Candy Eartips)",
+                    "XENNS Mangird Tea Pro SE (Kiwi Ears Flex Eartips)",
+                    "XENNS Mangird Tea Pro SE (Tangzu Tang Sancai Wide Bore Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Black Silicone Eartips)",
+                    "(Stock White Silicone Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Softears UC Eartips)",
+                    "(AZLA Mithryl Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(Kiwi Ears Flex Eartips)",
+                    "(Tangzu Tang Sancai Wide Bore Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Top Pro",
+                "file": [
+                    "XENNS Mangird Top Pro",
+                    "XENNS Mangird Top Pro (Shallow Fit)",
+                    "XENNS Mangird Top Pro (Deep Fit)",
+                    "XENNS Mangird Top Pro (Stock Gray Silicone Eartips)",
+                    "XENNS Mangird Top Pro (Stock White Silicone Eartips)",
+                    "XENNS Mangird Top Pro (Stock Foam Eartips)",
+                    "XENNS Mangird Top Pro (Divinus Velvet Eartips)",
+                    "XENNS Mangird Top Pro (Divinus Velvet Wide Bore Eartips)",
+                    "XENNS Mangird Top Pro (Divinus Prism Wide Bore Eartips)",
+                    "XENNS Mangird Top Pro (Coffee Eartips)",
+                    "XENNS Mangird Top Pro (Softears UC Eartips)",
+                    "XENNS Mangird Top Pro (Softears UT Eartips)",
+                    "XENNS Mangird Top Pro (AZLA Mithryl Eartips)",
+                    "XENNS Mangird Top Pro (DUNU Candy Eartips)",
+                    "XENNS Mangird Top Pro (DUNU SS Eartips)",
+                    "XENNS Mangird Top Pro (Kiwi Ears Flex Eartips)",
+                    "XENNS Mangird Top Pro (Tangzu Tang Sancai Wide Bore Eartips)",
+                    "XENNS Mangird Top Pro (Final Type E Eartips)",
+                    "XENNS Mangird Top Pro (Foam Eartips)"
+
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Silicone Eartips)",
+                    "(Stock White Silicone Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Divinus Prism Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Softears UC Eartips)",
+                    "(Softears UT Eartips)",
+                    "(AZLA Mithryl Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(DUNU SS Eartips)",
+                    "(Kiwi Ears Flex Eartips)",
+                    "(EPZ M100 Eartips)",
+                    "(Tangzu Tang Sancai Wide Bore Eartips)",
+                    "(Final Type E Eartips)",
+                    "(Foam Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "UP",
+                "file": "XENNS Mangird UP",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "YU9 Audio",
+        "phones": [
+            {
+                "name": "Que",
+                "file": ["YU9 Audio Que","YU9 Audio Que (Shallow Fit)","YU9 Audio Que (Deep Fit)"], 
+                "suffix":["","(Shallow Fit)","(Deep Fit)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    },
+    {
+        "name":   "ZiiGaat",
+        "phones": [
+            {
+                "name": "Arcanis",
+                "file": "ZiiGaat Arcanis",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Crescent",
+                "file": "ZiiGaat Crescent",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Horizon",
+                "file": [
+                    "ZiiGaat Horizon",
+                    "ZiiGaat Horizon (Shallow Fit)",
+                    "ZiiGaat Horizon (Deep Fit)",
+                    "ZiiGaat Horizon (Stock Clear Eartips)",
+                    "ZiiGaat Horizon (Stock Gray Eartips)",
+                    "ZiiGaat Horizon (Stock Foam Eartips)",
+                    "ZiiGaat Horizon (DUNU Candy Eartips)",
+                    "ZiiGaat Horizon (Kiwi Ears Flex Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Clear Eartips)",
+                    "(Stock Gray Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(Kiwi Ears Flex Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Luna",
+                "file": "ZiiGaat Luna",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Lush",
+                "file": "ZiiGaat Lush",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "Odyssey",
+                "file": "ZiiGaat Odyssey",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Fresh Reviews Arete",
+                "file": "ZiiGaat x Fresh Reviews Arete",
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Fresh Reviews Arete 2",
+                "file": ["ZiiGaat x Fresh Reviews Arete 2 (Switch OFF)","ZiiGaat x Fresh Reviews Arete 2 (Switch ON)","ZiiGaat x Fresh Reviews Arete 2 (Switch OFF Shallow Fit)","ZiiGaat x Fresh Reviews Arete 2 (Switch OFF Deep Fit)","ZiiGaat x Fresh Reviews Arete 2 (Switch OFF Stock Clear Silicone Eartips)","ZiiGaat x Fresh Reviews Arete 2 (Switch OFF Stock Foam Eartips)","ZiiGaat x Fresh Reviews Arete 2 (Switch OFF Stock Gray Silicone Eartips)"], 
+                "suffix":["(Switch OFF)","(Switch ON)","(Switch OFF Shallow Fit)","(Switch OFF Deep Fit)","(Switch OFF Stock Clear Silicone Eartips)","(Switch OFF Stock Foam Eartips)","(Switch OFF Stock Gray Silicone Eartips)"],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Hangout Audio Odyssey 2",
+                "file": [
+                    "ZiiGaat x Hangout Audio Odyssey 2",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Shallow Fit)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Deep Fit)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Stock Gray Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Stock Clear Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Stock Foam Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Divinus Velvet Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Divinus Velvet Wide Bore Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Divinus Prism Wide Bore Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Coffee Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Softears UC Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (AZLA Mithryl Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (DUNU Candy Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (DUNU SS Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Kiwi Ears Flex Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Roseselsa Soundcocoon Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (EPZ M100 Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Tangzu Tang Sancai Narrow Bore Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Tangzu Tang Sancai Wide Bore Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Tangzu Sancai Noble Wide Bore Brass Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Tangzu HE Sonic Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (TinHiFi Blue Foam Eartips)",
+                    "ZiiGaat x Hangout Audio Odyssey 2 (Foam Eartips)"
+                ], 
+                "suffix":[
+                    "",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Gray Eartips)",
+                    "(Stock Clear Eartips)",
+                    "(Stock Foam Eartips)",
+                    "(Divinus Velvet Eartips)",
+                    "(Divinus Velvet Wide Bore Eartips)",
+                    "(Divinus Prism Wide Bore Eartips)",
+                    "(Coffee Eartips)",
+                    "(Softears UC Eartips)",
+                    "(AZLA Mithryl Eartips)",
+                    "(DUNU Candy Eartips)",
+                    "(DUNU SS Eartips)",
+                    "(Kiwi Ears Flex Eartips)",
+                    "(Roseselsa Soundcocoon Eartips)",
+                    "(EPZ M100 Eartips)",
+                    "(Tangzu Tang Sancai Narrow Bore Eartips)",
+                    "(Tangzu Tang Sancai Wide Bore Eartips)",
+                    "(Tangzu Sancai Noble Wide Bore Brass Eartips)",
+                    "(Tangzu HE Sonic Eartips)",
+                    "(TinHiFi Blue Foam Eartips)",
+                    "(Foam Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Vivir Digital Rumba",
+                "file": [
+                    "ZiiGaat x Vivir Digital Rumba",
+                    "ZiiGaat x Vivir Digital Rumba (Shallow Fit)",
+                    "ZiiGaat x Vivir Digital Rumba (Deep Fit)",
+                    "ZiiGaat x Vivir Digital Rumba (Stock Eartips)",
+                    "ZiiGaat x Vivir Digital Rumba (Stock Wide Bore Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Eartips)",
+                    "(Stock Wide Bore Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            },
+            {
+                "name": "x Z Reviews Thunder",
+                "file": [
+                    "ZiiGaat x Z Reviews Thunder",
+                    "ZiiGaat x Z Reviews Thunder (Shallow Fit)",
+                    "ZiiGaat x Z Reviews Thunder (Deep Fit)",
+                    "ZiiGaat x Z Reviews Thunder (Stock Clear Eartips)",
+                    "ZiiGaat x Z Reviews Thunder (Stock Gray Eartips)",
+                    "ZiiGaat x Z Reviews Thunder (Stock Foam Eartips)"
+                ], 
+                "suffix":["",
+                    "(Shallow Fit)",
+                    "(Deep Fit)",
+                    "(Stock Clear Eartips)",
+                    "(Stock Gray Eartips)",
+                    "(Stock Foam Eartips)"
+                ],
+                "reviewScore": "",
+                "reviewLink": "",
+                "price": "",
+                "shopLink": ""
+            }
+        ]
+    }        
+]

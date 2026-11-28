@@ -1,0 +1,29 @@
+{
+  "total_iems": 155,
+  "priced_iems": 146,
+  "regression": {
+    "slope": 1.9619,
+    "intercept": -4.7163,
+    "pearson_r": 0.7273,
+    "r_squared": 0.529,
+    "p_value": 2.5947870480636987e-25,
+    "spearman_rho": 0.8096
+  },
+  "kruskal_driver": {
+    "H": 52.453,
+    "p_value": 1.1091185076790923e-10
+  },
+  "dim_correlations": {
+    "Detail": 0.948,
+    "Separation": 0.93,
+    "Imaging": 0.902,
+    "Timbre": 0.875,
+    "Hi_Mid": 0.858,
+    "Punch": 0.85,
+    "Voc": 0.845,
+    "Soundstage": 0.841,
+    "Bass": 0.825,
+    "Treble": 0.822,
+    "Lo_Mid": 0.8
+  }
+}

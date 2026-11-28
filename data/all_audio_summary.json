@@ -1,0 +1,215 @@
+{
+  "categories": [
+    {
+      "category_group": "DAC, Amp & DAP",
+      "count": 196,
+      "priced": 127,
+      "live_verified": 74,
+      "median_price": 1800000.0,
+      "mean_score": 7.54
+    },
+    {
+      "category_group": "Headphone & Headset",
+      "count": 107,
+      "priced": 103,
+      "live_verified": 4,
+      "median_price": 1119000.0,
+      "mean_score": 7.04
+    },
+    {
+      "category_group": "IEM",
+      "count": 270,
+      "priced": 245,
+      "live_verified": 182,
+      "median_price": 1200000.0,
+      "mean_score": 7.67
+    },
+    {
+      "category_group": "Mic & Aksesoris",
+      "count": 139,
+      "priced": 138,
+      "live_verified": 11,
+      "median_price": 494500.0,
+      "mean_score": NaN
+    },
+    {
+      "category_group": "Speaker & Soundbar",
+      "count": 58,
+      "priced": 29,
+      "live_verified": 29,
+      "median_price": 1269000.0,
+      "mean_score": NaN
+    },
+    {
+      "category_group": "TWS & OWS",
+      "count": 164,
+      "priced": 158,
+      "live_verified": 20,
+      "median_price": 864500.0,
+      "mean_score": 6.95
+    }
+  ],
+  "regressions": {
+    "DAC, Amp & DAP": {
+      "slope_per_10x": 1.62,
+      "intercept": -2.511,
+      "r_squared": 0.682,
+      "spearman_rho": 0.817
+    },
+    "Headphone & Headset": {
+      "slope_per_10x": 1.518,
+      "intercept": -2.3,
+      "r_squared": 0.479,
+      "spearman_rho": 0.721
+    },
+    "IEM": {
+      "slope_per_10x": 1.997,
+      "intercept": -4.938,
+      "r_squared": 0.55,
+      "spearman_rho": 0.813
+    },
+    "TWS & OWS": {
+      "slope_per_10x": 2.39,
+      "intercept": -7.272,
+      "r_squared": 0.482,
+      "spearman_rho": 0.722
+    }
+  },
+  "price_shift_stats": {
+    "total_live_or_csi_priced": 186,
+    "iem_price_drops_count": 23,
+    "iem_price_hikes_count": 29,
+    "top_drops": [
+      {
+        "name": "CVJ Neko",
+        "old_price_idr": 1299000.0,
+        "real_price_idr": 699000.0,
+        "price_diff_pct": -46.2,
+        "consensus_score": 8.08,
+        "value_residual": 1.34
+      },
+      {
+        "name": "TRN Conch",
+        "old_price_idr": 579000.0,
+        "real_price_idr": 399000.0,
+        "price_diff_pct": -31.1,
+        "consensus_score": 7.56,
+        "value_residual": 1.3
+      },
+      {
+        "name": "Tin Hifi  Elf C0",
+        "old_price_idr": 174000.0,
+        "real_price_idr": 129000.0,
+        "price_diff_pct": -25.9,
+        "consensus_score": 7.43,
+        "value_residual": 2.14
+      },
+      {
+        "name": "7hz Legato",
+        "old_price_idr": 1650000.0,
+        "real_price_idr": 1237500.0,
+        "price_diff_pct": -25.0,
+        "consensus_score": 6.8,
+        "value_residual": -0.43
+      },
+      {
+        "name": "TRN MT1 Pro",
+        "old_price_idr": 120000.0,
+        "real_price_idr": 94000.0,
+        "price_diff_pct": -21.7,
+        "consensus_score": 3.14,
+        "value_residual": -1.88
+      },
+      {
+        "name": "Kinera Wyvern Blue",
+        "old_price_idr": 419000.0,
+        "real_price_idr": 329000.0,
+        "price_diff_pct": -21.5,
+        "consensus_score": 7.37,
+        "value_residual": 1.28
+      },
+      {
+        "name": "Oriveti OD100",
+        "old_price_idr": 1120000.0,
+        "real_price_idr": 896000.0,
+        "price_diff_pct": -20.0,
+        "consensus_score": 8.09,
+        "value_residual": 1.14
+      },
+      {
+        "name": "Moondrop Chu",
+        "old_price_idr": 499000.0,
+        "real_price_idr": 414000.0,
+        "price_diff_pct": -17.0,
+        "consensus_score": 8.68,
+        "value_residual": 2.39
+      }
+    ],
+    "top_hikes": [
+      {
+        "name": "EPZ Q1 Pro",
+        "old_price_idr": 450000.0,
+        "real_price_idr": 654000.0,
+        "price_diff_pct": 45.3,
+        "consensus_score": 6.99,
+        "value_residual": 0.31
+      },
+      {
+        "name": "7hz Salnotes Zero",
+        "old_price_idr": 299000.0,
+        "real_price_idr": 414000.0,
+        "price_diff_pct": 38.5,
+        "consensus_score": 6.14,
+        "value_residual": -0.15
+      },
+      {
+        "name": "KZ Castor",
+        "old_price_idr": 169000.0,
+        "real_price_idr": 234000.0,
+        "price_diff_pct": 38.5,
+        "consensus_score": 6.32,
+        "value_residual": 0.52
+      },
+      {
+        "name": "Tangzu Wan Er",
+        "old_price_idr": 279000.0,
+        "real_price_idr": 364000.0,
+        "price_diff_pct": 30.5,
+        "consensus_score": 7.18,
+        "value_residual": 1.0
+      },
+      {
+        "name": "Kinera Wyvern Abyss (ungu)",
+        "old_price_idr": 349000.0,
+        "real_price_idr": 419000.0,
+        "price_diff_pct": 20.1,
+        "consensus_score": 6.87,
+        "value_residual": 0.57
+      },
+      {
+        "name": "Truthear Zero Blue 2",
+        "old_price_idr": 1200000.0,
+        "real_price_idr": 1399000.0,
+        "price_diff_pct": 16.6,
+        "consensus_score": 7.15,
+        "value_residual": -0.18
+      },
+      {
+        "name": "Tangzu  Waner 2 Red Lion",
+        "old_price_idr": 389000.0,
+        "real_price_idr": 449000.0,
+        "price_diff_pct": 15.4,
+        "consensus_score": 7.62,
+        "value_residual": 1.26
+      },
+      {
+        "name": "Simgot EW200",
+        "old_price_idr": 605000.0,
+        "real_price_idr": 690000.0,
+        "price_diff_pct": 14.0,
+        "consensus_score": 7.61,
+        "value_residual": 0.88
+      }
+    ]
+  }
+}
